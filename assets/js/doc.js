@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   var S=window.SNZ;if(!S)return;
-  var $=S.$,$$=S.$$,EXPO='expo.out';
+  var $$=S.$$,EXPO='expo.out';
 
   document.addEventListener('click',function(e){
     var a=e.target.closest('.toc a,.jump a');if(!a)return;
@@ -12,25 +12,28 @@
     history.replaceState(null,'','#'+el.id);
   });
 
-  function build(){
-    if(!S.MOTION)return;
-    var h=SplitText.create('.doc-hero h1',{type:'words',mask:'words'});
+  if(S.MOTION){
     gsap.set('.doc-hero h1',{visibility:'visible'});
-    gsap.from(h.words,{yPercent:115,duration:1.2,ease:EXPO,stagger:.07,delay:.15});
-    gsap.from('.back,.doc-hero .lede,.doc-hero .up',{y:14,opacity:0,duration:1,ease:EXPO,stagger:.08,delay:.35});
-    gsap.from('.toc,.jump',{y:20,opacity:0,duration:1,ease:EXPO,delay:.5});
+    /* autoSplit re-splits if the title re-wraps before the reveal ends (rotation, late font). Each
+       word's mask clips a little outside its box, and the split is undone once it's done. */
+    SplitText.create('.doc-hero h1',{type:'words',mask:'words',autoSplit:true,onSplit:function(self){
+      /* clip-path reaches past the box for accents and descenders without touching layout. */
+      self.masks.forEach(function(m){var c='inset(-.2em -.1em -.26em -.1em)';m.style.overflow='visible';m.style.webkitClipPath=c;m.style.clipPath=c});
+      return gsap.from(self.words,{yPercent:140,duration:1.2,ease:EXPO,stagger:.07,delay:.1,onComplete:function(){self.revert()}});
+    }});
+    gsap.from('.back,.doc-hero .lede,.doc-hero .up,.doc-hero .legal-note',{y:14,opacity:0,duration:1,ease:EXPO,stagger:.08,delay:.3});
+    gsap.from('.toc,.jump',{y:20,opacity:0,duration:1,ease:EXPO,delay:.45});
     $$('.prose section,.fix,.more').forEach(function(el){
-      gsap.from(el,{y:32,opacity:0,duration:1,ease:EXPO,scrollTrigger:{trigger:el,start:'top 92%'}});
+      gsap.from(el,{y:32,opacity:0,duration:1,ease:EXPO,scrollTrigger:{trigger:el,start:'top 94%',once:true}});
     });
     gsap.fromTo('.sun',{yPercent:16},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.dawn-foot',start:'top bottom',end:'bottom bottom',scrub:true}});
-    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:30,opacity:0,duration:1.1,ease:EXPO,stagger:.07,scrollTrigger:{trigger:'.dawn-foot',start:'top 84%'}});
+    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:30,opacity:0,duration:1.1,ease:EXPO,stagger:.07,scrollTrigger:{trigger:'.dawn-foot',start:'top 86%',once:true}});
   }
-  var fontsReady=document.fonts&&document.fonts.ready?Promise.race([document.fonts.ready,new Promise(function(r){setTimeout(r,1500)})]):Promise.resolve();
-  fontsReady.then(function(){
-    build();
-    if(S.hasGsap)ScrollTrigger.refresh();
+  function settle(){if(S.hasGsap)ScrollTrigger.refresh();S.dawn()}
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(settle);
+  window.addEventListener('load',function(){
+    settle();
     var id=location.hash.slice(1),el=id&&document.getElementById(id);
-    if(el)setTimeout(function(){S.scrollTo(el.getBoundingClientRect().top+window.scrollY-96,{immediate:true})},60);
+    if(el)S.scrollTo(el.getBoundingClientRect().top+window.scrollY-96,{immediate:true});
   });
-  window.addEventListener('load',function(){if(S.hasGsap)ScrollTrigger.refresh()});
 })();

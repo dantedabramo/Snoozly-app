@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "language_name": "Français",
+    "home_title": "Snoozly — Pose ton téléphone. Et endors-toi, pour de vrai.",
+    "home_description": "Snoozly est une app de routine du sommeil pour iPhone. Une détente apaisante, un Verrou du coucher qui met tes apps au repos jusqu’au matin, une alarme qui sonne même en mode silencieux, des sons pour dormir et un Score de sommeil chaque matin. Aucun compte requis.",
+    "support_title": "Assistance — Snoozly",
+    "support_description": "Aide pour Snoozly : alarmes, rappels, Verrou du coucher, Apple Santé, widgets et Snoozly Pro.",
+    "privacy_title": "Politique de confidentialité — Snoozly",
+    "privacy_description": "Comment Snoozly traite tes informations : tout reste sur ton iPhone, sans compte et sans pistage.",
+    "terms_title": "Conditions d’utilisation — Snoozly",
+    "terms_description": "Les conditions d’utilisation de Snoozly et de Snoozly Pro.",
+    "ld_description": "Une app de routine du sommeil pour iPhone : une détente apaisante, le Verrou du coucher, une alarme de réveil, des sons pour dormir et un Score de sommeil chaque matin."
+  },
+  "common": {
+    "skip_link": "Aller au contenu",
+    "home_label": "Accueil Snoozly",
+    "nav_night": "La nuit",
+    "nav_mornings": "Les matins",
+    "nav_pro": "Pro",
+    "nav_faq": "FAQ",
+    "nav_support": "Assistance",
+    "menu": "Menu",
+    "sections": "Sections",
+    "get": "Obtenir Snoozly",
+    "get_long": "Obtenir Snoozly sur l’App Store",
+    "app_store_alt": "Télécharger dans l’App Store",
+    "language": "Langue",
+    "back": "Retour à Snoozly",
+    "on_this_page": "Sur cette page",
+    "updated": "Dernière mise à jour : 27 novembre 2026",
+    "foot_title": "Envie d’une meilleure nuit ?",
+    "foot_text": "Snoozly se télécharge gratuitement sur iPhone.",
+    "foot_nav": "Pied de page",
+    "foot_pro": "Snoozly Pro",
+    "foot_privacy": "Confidentialité",
+    "foot_terms": "Conditions",
+    "rights": "Dante D’Abramo. Tous droits réservés.",
+    "trademarks": "Apple, iPhone, Apple Watch, Apple Santé et Temps d’écran sont des marques d’Apple Inc.",
+    "legal_note": "Cette traduction est fournie à titre indicatif. En cas de divergence avec la <a href=\"{en_page}\">version anglaise</a>, c’est la version anglaise qui prévaut."
+  },
+  "home": {
+    "hero_l1": "Pose ton téléphone.",
+    "hero_l2": "Et endors-toi, pour de vrai.",
+    "hero_sub": "Snoozly t’accompagne jusqu’au lit avec une détente apaisante, met au repos jusqu’au matin les apps qui t’empêchent de dormir, et te montre comment tu as vraiment dormi.",
+    "hero_walk": "Suivre une nuit",
+    "hero_note": "Pour iPhone · Aucun compte requis · Téléchargement gratuit",
+    "night_title": "Une nuit avec Snoozly.",
+    "night_lede": "Du programme de l’après-midi à ton score au petit-déjeuner.",
+    "stops": [
+      {
+        "time": "16:20",
+        "ampm": "",
+        "shot": "day",
+        "tag": "Ce soir",
+        "title": "Le coucher, en compte à rebours.",
+        "text": "Ta soirée en un coup d’œil : quand la détente commence, quand tes apps vont se coucher et quand tu te réveilles. Modifie seulement ce soir, ou passe-le, et le reste de ta semaine ne bouge pas.",
+        "alt": "Ce soir, l’après-midi : coucher dans 6 h 10, avec la détente à 22:00, le coucher et le Verrou du coucher à 22:30, et le réveil à 7:00"
+      },
+      {
+        "time": "22:00",
+        "ampm": "",
+        "shot": "winddown",
+        "tag": "Détente",
+        "title": "Un petit rappel, puis une liste tout en douceur.",
+        "text": "Une demi-heure avant le coucher, ta routine du soir est prête à être cochée : préparer demain, te brosser les dents, ranger ton téléphone, lire un peu. Touche Commencer à respirer pour une séance guidée de respiration 4-7-8.",
+        "alt": "Détente : coucher dans 23 minutes, le Verrou du coucher qui démarre tout seul à 22:30, et une routine du soir en cinq étapes"
+      },
+      {
+        "time": "22:30",
+        "ampm": "",
+        "shot": "locked",
+        "tag": "Verrou du coucher",
+        "title": "Ton téléphone va se coucher, lui aussi.",
+        "text": "À l’heure du coucher, les apps que tu as choisies se reposent jusqu’au matin, grâce à Temps d’écran d’Apple. Ouvres-en une, et elle affiche simplement « L’heure de se reposer ». Apple garde tes choix privés : Snoozly ne sait jamais de quelles apps il s’agit.",
+        "alt": "Verrou du coucher : verrouillé depuis 22:30 et jusqu’à 7:00, avec un compte à rebours, 5 apps et 2 catégories au repos, et une série de 9 nuits"
+      },
+      {
+        "time": "22:30",
+        "ampm": "",
+        "shot": "sounds",
+        "tag": "Sons pour dormir",
+        "title": "Un peu de pluie. Téléphone posé.",
+        "text": "Pluie ou bruit blanc, avec un minuteur qui baisse le son en fondu pendant que tu t’endors. Pro ajoute l’océan, le ventilateur et le bruit brun, et un mixeur pour superposer jusqu’à trois sons. Les cristaux en débloquent cinq de plus, comme Tonnerre lointain et Cheminée.",
+        "alt": "Sons pour dormir : Pluie sélectionnée, un minuteur de 45 minutes, et les sons Pluie, Océan, Ventilateur, Bruit brun et Bruit blanc"
+      },
+      {
+        "time": "23:52",
+        "ampm": "",
+        "shot": "unlock",
+        "tag": "Toujours pas sommeil ?",
+        "title": "Besoin de ton téléphone ? Dis d’abord pourquoi.",
+        "text": "Pour déverrouiller, il faut une raison, un appui maintenu et un petit jeu rapide. Tes apps s’ouvrent pendant 15 minutes, puis se reverrouillent toutes seules. En cas d’urgence, elles s’ouvrent immédiatement.",
+        "alt": "Pourquoi as-tu besoin de ton téléphone ? Les raisons Urgence, Besoin pour le travail et Juste pour scroller, avec Déverrouiller 15 min, Terminer pour ce soir et Rester verrouillé"
+      },
+      {
+        "time": "7:00",
+        "ampm": "",
+        "am": true,
+        "shot": "checkin",
+        "tag": "Réveil",
+        "title": "Bonjour. Comment as-tu dormi ?",
+        "text": "Ton alarme sonne à l’heure choisie, même quand ton iPhone est en mode silencieux. Ensuite, deux petits touchers suffisent pour dire à Snoozly comment tu as dormi et comment tu te sens maintenant.",
+        "alt": "Le bilan du matin : « Comment as-tu dormi ? », réponse Bien, et « Et maintenant ? », réponse En forme"
+      },
+      {
+        "time": "7:31",
+        "ampm": "",
+        "am": true,
+        "shot": "morning",
+        "tag": "Score de sommeil",
+        "title": "Ta nuit, en un seul chiffre.",
+        "text": "Ta durée de sommeil, l’heure de ton endormissement, ton niveau de repos, ta détente et la tenue du verrou, réunis dans un score sur 100. Ce que Snoozly ne sait pas est laissé de côté, jamais deviné.",
+        "alt": "Ce soir, le matin : un Score de sommeil de 94, Excellente nuit, avec Durée 100, Régularité 85, Repos 95 et Routine 90"
+      }
+    ],
+    "stmt": "Snoozly te dira quand il est temps de te détendre. <em>Rien d’autre, pas de spam.</em>",
+    "facts": [
+      "Aucun compte à créer",
+      "Rien ne quitte ton iPhone",
+      "Ni pub ni pistage",
+      "En sept langues"
+    ],
+    "wall_title": "Chaque matin, un peu plus clair.",
+    "wall_lede": "Apple Santé, ton bilan et le verrou de la nuit deviennent un score sur lequel tu peux vraiment agir.",
+    "tiles": [
+      {
+        "shot": "sleep",
+        "title": "La nuit dernière, phase par phase",
+        "pro": false,
+        "text": "L’heure de ton endormissement et de ton réveil, avec le sommeil profond, essentiel et paradoxal d’Apple Santé, et toute ta semaine en un coup d’œil.",
+        "alt": "Sommeil : 8 h 3 min la nuit dernière, de 22:45 à 7:00, avec les phases de sommeil et un graphique de la semaine"
+      },
+      {
+        "shot": "highlights",
+        "title": "Ton score, expliqué",
+        "pro": true,
+        "text": "Ce qui a aidé et ce qui a pesé chaque nuit, du sommeil à ton téléphone en passant par l’heure du coucher, avec un conseil à essayer ensuite.",
+        "alt": "À retenir du Score de sommeil : sommeil, endormissement, détente, Verrou du coucher, téléphone après le coucher et forme du matin, chacun évalué"
+      },
+      {
+        "shot": "lockreport",
+        "title": "Rapport du verrou du matin",
+        "pro": true,
+        "text": "Combien de temps tes apps se sont reposées, chaque fois que tu as voulu en ouvrir une, et le sommeil gagné.",
+        "alt": "Rapport du verrou : apps verrouillées pendant 8 h 30, verrou tenu toute la nuit, avec 0 déverrouillage et une série de 10 nuits"
+      },
+      {
+        "shot": "phone",
+        "title": "Téléphone la nuit",
+        "pro": false,
+        "text": "Ton temps d’écran heure par heure, ta dernière utilisation et ta première prise en main, grâce à Temps d’écran. Jamais le détail des apps.",
+        "alt": "Téléphone la nuit : 1 h 8 min de temps d’écran la nuit dernière, dernière utilisation entre 22:00 et 23:00, première prise en main à 7:06, et la nuit heure par heure"
+      },
+      {
+        "shot": "debt",
+        "title": "La dette de sommeil, et comment la rattraper",
+        "pro": false,
+        "text": "Ton retard sur ton objectif cette semaine, et l’heure de coucher plus précoce qui comble l’écart.",
+        "alt": "Dette de sommeil : 1 h 2 min de retard cette semaine. Te coucher 20 min plus tôt pendant 4 nuits suffit à le rattraper"
+      },
+      {
+        "shot": "month",
+        "title": "Ton mois complet",
+        "pro": true,
+        "text": "Chaque nuit dans un calendrier, colorée selon le temps de sommeil ou le Score de sommeil.",
+        "alt": "Ton mois : novembre 2026, avec 26 nuits, une moyenne de 7 h 55 et 22 nuits où l’objectif est atteint"
+      }
+    ],
+    "week_title": "Tôt en semaine, tard le week-end.",
+    "week_lede": "Fais glisser le coucher et le réveil sur le cadran. Les soirs de semaine et le week-end ont chacun leurs horaires et leur alarme de réveil, et Snoozly te dit s’ils respectent ton objectif de sommeil.",
+    "week_points": [
+      {
+        "title": "Décalage progressif",
+        "text": "Envie de te coucher plus tôt ? Snoozly avance l’heure quelques minutes à la fois, pour laisser à ton corps le temps de s’adapter."
+      },
+      {
+        "title": "Juste ce soir",
+        "text": "Modifie le coucher, le réveil, l’alarme ou le verrou de ce soir sans toucher au reste de ta semaine. Tout revient à la normale après ton réveil."
+      },
+      {
+        "title": "Plus d’horaires",
+        "pro": true,
+        "text": "Un coucher différent pour les jours de ton choix."
+      }
+    ],
+    "week_alt_back": "Horaire : un cadran de 22:30 à 7:00, soit 8 h 30, qui respecte l’objectif de 8 heures, avec les horaires Soirs de semaine et Week-end",
+    "week_alt_front": "Décalage progressif : choisis ta nouvelle heure de coucher, puis un rythme : Doux, Régulier ou Rapide",
+    "game_title": "Envie d’y retourner ? Joue d’abord.",
+    "game_lede": "Le Verrou du coucher ne rend pas ton téléphone inutilisable, juste moins automatique. Donne une raison, maintiens un instant, puis gagne l’un des huit petits jeux. Chaque déverrouillage tire un jeu au hasard, pour que ton pouce ne puisse pas l’apprendre par cœur.",
+    "game_points": [
+      {
+        "title": "Doux, Standard ou Strict",
+        "text": "Doux déverrouille d’un simple toucher. Standard demande une raison, un appui maintenu et un jeu. Strict, avec Pro, reste fermé jusqu’au matin, sauf en cas d’urgence."
+      },
+      {
+        "title": "Une soirée de pause ?",
+        "text": "Maintiens Passer ce soir, et la détente comme le Verrou du coucher se mettent en pause pour une nuit. Tout reprend demain."
+      }
+    ],
+    "games_eyebrow": "Les jeux de déverrouillage",
+    "games_alt": "Le jeu {name} dans Snoozly : {text}",
+    "games": [
+      {
+        "k": "stroop",
+        "name": "Couleurs",
+        "text": "Touche la couleur que tu vois"
+      },
+      {
+        "k": "math",
+        "name": "Calcul rapide",
+        "text": "Trois réponses rapides"
+      },
+      {
+        "k": "memory",
+        "name": "Mémoire",
+        "text": "Mémorise les cases"
+      },
+      {
+        "k": "words",
+        "name": "Mots",
+        "text": "Trouve les mots du sommeil"
+      },
+      {
+        "k": "average",
+        "name": "Moyennes",
+        "text": "Devine la moyenne"
+      },
+      {
+        "k": "battle",
+        "name": "Duel de calcul",
+        "text": "Bats le robot endormi"
+      },
+      {
+        "k": "pairs",
+        "name": "Paires",
+        "text": "Retourner et associer"
+      },
+      {
+        "k": "connect",
+        "name": "Connecter",
+        "text": "Relie les lettres identiques"
+      }
+    ],
+    "crystals_title": "Chaque bonne nuit compte.",
+    "crystals_lede": "Les bilans, les couchers réguliers et les nuits où le verrou a tenu te font gagner des cristaux. Chacun débloque une récompense, et ensemble ils te font grimper huit niveaux, de Nouveau dormeur à Rêveur de cristal.",
+    "crystals_points": [
+      {
+        "title": "Sons, thèmes et icônes",
+        "text": "Des récompenses comme les sons Tonnerre lointain et Cheminée, les thèmes Aurore boréale et Nébuleuse, et une icône d’app Cristal doré."
+      },
+      {
+        "title": "Deux séries",
+        "text": "Une série de bilans du matin et une série de verrous. Les nuits que tu passes ne comptent pas contre toi."
+      },
+      {
+        "title": "Gratuit pour tous",
+        "text": "Les 16 cristaux et leurs récompenses sont gratuits. Les membres Pro en gagnent aussi."
+      }
+    ],
+    "crystals_alt_back": "Toi : une série de 23 jours, niveau 7 et 13 cristaux sur 16, avec une série de verrous de 10 nuits et des étapes",
+    "crystals_alt_front": "Cristaux : 13 sur 16 obtenus, chacun débloquant une récompense",
+    "pro_eyebrow": "Snoozly Pro",
+    "pro_title": "Comprends tes nuits. Protège-les.",
+    "pro_lede": "Tout ce qu’il faut pour mieux dormir est gratuit. Pro explique ton score, rend le verrou strict et t’offre plus de sons pour t’endormir.",
+    "free_title": "Gratuit",
+    "free_sub": "Toutes tes nuits, couvertes",
+    "free_items": [
+      {
+        "title": "Un coucher qui te ressemble",
+        "text": "Des horaires pour les soirs de semaine et le week-end, une détente et une alarme de réveil."
+      },
+      {
+        "title": "Verrou du coucher",
+        "text": "Les apps que tu choisis se reposent du coucher jusqu’à ton réveil."
+      },
+      {
+        "title": "Ton Score de sommeil",
+        "text": "Chaque matin, à partir de ton bilan et d’Apple Santé."
+      },
+      {
+        "title": "La nuit dernière et ta semaine",
+        "text": "Phases de sommeil, téléphone la nuit et dette de sommeil."
+      },
+      {
+        "title": "Pluie et bruit blanc",
+        "text": "Avec un minuteur qui s’estompe en fondu."
+      },
+      {
+        "title": "Cristaux et récompenses",
+        "text": "Gagne des sons, des thèmes et des icônes d’app."
+      },
+      {
+        "title": "Ajuster ou passer ce soir",
+        "text": "Une nuit change, le reste ne bouge pas."
+      }
+    ],
+    "paid_title": "Snoozly Pro",
+    "paid_sub": "Mensuel ou annuel",
+    "paid_items": [
+      {
+        "title": "Ton score, expliqué",
+        "text": "Vois ce qui a aidé ou pesé chaque nuit, avec un conseil à essayer ensuite."
+      },
+      {
+        "title": "Verrouillage du coucher strict",
+        "text": "Aucun déverrouillage jusqu’au matin, sauf en cas d’urgence."
+      },
+      {
+        "title": "Rapport du verrou du matin",
+        "text": "Combien de fois tu as voulu prendre ton téléphone, et le sommeil gagné."
+      },
+      {
+        "title": "Plus de sons, et un mixeur",
+        "text": "Océan, ventilateur et bruit brun, et jusqu’à trois couches à mélanger."
+      },
+      {
+        "title": "Ton mois complet",
+        "text": "Un calendrier de toutes tes nuits, avec tes scores."
+      },
+      {
+        "title": "Plus d’horaires",
+        "text": "Choisis un coucher différent pour les jours de ton choix."
+      },
+      {
+        "title": "Thèmes Pro et tous les widgets",
+        "text": "Grands fonds et Braise, plus les widgets Détente et Cette semaine."
+      },
+      {
+        "title": "Plus de routines et de respirations",
+        "text": "Respiration carrée et Respiration apaisante, et une routine du matin pour n’importe quel jour."
+      }
+    ],
+    "pro_fine": "Snoozly Pro est un abonnement mensuel ou annuel associé à ton compte Apple. Les prix, et l’éventuel essai gratuit, sont indiqués dans l’App Store pour ta région. L’abonnement se renouvelle automatiquement jusqu’à sa résiliation, et tu peux le résilier à tout moment dans les réglages de ton compte Apple.",
+    "around_title": "Partout sur ton iPhone.",
+    "around": [
+      {
+        "title": "Widgets",
+        "text": "Le compte à rebours de ce soir, ta prochaine alarme et le Score de sommeil de la nuit dernière, sur l’écran d’accueil et l’écran verrouillé. Pro ajoute les widgets Détente et Cette semaine."
+      },
+      {
+        "title": "Activités en direct",
+        "text": "Le Verrou du coucher, ton alarme et le son pour dormir en cours de lecture, sur l’écran verrouillé et dans la Dynamic Island."
+      },
+      {
+        "title": "Siri et Raccourcis",
+        "text": "Fais ton bilan, passe ce soir, lance des sons pour dormir ou ouvre ton horaire, depuis Siri, Raccourcis ou le bouton Action."
+      },
+      {
+        "title": "Centre de contrôle",
+        "text": "Fais ton bilan, passe ce soir, ouvre ton horaire, ou lance et arrête des sons pour dormir d’un simple toucher."
+      },
+      {
+        "title": "Apple Santé",
+        "text": "Snoozly lit ton sommeil, y compris le sommeil profond et paradoxal mesuré par l’Apple Watch. Il n’écrit jamais dans Santé."
+      },
+      {
+        "title": "Accessibilité",
+        "text": "Conçu pour VoiceOver et Texte plus grand, en respectant partout Réduire les animations, Augmenter le contraste et Réduire la transparence."
+      },
+      {
+        "title": "Langues",
+        "text": "Anglais, français, allemand, italien, espagnol, japonais et chinois simplifié."
+      }
+    ],
+    "faq_title": "Avant d’aller te coucher.",
+    "faq_lede": "Encore des questions ? La <a href=\"{support}\">page d’assistance</a> couvre les alarmes, le Verrou du coucher, Apple Santé et bien plus.",
+    "faq": [
+      {
+        "q": "Faut-il créer un compte ?",
+        "a": "Non. Pas d’inscription, aucun identifiant. Ouvre Snoozly, réponds à quelques questions sur tes nuits, et c’est parti."
+      },
+      {
+        "q": "Que fait Snoozly de mes données ?",
+        "a": "Ton horaire, tes bilans et tes scores restent sur ton iPhone. Snoozly n’a ni serveurs, ni publicités, ni outils d’analyse : tes données n’ont nulle part où aller. La <a href=\"{privacy}\">politique de confidentialité</a> donne tous les détails."
+      },
+      {
+        "q": "Comment fonctionne le Verrou du coucher ?",
+        "a": "Tu choisis des apps, des sites web ou des catégories entières comme Réseaux sociaux, et Temps d’écran d’Apple les met au repos du coucher jusqu’à ton réveil. Ouvres-en une, et elle affiche « L’heure de se reposer ». Apple garde tes choix privés : Snoozly ne voit jamais quelles apps tu as choisies ni ce que tu y fais."
+      },
+      {
+        "q": "Puis-je encore utiliser mon téléphone la nuit ?",
+        "a": "Oui. Touche Déverrouiller, donne une raison, maintiens un instant et gagne un petit jeu rapide : tes apps s’ouvrent pendant 15 minutes. En cas d’urgence, elles s’ouvrent immédiatement. Dans les réglages, tu peux rendre le déverrouillage plus facile (Doux) ou plus exigeant (Strict, avec Pro). Les appels et tout ce qu’iOS garde disponible ne sont jamais bloqués."
+      },
+      {
+        "q": "L’alarme sonne-t-elle si mon téléphone est en mode silencieux ?",
+        "a": "Oui. L’alarme de réveil de Snoozly sonne à l’heure choisie, même quand ton iPhone est en mode silencieux, et continue jusqu’à ce que tu l’arrêtes ou que tu touches Répéter. Autorise les alarmes pour Snoozly quand l’app te le demande."
+      },
+      {
+        "q": "Snoozly a-t-il besoin d’Apple Santé ou d’une Apple Watch ?",
+        "a": "Non. Sans eux, Snoozly se base sur ton horaire et ton bilan. Avec Apple Santé, ton Score de sommeil tient aussi compte de l’heure réelle de ton endormissement et de ta durée de sommeil, ainsi que du sommeil profond et paradoxal mesuré par l’Apple Watch. Snoozly se contente de lire ton sommeil, sans jamais rien écrire."
+      },
+      {
+        "q": "Comment mon Score de sommeil est-il calculé ?",
+        "a": "Il est sur 100 et repose sur quatre éléments : ta durée de sommeil par rapport à ton objectif, le temps écoulé entre l’heure du coucher et ton endormissement, ton niveau de repos, et ta routine, qui tient compte de ta détente, du verrou et de l’usage du téléphone après le coucher. Ce que Snoozly ne sait pas est laissé de côté, jamais deviné."
+      },
+      {
+        "q": "Que sont les cristaux ?",
+        "a": "Des étapes que tu franchis grâce à de bonnes habitudes, comme une série de 7 jours de bilans ou une semaine de couchers réguliers. Chacun débloque un son pour dormir, un thème ou une icône d’app, et ils sont gratuits pour tous."
+      },
+      {
+        "q": "Puis-je faire une pause d’une nuit ?",
+        "a": "Oui. Maintiens Passer ce soir, et la détente comme le Verrou du coucher prennent une nuit de repos. Tout reprend demain. Pour modifier seulement les horaires de ce soir, choisis plutôt Ajuster ce soir."
+      },
+      {
+        "q": "Que comprend Snoozly Pro ?",
+        "a": "Ton score expliqué, le Verrouillage du coucher strict, un rapport du verrou chaque matin, plus de sons et un mixeur, ton mois complet, plus d’horaires, les thèmes Pro et tous les widgets. Snoozly fonctionne pleinement sans."
+      },
+      {
+        "q": "Quels iPhone et quelles langues sont pris en charge ?",
+        "a": "Snoozly nécessite iOS 26 ou version ultérieure. L’app est disponible en anglais, français, allemand, italien, espagnol, japonais et chinois simplifié."
+      },
+      {
+        "q": "Snoozly est-il une app médicale ?",
+        "a": "Non. Snoozly t’aide à prendre des habitudes de sommeil plus régulières, mais il ne pose aucun diagnostic et ne soigne rien. Si ton sommeil t’inquiète, parles-en à un médecin."
+      }
+    ]
+  },
+  "support": {
+    "title": "Comment pouvons-nous t’aider ?",
+    "lede": "Alarmes, rappels, Verrou du coucher, Apple Santé ou Snoozly Pro : voici les solutions aux questions les plus fréquentes.",
+    "topics": "Sujets",
+    "fixes": [
+      {
+        "q": "Mon alarme n’a pas sonné",
+        "steps": [
+          "Dans l’app Réglages, ouvre <b>Snoozly</b> et vérifie que les <b>Alarmes</b> sont autorisées.",
+          "Dans Snoozly, ouvre l’horaire et vérifie que l’<b>Alarme de réveil</b> est activée dans l’horaire de cette nuit-là.",
+          "Vérifie que la nuit n’a pas été passée. Passer une nuit désactive aussi l’alarme du lendemain matin.",
+          "L’alarme sonne même quand ton iPhone est en mode silencieux : une alarme manquée vient donc presque toujours d’une autorisation ou d’un réglage de l’horaire."
+        ]
+      },
+      {
+        "q": "Les rappels n’arrivent pas",
+        "steps": [
+          "Dans l’app Réglages, ouvre <b>Notifications → Snoozly</b> et autorise les notifications.",
+          "Dans Snoozly, ouvre <b>Toi → Réglages → Rappels</b> et vérifie que les rappels du coucher sont activés.",
+          "Un mode de concentration comme Sommeil peut retenir les notifications. Autorise Snoozly dans ce mode si tu veux recevoir les rappels de détente."
+        ]
+      },
+      {
+        "q": "Le Verrou du coucher ne verrouille pas mes apps",
+        "steps": [
+          "Le Verrou du coucher a besoin d’accéder à Temps d’écran. Dans Snoozly, ouvre <b>Toi → Réglages → Verrou du coucher</b> et touche <b>Applis</b> pour que l’autorisation te soit redemandée.",
+          "Choisis au moins une app, une catégorie ou un site web. Si rien n’est choisi, rien n’est verrouillé.",
+          "Active <b>Verrouiller auto au coucher</b>, ou lance-le toi-même avec <b>Verrouiller</b> dans Ce soir.",
+          "Le verrou fonctionne du coucher jusqu’à ton réveil, les nuits prévues dans ton horaire et non passées."
+        ]
+      },
+      {
+        "q": "Comment ouvrir mes apps la nuit ?",
+        "steps": [
+          "Dans Ce soir, touche <b>Déverrouiller</b> et choisis une raison. Maintiens un instant, puis gagne un petit jeu rapide. Tes apps s’ouvrent pendant 15 minutes, puis se reverrouillent toutes seules.",
+          "Choisis <b>Urgence</b> et tes apps s’ouvrent immédiatement, sans appui maintenu ni jeu.",
+          "Pour changer la difficulté du déverrouillage, ouvre <b>Toi → Réglages → Verrou du coucher</b> et choisis Doux, Standard ou Strict. Strict fait partie de Snoozly Pro et ne s’ouvre qu’en cas d’urgence."
+        ]
+      },
+      {
+        "q": "Snoozly ne voit pas mon sommeil dans Apple Santé",
+        "steps": [
+          "Dans Snoozly, ouvre <b>Toi → Réglages</b> et active <b>Santé</b>.",
+          "Ouvre l’app Santé, touche ta photo de profil, puis <b>Apps → Snoozly</b>, et active <b>Sommeil</b>.",
+          "Apple Santé a besoin de données de sommeil à partager. Porte ton Apple Watch pour dormir, ou active un horaire de sommeil dans l’app Santé.",
+          "La nuit dernière peut mettre un peu de temps à apparaître après ton réveil."
+        ]
+      },
+      {
+        "q": "Mon widget ne se met pas à jour",
+        "steps": [
+          "Ouvre Snoozly une fois pour que le widget reçoive ton dernier horaire.",
+          "C’est iOS qui décide de la fréquence d’actualisation des widgets : les changements peuvent mettre quelques minutes à apparaître.",
+          "Pour ajouter un widget, maintiens le doigt sur ton écran d’accueil, touche <b>Modifier</b>, puis <b>Ajouter un widget</b>, et recherche Snoozly.",
+          "Les widgets Détente et Cette semaine font partie de Snoozly Pro."
+        ]
+      },
+      {
+        "q": "J’ai acheté Snoozly Pro, mais il reste verrouillé",
+        "steps": [
+          "Dans Snoozly, ouvre <b>Toi → Réglages</b> et touche <b>Restaurer les achats</b>.",
+          "Vérifie que l’App Store utilise le même compte Apple que celui avec lequel tu as souscrit l’abonnement.",
+          "Abonnement souscrit sur un autre iPhone ? Restaurer les achats débloque aussi Pro sur celui-ci, avec le même compte Apple."
+        ]
+      },
+      {
+        "q": "Comment résilier Snoozly Pro ?",
+        "steps": [
+          "Ouvre l’app Réglages, touche ton nom, puis <b>Abonnements</b>, et choisis Snoozly.",
+          "Résilie au moins 24 heures avant ta date de renouvellement pour que la période suivante ne te soit pas facturée.",
+          "Les remboursements sont gérés par Apple. Tu peux en demander un sur reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Je veux juste modifier ce soir",
+        "steps": [
+          "Dans Ce soir, touche le menu <b>•••</b> et choisis <b>Ajuster ce soir</b> pour modifier le coucher, le réveil, l’alarme, les rappels ou le Verrou du coucher de ce soir. Ton horaire de la semaine reste le même, et tout revient à la normale après ton réveil.",
+          "Pour faire une pause d’une nuit, choisis <b>Passer ce soir</b> et maintiens. La détente et le Verrou du coucher sont désactivés pour ce soir uniquement."
+        ]
+      }
+    ],
+    "more_faq": "FAQ",
+    "more_privacy": "Politique de confidentialité",
+    "more_terms": "Conditions d’utilisation"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "lede": "En bref : Snoozly garde sur ton iPhone ce que tu lui confies. Pas de compte, pas de pistage, et rien ne nous est envoyé.",
+    "sections": [
+      {
+        "h": "Notre approche",
+        "p": [
+          "Snoozly est conçu pour fonctionner sans compte et pour garder sur ton iPhone ce que tu lui confies. Le développeur de Snoozly ne collecte, ne reçoit ni ne stocke tes informations personnelles. Snoozly ne contient aucun code réseau qui lui soit propre. Cette politique explique ce que l’app utilise, pourquoi, et comment tu en gardes le contrôle."
+        ]
+      },
+      {
+        "h": "Ce qui reste sur ton iPhone",
+        "p": [
+          "Pour planifier tes nuits et calculer ton Score de sommeil, Snoozly enregistre les éléments suivants sur ton appareil :"
+        ],
+        "ul": [
+          "Tes horaires de sommeil : heures de coucher, durée de la détente, heures de réveil, alarmes et réglages de répétition, tout ajustement de ce soir et tout décalage progressif du coucher.",
+          "Tes routines du soir et du matin, et les étapes que tu coches.",
+          "Tes bilans du matin : comment tu as dormi, comment tu te sentais, toute note que tu as écrite, et le Score de sommeil calculé pour chaque nuit.",
+          "Un historique du Verrou du coucher de chaque nuit : quand il a commencé et pris fin, quand tu l’as déverrouillé, les raisons choisies, et quand tu as essayé d’ouvrir une app verrouillée.",
+          "Tes cristaux, niveaux, séries et récompenses, ton nom de profil, ton âge, ton icône ou ta photo, et tes préférences dans l’app."
+        ],
+        "p2": [
+          "Ces informations sont partagées uniquement avec les widgets, les Activités en direct et les extensions de Snoozly sur le même appareil, via un groupe d’apps. Elles ne sont jamais envoyées, ni à nous ni à qui que ce soit, et Snoozly n’utilise pas iCloud."
+        ]
+      },
+      {
+        "h": "Apple Santé",
+        "p": [
+          "Si tu connectes Apple Santé, Snoozly demande à <strong>lire</strong> tes données de sommeil, et rien d’autre. Il utilise ces données sur ton appareil pour montrer combien de temps et à quel point tu as bien dormi, tes phases de sommeil, l’heure de ton endormissement et de ton réveil, et pour calculer ton Score de sommeil et certains cristaux. Snoozly n’écrit jamais dans Apple Santé.",
+          "Les données de santé ne sont pas utilisées à des fins publicitaires ou marketing, ne sont pas partagées avec des tiers et ne quittent jamais ton appareil par l’intermédiaire de Snoozly. Tu peux arrêter le partage à tout moment dans l’app Santé : touche ta photo de profil, puis Apps, puis Snoozly."
+        ]
+      },
+      {
+        "h": "Temps d’écran et Verrou du coucher",
+        "p": [
+          "Le Verrou du coucher utilise Temps d’écran d’Apple pour mettre au repos les apps, catégories et sites web que tu choisis, du coucher jusqu’à ton réveil. Apple garde tes choix privés : Snoozly ne reçoit qu’un jeton anonyme pour chacun d’eux, il ne peut donc pas savoir de quelles apps il s’agit ni ce que tu y fais.",
+          "Pour tenir compte de l’usage du téléphone après le coucher dans ton Score de sommeil, Snoozly demande à Temps d’écran de le prévenir quand ton temps d’écran total dépasse certains seuils, comme 5 ou 15 minutes. Il ne sait jamais quelles apps tu as utilisées. La carte Téléphone la nuit est affichée par Temps d’écran d’Apple dans une extension séparée et privée : elle montre ton temps d’écran heure par heure et ta première prise en main, et ces informations ne sont jamais accessibles à Snoozly lui-même.",
+          "Tu peux retirer à Snoozly l’accès à Temps d’écran à tout moment dans l’app Réglages."
+        ]
+      },
+      {
+        "h": "Notifications, alarmes et sons pour dormir",
+        "p": [
+          "Les rappels de détente et du coucher, le rappel de bilan et ton alarme de réveil sont programmés sur ton appareil à l’aide des services de notification et d’alarme d’Apple. Les sons pour dormir sont lus sur ton appareil. Rien de tout cela ne nécessite de connexion Internet ni ne nous envoie d’informations."
+        ]
+      },
+      {
+        "h": "Appareil photo et photos",
+        "p": [
+          "Si tu choisis d’ajouter une photo de profil, Snoozly utilise l’appareil photo ou la photo que tu sélectionnes uniquement pour créer cette image. La photo est enregistrée sur ton appareil et n’est envoyée nulle part."
+        ]
+      },
+      {
+        "h": "Achats",
+        "p": [
+          "Snoozly Pro est vendu via l’App Store d’Apple. Apple traite ton paiement et gère ton abonnement ; nous ne recevons jamais tes informations de paiement. L’app vérifie le statut de ton abonnement auprès d’Apple, sur ton appareil, pour débloquer les fonctionnalités Pro."
+        ]
+      },
+      {
+        "h": "Siri, Raccourcis et widgets",
+        "p": [
+          "Quand tu utilises Snoozly avec Siri, Raccourcis, le Centre de contrôle, les widgets ou les Activités en direct, ces fonctionnalités sont fournies par Apple et s’exécutent sur ton appareil. Apple traite les éventuelles données concernées conformément à sa propre politique de confidentialité."
+        ]
+      },
+      {
+        "h": "Ce que nous ne faisons pas",
+        "p": [
+          "Snoozly n’a ni compte, ni publicité, ni outils tiers d’analyse, de pistage ou de rapport de plantage. Nous ne vendons, ne louons ni ne partageons tes informations personnelles, et nous ne te suivons pas à travers les apps ou les sites web d’autres entreprises."
+        ]
+      },
+      {
+        "h": "Tu gardes le contrôle",
+        "p": [
+          "Tu peux modifier tes bilans, routines, horaires et ton profil dans l’app, et désactiver l’accès à Apple Santé, à Temps d’écran, aux notifications, aux alarmes et à l’appareil photo dans l’app Réglages. Supprimer Snoozly efface ses données de ton appareil. Si tu sauvegardes ton iPhone sur iCloud ou sur un ordinateur, Apple peut inclure les données de Snoozly dans cette sauvegarde, qui reste sous ton contrôle."
+        ]
+      },
+      {
+        "h": "Enfants",
+        "p": [
+          "Snoozly ne s’adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune information personnelle, auprès de qui que ce soit."
+        ]
+      },
+      {
+        "h": "Modifications de cette politique",
+        "p": [
+          "Si Snoozly change sa façon de traiter les informations, cette politique sera mise à jour et la date en haut de cette page changera. Les changements importants seront aussi signalés dans les notes de version de l’app."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "lede": "L’accord entre toi et Snoozly, écrit pour être lu.",
+    "sections": [
+      {
+        "h": "Utiliser Snoozly",
+        "p": [
+          "Ces conditions s’appliquent à ton utilisation de l’app Snoozly et de ce site web. En téléchargeant ou en utilisant Snoozly, tu les acceptes. Si tu n’es pas d’accord, merci de ne pas utiliser l’app. Ton utilisation de l’app est également régie par le Contrat de licence utilisateur final des applications sous licence d’Apple ; en cas de conflit avec celui-ci, les présentes conditions s’appliquent dans la mesure permise par la loi."
+        ]
+      },
+      {
+        "h": "Pas un avis médical",
+        "p": [
+          "Snoozly est un outil de bien-être conçu pour t’aider à prendre de meilleures habitudes de sommeil. Ce n’est pas un dispositif médical, et il ne diagnostique, ne traite ni ne prévient aucune maladie ou affection. Les Scores de sommeil, la dette de sommeil, les phases de sommeil et les conseils sont des estimations fondées sur ce que tu enregistres et, si tu la connectes, sur les données d’Apple Santé. Ils ne constituent pas un avis médical. Si tu as du mal à dormir, si tu ronfles fort, si tu as très sommeil pendant la journée ou si tu penses avoir un trouble du sommeil, parles-en à un médecin ou à un autre professionnel de santé qualifié."
+        ]
+      },
+      {
+        "h": "Alarmes et rappels",
+        "p": [
+          "Les alarmes et rappels de Snoozly dépendent des réglages, des autorisations, de la batterie et de la version logicielle de ton iPhone, ainsi que d’autres conditions indépendantes de notre volonté. Ne compte pas sur Snoozly comme seul moyen de te réveiller pour quelque chose d’important, comme un vol, une prise de poste ou une prise de médicament. Snoozly n’est pas responsable d’une alarme ou d’un rappel manqué."
+        ]
+      },
+      {
+        "h": "Verrou du coucher",
+        "p": [
+          "Le Verrou du coucher met au repos les apps que tu choisis à l’aide de Temps d’écran d’Apple. Tu décides quelles apps se reposent et à quel point elles sont difficiles à déverrouiller, et tu peux modifier ces choix ou désactiver le verrou à tout moment. N’y inclus pas d’apps dont tu pourrais avoir besoin en cas d’urgence. Les appels d’urgence et les autres fonctions qu’iOS garde disponibles ne sont pas bloqués."
+        ]
+      },
+      {
+        "h": "Abonnements Snoozly Pro",
+        "p": [
+          "Snoozly Pro est un abonnement facultatif à renouvellement automatique, facturé chaque mois ou chaque année sur ton compte Apple, au prix affiché dans l’App Store avant ta confirmation. Il se renouvelle automatiquement, sauf si tu le résilies au moins 24 heures avant la fin de la période en cours, et le renouvellement est facturé sur ton compte dans les 24 heures précédant la fin de la période. Tu peux gérer ou résilier ton abonnement dans les réglages de ton compte Apple. Si un essai gratuit est proposé, toute partie non utilisée de celui-ci prend fin lorsque tu souscris un abonnement. Les paiements et les remboursements sont gérés par Apple, selon ses propres conditions."
+        ]
+      },
+      {
+        "h": "Utilisation acceptable",
+        "p": [
+          "N’utilise pas Snoozly à des fins illégales, et n’essaie pas de copier, de modifier, de faire de l’ingénierie inverse ou de perturber le fonctionnement de l’app, sauf dans la mesure où la loi le permet. Nous pouvons modifier, suspendre ou arrêter tout ou partie de Snoozly à tout moment."
+        ]
+      },
+      {
+        "h": "Propriété",
+        "p": [
+          "Snoozly, son nom, son personnage endormi, ses illustrations, ses sons et son logiciel appartiennent à Dante D’Abramo et sont protégés par le droit d’auteur et d’autres lois. Utiliser l’app ne te confère aucun droit de propriété sur ces éléments. Apple, iPhone, Apple Santé, Temps d’écran et Siri sont des marques d’Apple Inc."
+        ]
+      },
+      {
+        "h": "Services tiers",
+        "p": [
+          "Certaines fonctionnalités reposent sur des services fournis par Apple, notamment Apple Santé, Temps d’écran, les notifications, les alarmes, Siri, les widgets et l’App Store. Leur disponibilité et leurs conditions sont fixées par Apple et peuvent changer, ce qui peut avoir une incidence sur le fonctionnement de ces fonctionnalités."
+        ]
+      },
+      {
+        "h": "Exclusions et responsabilité",
+        "p": [
+          "Snoozly est fourni « en l’état », sans aucune garantie de fonctionnement ininterrompu, d’absence d’erreurs ou d’adéquation à un usage particulier. Dans toute la mesure permise par la loi, Dante D’Abramo ne saurait être tenu responsable d’aucun dommage indirect, accessoire ou consécutif résultant de ton utilisation de Snoozly. Rien dans ces conditions ne limite les droits auxquels tu ne peux pas renoncer en vertu des lois de protection des consommateurs."
+        ]
+      },
+      {
+        "h": "Modifications et contact",
+        "p": [
+          "Ces conditions peuvent être mises à jour de temps à autre. Lorsqu’elles changent, la date en haut de cette page change aussi, et continuer à utiliser Snoozly vaut acceptation des conditions mises à jour. Pour obtenir de l’aide avec l’app, consulte la <a href=\"{support}\">page d’assistance</a>."
+        ]
+      }
+    ]
+  }
+}

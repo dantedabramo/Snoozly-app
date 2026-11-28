@@ -8,7 +8,7 @@
   var hasGsap=!!(window.gsap&&window.ScrollTrigger&&window.SplitText);
   var MOTION=hasGsap&&!reduced;
   var root=document.documentElement;
-  if(MOTION)root.classList.add('anim');
+  root.classList.add(MOTION?'anim':'static');
   if(hasGsap){gsap.registerPlugin(ScrollTrigger);gsap.registerPlugin(SplitText)}
 
   var S=window.SNZ={MOTION:MOTION,reduced:reduced,hasGsap:hasGsap,lenis:null,$:$,$$:$$};
@@ -38,6 +38,28 @@
     if(id!=='top'&&!el)return;
     S.scrollTo(el?Math.max(0,el.getBoundingClientRect().top+window.scrollY-(id==='night'?40:70)):0,opts);
   };
+
+  /* ---------- Languages ---------- */
+  /* Remember a language picked by hand, and send first-time visitors to their own language once. */
+  var FOLDERS={fr:'fr/',de:'de/',es:'es/',it:'it/',ja:'ja/','zh-hans':'zh-hans/','zh-cn':'zh-hans/','zh-sg':'zh-hans/','zh':'zh-hans/'};
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-lang]');if(a)store('snz-lang',a.dataset.lang)});
+  (function(){
+    if(document.body.dataset.lang!=='en'||store('snz-lang'))return;
+    if(document.referrer&&document.referrer.indexOf(location.host)>-1)return;
+    var prefs=navigator.languages||[navigator.language||'en'];
+    for(var i=0;i<prefs.length;i++){
+      var tag=String(prefs[i]).toLowerCase(),base=tag.split('-')[0];
+      if(base==='en')return;
+      var folder=FOLDERS[tag]||(base!=='zh'?FOLDERS[base]:null);
+      if(folder){var file=location.pathname.split('/').pop()||'index.html';location.replace(new URL(folder+file+location.hash,location.href).href);return}
+    }
+  })();
+  var langMenu=$('.lang');
+  if(langMenu){
+    document.addEventListener('click',function(e){if(langMenu.open&&!e.target.closest('.lang'))langMenu.open=false});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&langMenu.open){langMenu.open=false;$('summary',langMenu).focus()}});
+  }
 
   /* ---------- The bar ---------- */
   var bar=$('#bar'),btn=$('.menu-btn'),menu=$('#menu');

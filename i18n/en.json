@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "language_name": "English",
+    "home_title": "Snoozly — Put the phone down. Actually fall asleep.",
+    "home_description": "Snoozly is a sleep routine app for iPhone. A calm wind-down, a Bedtime Lock that rests your apps until morning, an alarm that rings on silent, sleep sounds and a Sleep Score every morning. No account needed.",
+    "support_title": "Support — Snoozly",
+    "support_description": "Help with Snoozly: alarms, reminders, Bedtime Lock, Apple Health, widgets and Snoozly Pro.",
+    "privacy_title": "Privacy policy — Snoozly",
+    "privacy_description": "How Snoozly handles your information: everything stays on your iPhone, with no account and no tracking.",
+    "terms_title": "Terms of use — Snoozly",
+    "terms_description": "The terms for using Snoozly and Snoozly Pro.",
+    "ld_description": "A sleep routine app for iPhone: a calm wind-down, Bedtime Lock, a wake-up alarm, sleep sounds and a Sleep Score every morning."
+  },
+  "common": {
+    "skip_link": "Skip to content",
+    "home_label": "Snoozly home",
+    "nav_night": "The night",
+    "nav_mornings": "Mornings",
+    "nav_pro": "Pro",
+    "nav_faq": "FAQ",
+    "nav_support": "Support",
+    "menu": "Menu",
+    "sections": "Sections",
+    "get": "Get Snoozly",
+    "get_long": "Get Snoozly on the App Store",
+    "app_store_alt": "Download on the App Store",
+    "language": "Language",
+    "back": "Back to Snoozly",
+    "on_this_page": "On this page",
+    "updated": "Last updated November 27, 2026",
+    "foot_title": "Ready for a better night?",
+    "foot_text": "Snoozly is free to download for iPhone.",
+    "foot_nav": "Footer",
+    "foot_pro": "Snoozly Pro",
+    "foot_privacy": "Privacy",
+    "foot_terms": "Terms",
+    "rights": "Dante D’Abramo. All rights reserved.",
+    "trademarks": "Apple, iPhone, Apple Watch, Apple Health and Screen Time are trademarks of Apple Inc.",
+    "legal_note": "This translation is provided for convenience. If it differs from the <a href=\"{en_page}\">English version</a>, the English version applies."
+  },
+  "home": {
+    "hero_l1": "Put the phone down.",
+    "hero_l2": "Actually fall asleep.",
+    "hero_sub": "Snoozly eases you into bed with a calm wind-down, rests the apps that keep you up until morning, and shows how you really slept.",
+    "hero_walk": "Walk through a night",
+    "hero_note": "For iPhone · No account needed · Free to download",
+    "night_title": "One night with Snoozly.",
+    "night_lede": "From the plan in the afternoon to your score over breakfast.",
+    "stops": [
+      {
+        "time": "4:20",
+        "ampm": "PM",
+        "shot": "day",
+        "tag": "Tonight",
+        "title": "Bedtime, counted down.",
+        "text": "Tonight at a glance: when wind-down starts, when your apps go to bed, and when you wake up. Change just tonight, or skip it, and the rest of your week stays put.",
+        "alt": "Tonight in the afternoon: bedtime in 6 hours 10 minutes, with wind-down at 10:00 PM, bed and Bedtime Lock at 10:30 PM and wake-up at 7:00 AM"
+      },
+      {
+        "time": "10:00",
+        "ampm": "PM",
+        "shot": "winddown",
+        "tag": "Wind-down",
+        "title": "A gentle nudge, then a calm checklist.",
+        "text": "Half an hour before bed, tonight’s routine is ready to check off: lay out tomorrow, brush your teeth, put the phone away, read a little. Tap Start breathing for a guided 4-7-8 session.",
+        "alt": "Wind-down: bedtime in 23 minutes, Bedtime Lock starting on its own at 10:30, and a five-step wind-down routine"
+      },
+      {
+        "time": "10:30",
+        "ampm": "PM",
+        "shot": "locked",
+        "tag": "Bedtime Lock",
+        "title": "Your phone goes to bed too.",
+        "text": "At bedtime, the apps you picked rest until morning, through Apple’s Screen Time. Open one and it simply says Time to rest. Apple keeps your choices private, so Snoozly never sees which apps they are.",
+        "alt": "Bedtime Lock: locked since 10:30 and locked until 7:00, with a countdown, 5 apps and 2 categories resting, and a 9-night streak"
+      },
+      {
+        "time": "10:30",
+        "ampm": "PM",
+        "shot": "sounds",
+        "tag": "Sleep sounds",
+        "title": "Rain on. Phone down.",
+        "text": "Rain or white noise, with a timer that fades out as you drift off. Pro adds ocean, fan and brown noise, and a mixer that layers up to three sounds. Crystals unlock five more, like Distant Thunder and Fireplace.",
+        "alt": "Sleep Sounds: Rain selected, a 45 minute timer, and the sounds Rain, Ocean, Fan, Brown Noise and White Noise"
+      },
+      {
+        "time": "11:52",
+        "ampm": "PM",
+        "shot": "unlock",
+        "tag": "Still awake?",
+        "title": "Need your phone? Say why first.",
+        "text": "Unlocking asks for a reason, a short hold and one quick game. Your apps open for 15 minutes, then lock again on their own. Emergencies open right away.",
+        "alt": "Why do you need your phone? The reasons Emergency, Need it for work and Just scrolling, with Unlock 15 min, End for tonight and Stay locked"
+      },
+      {
+        "time": "7:00",
+        "ampm": "AM",
+        "am": true,
+        "shot": "checkin",
+        "tag": "Wake-up",
+        "title": "Good morning. How did you sleep?",
+        "text": "Your alarm rings at the time you chose, even when your iPhone is on silent. Then two quick taps tell Snoozly how you slept and how you feel right now.",
+        "alt": "The morning check-in: How did you sleep? answered Well, and And right now? answered Fresh"
+      },
+      {
+        "time": "7:31",
+        "ampm": "AM",
+        "am": true,
+        "shot": "morning",
+        "tag": "Sleep Score",
+        "title": "Your night, in one number.",
+        "text": "How long you slept, when you fell asleep, how rested you feel, and whether you wound down and the lock held, rolled into a score out of 100. Anything Snoozly doesn’t know is left out, never guessed.",
+        "alt": "Tonight in the morning: a Sleep Score of 94, Excellent night, with Duration 100, Timing 85, Rest 95 and Routine 90"
+      }
+    ],
+    "stmt": "Snoozly will tell you when it’s time to wind down. <em>Nothing else, no spam.</em>",
+    "facts": [
+      "No account to make",
+      "Nothing leaves your iPhone",
+      "No ads, no tracking",
+      "In seven languages"
+    ],
+    "wall_title": "Every morning, a little clearer.",
+    "wall_lede": "Apple Health, your check-in and the night’s lock turn into a score you can actually act on.",
+    "tiles": [
+      {
+        "shot": "sleep",
+        "title": "Last night, in stages",
+        "pro": false,
+        "text": "When you fell asleep and woke up, with deep, core and REM sleep from Apple Health, and your whole week at a glance.",
+        "alt": "Sleep: 8 hours 3 minutes last night, from 10:45 PM to 7:00 AM, with sleep stages and a chart of the week"
+      },
+      {
+        "shot": "highlights",
+        "title": "Your score, explained",
+        "pro": true,
+        "text": "What helped and what hurt each night, from sleep and bedtime to your phone, with one tip to try next.",
+        "alt": "Sleep Score highlights: sleep, fell asleep, wind-down, Bedtime Lock, phone after bedtime and morning feel, each rated"
+      },
+      {
+        "shot": "lockreport",
+        "title": "Morning lock report",
+        "pro": true,
+        "text": "How long your apps rested, every time you reached for one, and the sleep you gained.",
+        "alt": "Lock Report: apps locked for 8 hours 30 minutes, held all night, with 0 unlocks and a 10-night streak"
+      },
+      {
+        "shot": "phone",
+        "title": "Phone at night",
+        "pro": false,
+        "text": "Your phone time by the hour, your last use and your first pickup, from Screen Time. Never which apps.",
+        "alt": "Phone at night: 1 hour 8 minutes of phone time last night, last use in the 10 PM hour, first pickup at 7:06 AM, and the night hour by hour"
+      },
+      {
+        "shot": "debt",
+        "title": "Sleep debt, and a way back",
+        "pro": false,
+        "text": "How far behind your goal you are this week, and the earlier bedtime that closes the gap.",
+        "alt": "Sleep debt: 1 hour 2 minutes behind this week. Going to bed 20 minutes earlier for 4 nights closes it"
+      },
+      {
+        "shot": "month",
+        "title": "Your full month",
+        "pro": true,
+        "text": "Every night on a calendar, colored by time asleep or Sleep Score.",
+        "alt": "Your month: November 2026, with 26 nights, an average of 7 hours 55 minutes and 22 nights on goal"
+      }
+    ],
+    "week_title": "Weeknights early, weekends late.",
+    "week_lede": "Drag bedtime and wake-up around the dial. Weeknights and weekends each get their own times and wake-up alarm, and Snoozly tells you if they meet your sleep goal.",
+    "week_points": [
+      {
+        "title": "Gradual shift",
+        "text": "Want an earlier bedtime? Snoozly moves it a few minutes at a time, so your body has time to adjust."
+      },
+      {
+        "title": "Just tonight",
+        "text": "Change tonight’s bedtime, wake-up, alarm or lock without touching the rest of your week. Everything goes back after you wake."
+      },
+      {
+        "title": "More schedules",
+        "pro": true,
+        "text": "A different bedtime for any day you choose."
+      }
+    ],
+    "week_alt_back": "Schedule: a dial from 10:30 PM to 7:00 AM, 8 hours 30 minutes that meets the 8 hour goal, with Weeknights and Weekend schedules",
+    "week_alt_front": "Gradual shift: pick your new bedtime, then choose a pace: Gentle, Steady or Quick",
+    "game_title": "Want back in? Play first.",
+    "game_lede": "Bedtime Lock doesn’t make your phone impossible to use, just less automatic. Give a reason, hold for a moment, then win one of eight little games. Every unlock picks a game at random, so your thumb can’t learn it by heart.",
+    "game_points": [
+      {
+        "title": "Gentle, Standard or Strict",
+        "text": "Gentle unlocks with a tap. Standard asks for a reason, a hold and a game. Strict, with Pro, stays shut until morning, except for emergencies."
+      },
+      {
+        "title": "Taking a night off?",
+        "text": "Hold Skip tonight and wind-down and Bedtime Lock rest for one night. Everything is back tomorrow."
+      }
+    ],
+    "games_eyebrow": "The unlock games",
+    "games_alt": "The {name} game in Snoozly: {text}",
+    "games": [
+      {
+        "k": "stroop",
+        "name": "Colors",
+        "text": "Tap the color you see"
+      },
+      {
+        "k": "math",
+        "name": "Quick Math",
+        "text": "Three quick answers"
+      },
+      {
+        "k": "memory",
+        "name": "Memory",
+        "text": "Remember the tiles"
+      },
+      {
+        "k": "words",
+        "name": "Words",
+        "text": "Find the sleepy words"
+      },
+      {
+        "k": "average",
+        "name": "Averages",
+        "text": "Guess the average"
+      },
+      {
+        "k": "battle",
+        "name": "Math Battle",
+        "text": "Beat the sleepy bot"
+      },
+      {
+        "k": "pairs",
+        "name": "Pairs",
+        "text": "Flip and match"
+      },
+      {
+        "k": "connect",
+        "name": "Connect",
+        "text": "Link the matching letters"
+      }
+    ],
+    "crystals_title": "Good nights add up.",
+    "crystals_lede": "Check-ins, steady bedtimes and nights the lock held earn crystals. Each one unlocks a reward, and together they take you up eight levels, from New Sleeper to Crystal Dreamer.",
+    "crystals_points": [
+      {
+        "title": "Sounds, themes and icons",
+        "text": "Rewards like the Distant Thunder and Fireplace sounds, the Aurora and Nebula themes, and a Gold Crystal app icon."
+      },
+      {
+        "title": "Two streaks",
+        "text": "A morning check-in streak and a lock streak. Nights you skip don’t count against you."
+      },
+      {
+        "title": "Free for everyone",
+        "text": "All 16 crystals and their rewards are free. Pro members earn them too."
+      }
+    ],
+    "crystals_alt_back": "You: a 23-day streak, level 7 and 13 of 16 crystals, with a 10-night lock streak and milestones",
+    "crystals_alt_front": "Crystals: 13 of 16 earned, each one unlocking a reward",
+    "pro_eyebrow": "Snoozly Pro",
+    "pro_title": "Know your nights. Protect them.",
+    "pro_lede": "Everything you need for a better night is free. Pro explains your score, makes the lock strict, and gives you more to fall asleep to.",
+    "free_title": "Free",
+    "free_sub": "Every night, covered",
+    "free_items": [
+      {
+        "title": "A bedtime that fits you",
+        "text": "Weeknight and weekend schedules, a wind-down and a wake-up alarm."
+      },
+      {
+        "title": "Bedtime Lock",
+        "text": "The apps you pick rest from bedtime until you wake."
+      },
+      {
+        "title": "Your Sleep Score",
+        "text": "Every morning, from your check-in and Apple Health."
+      },
+      {
+        "title": "Last night and your week",
+        "text": "Sleep stages, phone at night and sleep debt."
+      },
+      {
+        "title": "Rain and white noise",
+        "text": "With a timer that fades out."
+      },
+      {
+        "title": "Crystals and rewards",
+        "text": "Earn sounds, themes and app icons."
+      },
+      {
+        "title": "Adjust or skip tonight",
+        "text": "One night changes, the rest stay put."
+      }
+    ],
+    "paid_title": "Snoozly Pro",
+    "paid_sub": "Monthly or yearly",
+    "paid_items": [
+      {
+        "title": "Your score, explained",
+        "text": "See what helped or hurt each night, with one tip to try next."
+      },
+      {
+        "title": "Strict Bedtime Lock",
+        "text": "No unlocks until morning, except for emergencies."
+      },
+      {
+        "title": "Morning lock report",
+        "text": "How many times you reached for your phone, and the sleep you gained."
+      },
+      {
+        "title": "More sounds, plus a mixer",
+        "text": "Ocean, fan and brown noise, and up to three layers you blend together."
+      },
+      {
+        "title": "Your full month",
+        "text": "A calendar of every night, with your scores."
+      },
+      {
+        "title": "More schedules",
+        "text": "Set a different bedtime for any day you choose."
+      },
+      {
+        "title": "Pro themes and all widgets",
+        "text": "Deep Sea and Ember, plus the Wind-down and This Week widgets."
+      },
+      {
+        "title": "More routines and breathing",
+        "text": "Box and Calm breathing, and a morning routine for any day."
+      }
+    ],
+    "pro_fine": "Snoozly Pro is a monthly or yearly subscription through your Apple Account. Prices, and any free trial, are shown in the App Store for your region. It renews automatically until cancelled, and you can cancel anytime in your Apple Account settings.",
+    "around_title": "Around your iPhone.",
+    "around": [
+      {
+        "title": "Widgets",
+        "text": "Tonight’s countdown, your next alarm and last night’s Sleep Score, on the Home Screen and Lock Screen. Pro adds the Wind-down and This Week widgets."
+      },
+      {
+        "title": "Live Activities",
+        "text": "Bedtime Lock, your alarm and the sleep sound you’re playing, on the Lock Screen and in the Dynamic Island."
+      },
+      {
+        "title": "Siri and Shortcuts",
+        "text": "“Start Bedtime Lock in Snoozly.” Check in, skip tonight, play sleep sounds or open your schedule, from Siri, Shortcuts or the Action button."
+      },
+      {
+        "title": "Control Center",
+        "text": "Check in, skip tonight, open your schedule, or play and stop sleep sounds with a tap."
+      },
+      {
+        "title": "Apple Health",
+        "text": "Snoozly reads your sleep, including deep and REM sleep from Apple Watch. It never writes to Health."
+      },
+      {
+        "title": "Accessibility",
+        "text": "Built for VoiceOver and Larger Text, with Reduce Motion, Increase Contrast and Reduce Transparency respected throughout."
+      },
+      {
+        "title": "Languages",
+        "text": "English, French, German, Italian, Spanish, Japanese and Simplified Chinese."
+      }
+    ],
+    "faq_title": "Before you turn in.",
+    "faq_lede": "Still curious? The <a href=\"{support}\">support page</a> covers alarms, Bedtime Lock, Apple Health and more.",
+    "faq": [
+      {
+        "q": "Do I need an account?",
+        "a": "No. There’s no sign-up and nothing to log in to. Open Snoozly, answer a few questions about your nights, and you’re set."
+      },
+      {
+        "q": "What does Snoozly do with my data?",
+        "a": "Your schedule, check-ins and scores stay on your iPhone. Snoozly has no servers, no ads and no analytics, so there’s nowhere for your data to go. The <a href=\"{privacy}\">privacy policy</a> has the details."
+      },
+      {
+        "q": "How does Bedtime Lock work?",
+        "a": "You pick apps, websites or whole categories like Social, and Apple’s Screen Time rests them from bedtime until you wake. Open one and it says Time to rest. Apple keeps your choices private, so Snoozly never sees which apps you picked or what you do in them."
+      },
+      {
+        "q": "Can I still use my phone at night?",
+        "a": "Yes. Tap Unlock, give a reason, hold for a moment and win one quick game, and your apps open for 15 minutes. Emergencies open right away. You can make it easier (Gentle) or stricter (Strict, with Pro) in settings. Calls and anything else iOS keeps available are never blocked."
+      },
+      {
+        "q": "Will the alarm ring if my phone is on silent?",
+        "a": "Yes. Snoozly’s wake-up alarm rings at the time you choose, even when your iPhone is silent, and keeps ringing until you stop it or snooze. Allow alarms for Snoozly when it asks."
+      },
+      {
+        "q": "Does Snoozly need Apple Health or Apple Watch?",
+        "a": "No. Without them, Snoozly uses your schedule and your check-in. With Apple Health, your Sleep Score also uses when you really fell asleep and how long you slept, plus deep and REM sleep from Apple Watch. Snoozly only reads your sleep, and never writes."
+      },
+      {
+        "q": "How is my Sleep Score worked out?",
+        "a": "It’s out of 100, from four parts: how long you slept against your goal, how close to bedtime you fell asleep, how rested you were, and your routine, which counts your wind-down, the lock and phone use after bedtime. Anything Snoozly doesn’t know is left out, never guessed."
+      },
+      {
+        "q": "What are crystals?",
+        "a": "Milestones you earn for good habits, like a 7-day check-in streak or a week of steady bedtimes. Each one unlocks a sleep sound, a theme or an app icon, and they’re free for everyone."
+      },
+      {
+        "q": "Can I take a night off?",
+        "a": "Yes. Hold Skip tonight, and wind-down and Bedtime Lock take the night off. Everything is back tomorrow. To change just tonight’s times instead, choose Adjust tonight."
+      },
+      {
+        "q": "What’s included in Snoozly Pro?",
+        "a": "Your score explained, Strict Bedtime Lock, a morning lock report, more sounds and a mixer, your full month, more schedules, Pro themes and every widget. Snoozly works fully without it."
+      },
+      {
+        "q": "Which iPhones and languages are supported?",
+        "a": "Snoozly needs iOS 26 or later. It’s available in English, French, German, Italian, Spanish, Japanese and Simplified Chinese."
+      },
+      {
+        "q": "Is Snoozly a medical app?",
+        "a": "No. Snoozly helps you build steadier sleep habits, but it doesn’t diagnose or treat anything. If you’re worried about your sleep, talk to a doctor."
+      }
+    ]
+  },
+  "support": {
+    "title": "How can we help?",
+    "lede": "Alarms, reminders, Bedtime Lock, Apple Health or Snoozly Pro: here are the fixes for the most common questions.",
+    "topics": "Topics",
+    "fixes": [
+      {
+        "q": "My alarm didn’t ring",
+        "steps": [
+          "In the Settings app, open <b>Snoozly</b> and make sure <b>Alarms</b> are allowed.",
+          "In Snoozly, open the schedule and check that the schedule for that night has <b>Wake-up alarm</b> turned on.",
+          "Check that the night wasn’t skipped. Skipping a night also turns off the alarm for the next morning.",
+          "The alarm rings even when your iPhone is on silent, so a missed alarm is almost always a permission or a schedule setting."
+        ]
+      },
+      {
+        "q": "Reminders aren’t arriving",
+        "steps": [
+          "In the Settings app, open <b>Notifications → Snoozly</b> and allow notifications.",
+          "In Snoozly, open <b>You → Settings → Reminders</b> and check that bedtime reminders are on.",
+          "A Focus such as Sleep can hold notifications back. Allow Snoozly in that Focus if you want wind-down nudges to come through."
+        ]
+      },
+      {
+        "q": "Bedtime Lock isn’t locking my apps",
+        "steps": [
+          "Bedtime Lock needs Screen Time access. In Snoozly, open <b>You → Settings → Bedtime Lock</b> and tap <b>Apps</b> to be asked again.",
+          "Choose at least one app, category or website. With nothing chosen, nothing is locked.",
+          "Turn on <b>Lock automatically at bedtime</b>, or start it yourself with <b>Lock now</b> on Tonight.",
+          "The lock runs from bedtime until you wake, on nights that are on your schedule and not skipped."
+        ]
+      },
+      {
+        "q": "How do I open my apps at night?",
+        "steps": [
+          "On Tonight, tap <b>Unlock</b> and choose a reason. Hold for a moment, then win one quick game. Your apps open for 15 minutes, then lock again on their own.",
+          "Choose <b>Emergency</b> and your apps open right away, with no hold and no game.",
+          "To change how hard unlocking is, open <b>You → Settings → Bedtime Lock</b> and pick Gentle, Standard or Strict. Strict is part of Snoozly Pro and only opens for emergencies."
+        ]
+      },
+      {
+        "q": "Snoozly can’t see my sleep in Apple Health",
+        "steps": [
+          "In Snoozly, open <b>You → Settings</b> and turn on <b>Apple Health</b>.",
+          "Open the Health app, tap your profile, then <b>Apps → Snoozly</b>, and turn on <b>Sleep</b>.",
+          "Apple Health needs sleep data to share. Wear Apple Watch to bed, or turn on a Sleep Schedule in the Health app.",
+          "Last night can take a little while to appear after you wake up."
+        ]
+      },
+      {
+        "q": "My widget isn’t updating",
+        "steps": [
+          "Open Snoozly once so the widget has your latest schedule.",
+          "iOS decides how often widgets refresh, so changes can take a few minutes to show.",
+          "To add a widget, touch and hold your Home Screen, tap <b>Edit</b>, then <b>Add Widget</b>, and search for Snoozly.",
+          "The Wind-down and This Week widgets are part of Snoozly Pro."
+        ]
+      },
+      {
+        "q": "I bought Snoozly Pro, but it’s locked",
+        "steps": [
+          "In Snoozly, open <b>You → Settings</b> and tap <b>Restore Purchases</b>.",
+          "Make sure you’re signed in to the App Store with the same Apple Account you used to subscribe.",
+          "Subscribed on another iPhone? Restore Purchases unlocks Pro on this one too, with the same Apple Account."
+        ]
+      },
+      {
+        "q": "How do I cancel Snoozly Pro?",
+        "steps": [
+          "Open the Settings app, tap your name, then <b>Subscriptions</b>, and choose Snoozly.",
+          "Cancel at least 24 hours before your renewal date to avoid being charged for the next period.",
+          "Refunds are handled by Apple. You can ask for one at reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "I only want to change tonight",
+        "steps": [
+          "On Tonight, tap the <b>•••</b> menu and choose <b>Adjust tonight</b> to change tonight’s bedtime, wake-up, alarm, reminders or Bedtime Lock. Your weekly schedule stays the same, and everything goes back after you wake up.",
+          "To take the night off, choose <b>Skip tonight</b> and hold. Wind-down and Bedtime Lock are off for tonight only."
+        ]
+      }
+    ],
+    "more_faq": "FAQ",
+    "more_privacy": "Privacy policy",
+    "more_terms": "Terms of use"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "lede": "The short version: Snoozly keeps what you tell it on your iPhone. There’s no account, no tracking, and nothing is sent to us.",
+    "sections": [
+      {
+        "h": "Our approach",
+        "p": [
+          "Snoozly is built to work without an account, and to keep what you tell it on your iPhone. The developer of Snoozly does not collect, receive or store your personal information. Snoozly contains no networking code of its own. This policy explains what the app uses, why, and how you stay in control."
+        ]
+      },
+      {
+        "h": "What stays on your iPhone",
+        "p": [
+          "To plan your nights and work out your Sleep Score, Snoozly saves the following on your device:"
+        ],
+        "ul": [
+          "Your sleep schedules: bedtimes, wind-down length, wake-up times, alarms and snooze settings, any adjustment to tonight, and any gradual bedtime shift.",
+          "Your bedtime and morning routines, and which steps you check off.",
+          "Your morning check-ins: how you slept, how you felt, any note you wrote, and the Sleep Score worked out for each night.",
+          "A record of each night’s Bedtime Lock: when it started and ended, when you unlocked it, the reasons you chose, and when you tried to open a locked app.",
+          "Your crystals, levels, streaks and rewards, your profile name, age, icon or photo, and your app preferences."
+        ],
+        "p2": [
+          "This information is shared only with Snoozly’s own widgets, Live Activities and extensions on the same device, through an app group. It is never sent to us or to anyone else, and Snoozly does not use iCloud."
+        ]
+      },
+      {
+        "h": "Apple Health",
+        "p": [
+          "If you connect Apple Health, Snoozly asks to <strong>read</strong> your sleep data, and nothing else. It uses that data on your device to show how long and how well you slept, your sleep stages, when you fell asleep and woke up, and to work out your Sleep Score and some crystals. Snoozly never writes to Apple Health.",
+          "Health data is not used for advertising or marketing, is not shared with third parties, and never leaves your device through Snoozly. You can stop sharing at any time in the Health app: tap your profile, then Apps, then Snoozly."
+        ]
+      },
+      {
+        "h": "Screen Time and Bedtime Lock",
+        "p": [
+          "Bedtime Lock uses Apple’s Screen Time to rest the apps, categories and websites you choose, from bedtime until you wake. Apple keeps your choices private: Snoozly receives only an anonymous token for each one, so it can’t see which apps they are or what you do in them.",
+          "To count phone use after bedtime in your Sleep Score, Snoozly asks Screen Time to tell it when your total phone time passes set amounts, such as 5 or 15 minutes. It never learns which apps you used. The Phone at night card is drawn by Apple’s Screen Time in a separate, private extension: it shows your phone time by the hour and your first pickup, and that information is never available to Snoozly itself.",
+          "You can remove Snoozly’s Screen Time access at any time in the Settings app."
+        ]
+      },
+      {
+        "h": "Notifications, alarms and sleep sounds",
+        "p": [
+          "Wind-down and bedtime reminders, the check-in reminder, and your wake-up alarm are scheduled on your device using Apple’s notification and alarm services. Sleep sounds play on your device. None of this needs an Internet connection or sends information to us."
+        ]
+      },
+      {
+        "h": "Camera and photos",
+        "p": [
+          "If you choose to add a profile photo, Snoozly uses the camera or the photo you pick only to create that picture. The photo is saved on your device and is not uploaded anywhere."
+        ]
+      },
+      {
+        "h": "Purchases",
+        "p": [
+          "Snoozly Pro is sold through Apple’s App Store. Apple processes your payment and manages your subscription; we never receive your payment details. The app checks your subscription status with Apple on your device to unlock Pro features."
+        ]
+      },
+      {
+        "h": "Siri, Shortcuts and widgets",
+        "p": [
+          "When you use Snoozly with Siri, Shortcuts, Control Center, widgets or Live Activities, those features are provided by Apple and run on your device. Apple handles any data involved under its own privacy policy."
+        ]
+      },
+      {
+        "h": "What we don’t do",
+        "p": [
+          "Snoozly has no accounts, no advertising, and no third-party analytics, tracking or crash-reporting tools. We don’t sell, rent or share your personal information, and we don’t track you across other companies’ apps or websites."
+        ]
+      },
+      {
+        "h": "Your control",
+        "p": [
+          "You can change your check-ins, routines, schedules and profile in the app, and turn off Apple Health, Screen Time, notifications, alarms and camera access in the Settings app. Deleting Snoozly removes its data from your device. If you back up your iPhone to iCloud or a computer, Apple may include Snoozly’s data in that backup, under your control."
+        ]
+      },
+      {
+        "h": "Children",
+        "p": [
+          "Snoozly is not directed to children under 13 and does not knowingly collect personal information from anyone."
+        ]
+      },
+      {
+        "h": "Changes to this policy",
+        "p": [
+          "If Snoozly changes how it handles information, this policy will be updated and the date at the top of this page will change. Material changes will also be noted in the app’s release notes."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of use",
+    "lede": "The agreement between you and Snoozly, written to be read.",
+    "sections": [
+      {
+        "h": "Using Snoozly",
+        "p": [
+          "These terms cover your use of the Snoozly app and this website. By downloading or using Snoozly, you agree to them. If you don’t agree, please don’t use the app. Your use of the app is also governed by Apple’s Licensed Application End User License Agreement, and if anything here conflicts with it, these terms apply to the extent the law allows."
+        ]
+      },
+      {
+        "h": "Not medical advice",
+        "p": [
+          "Snoozly is a wellness tool for building healthier sleep habits. It is not a medical device, and it does not diagnose, treat or prevent any condition. Sleep Scores, sleep debt, sleep stages and tips are estimates based on what you log and, if you connect it, data from Apple Health. They are not medical advice. If you have trouble sleeping, snore loudly, feel very sleepy during the day, or think you may have a sleep disorder, talk to a doctor or another qualified health professional."
+        ]
+      },
+      {
+        "h": "Alarms and reminders",
+        "p": [
+          "Snoozly’s alarms and reminders depend on your iPhone’s settings, permissions, battery, software version and other conditions outside our control. Don’t rely on Snoozly as your only way to wake up for something important, such as a flight, a shift or medication. Snoozly is not responsible for a missed alarm or reminder."
+        ]
+      },
+      {
+        "h": "Bedtime Lock",
+        "p": [
+          "Bedtime Lock rests the apps you choose using Apple’s Screen Time. You decide which apps rest, how hard they are to unlock, and you can change that or turn it off at any time. Don’t include apps you may need in an emergency. Emergency calls and other functions that iOS keeps available are not blocked."
+        ]
+      },
+      {
+        "h": "Snoozly Pro subscriptions",
+        "p": [
+          "Snoozly Pro is an optional auto-renewing subscription, billed monthly or yearly to your Apple Account at the price shown in the App Store before you confirm. It renews automatically unless you cancel at least 24 hours before the end of the current period, and your account is charged for renewal within 24 hours before the period ends. You can manage or cancel your subscription in your Apple Account settings. If a free trial is offered, any unused part of it ends when you buy a subscription. Payments and refunds are handled by Apple under its terms."
+        ]
+      },
+      {
+        "h": "Acceptable use",
+        "p": [
+          "Don’t use Snoozly for anything unlawful, and don’t try to copy, modify, reverse engineer or interfere with the app, except where the law allows it. We may change, suspend or stop any part of Snoozly at any time."
+        ]
+      },
+      {
+        "h": "Ownership",
+        "p": [
+          "Snoozly, its name, its sleepy character, artwork, sounds and software are owned by Dante D’Abramo and protected by copyright and other laws. Using the app doesn’t give you any ownership of them. Apple, iPhone, Apple Health, Screen Time and Siri are trademarks of Apple Inc."
+        ]
+      },
+      {
+        "h": "Third-party services",
+        "p": [
+          "Some features rely on services provided by Apple, including Apple Health, Screen Time, notifications, alarms, Siri, widgets and the App Store. Their availability and terms are set by Apple and may change, which can affect how those features work."
+        ]
+      },
+      {
+        "h": "Disclaimers and liability",
+        "p": [
+          "Snoozly is provided “as is”, without any guarantee that it will be uninterrupted, error-free or suited to a particular purpose. To the fullest extent permitted by law, Dante D’Abramo is not liable for any indirect, incidental or consequential loss arising from your use of Snoozly. Nothing in these terms limits any rights you have under consumer protection laws that can’t be waived."
+        ]
+      },
+      {
+        "h": "Changes and contact",
+        "p": [
+          "These terms may be updated from time to time. When they change, the date at the top of this page will change too, and continuing to use Snoozly means you accept the updated terms. For help with the app, visit the <a href=\"{support}\">support page</a>."
+        ]
+      }
+    ]
+  }
+}

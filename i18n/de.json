@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "language_name": "Deutsch",
+    "home_title": "Snoozly – Handy weg. Endlich einschlafen.",
+    "home_description": "Snoozly ist eine App für deine Schlafroutine auf dem iPhone. Ruhiges Runterkommen, eine Schlafenszeit-Sperre, die deine Apps bis zum Morgen ruhen lässt, ein Wecker, der auch im Stummmodus klingelt, Schlafklänge und jeden Morgen ein Schlafwert. Kein Konto nötig.",
+    "support_title": "Support – Snoozly",
+    "support_description": "Hilfe zu Snoozly: Wecker, Erinnerungen, Schlafenszeit-Sperre, Apple Health, Widgets und Snoozly Pro.",
+    "privacy_title": "Datenschutzerklärung – Snoozly",
+    "privacy_description": "Wie Snoozly mit deinen Daten umgeht: Alles bleibt auf deinem iPhone, ohne Konto und ohne Tracking.",
+    "terms_title": "Nutzungsbedingungen – Snoozly",
+    "terms_description": "Die Bedingungen für die Nutzung von Snoozly und Snoozly Pro.",
+    "ld_description": "Eine App für deine Schlafroutine auf dem iPhone: ruhiges Runterkommen, Schlafenszeit-Sperre, Wecker, Schlafklänge und jeden Morgen ein Schlafwert."
+  },
+  "common": {
+    "skip_link": "Zum Inhalt springen",
+    "home_label": "Snoozly Startseite",
+    "nav_night": "Die Nacht",
+    "nav_mornings": "Morgens",
+    "nav_pro": "Pro",
+    "nav_faq": "FAQ",
+    "nav_support": "Support",
+    "menu": "Menü",
+    "sections": "Bereiche",
+    "get": "Snoozly laden",
+    "get_long": "Snoozly im App Store laden",
+    "app_store_alt": "Laden im App Store",
+    "language": "Sprache",
+    "back": "Zurück zu Snoozly",
+    "on_this_page": "Auf dieser Seite",
+    "updated": "Zuletzt aktualisiert am 27. November 2026",
+    "foot_title": "Bereit für eine bessere Nacht?",
+    "foot_text": "Snoozly gibt es kostenlos für das iPhone.",
+    "foot_nav": "Fußzeile",
+    "foot_pro": "Snoozly Pro",
+    "foot_privacy": "Datenschutz",
+    "foot_terms": "Nutzungsbedingungen",
+    "rights": "Dante D’Abramo. Alle Rechte vorbehalten.",
+    "trademarks": "Apple, iPhone, Apple Watch, Apple Health und Bildschirmzeit sind Marken der Apple Inc.",
+    "legal_note": "Diese Übersetzung dient nur zur Orientierung. Weicht sie von der <a href=\"{en_page}\">englischen Fassung</a> ab, gilt die englische Fassung."
+  },
+  "home": {
+    "hero_l1": "Handy weg.",
+    "hero_l2": "Endlich einschlafen.",
+    "hero_sub": "Snoozly bringt dich mit ruhigem Runterkommen ins Bett, lässt die Apps, die dich wach halten, bis zum Morgen ruhen, und zeigt dir, wie du wirklich geschlafen hast.",
+    "hero_walk": "Komm mit durch eine Nacht",
+    "hero_note": "Für iPhone · Kein Konto nötig · Kostenlos laden",
+    "night_title": "Eine Nacht mit Snoozly.",
+    "night_lede": "Vom Plan am Nachmittag bis zu deinem Wert beim Frühstück.",
+    "stops": [
+      {
+        "time": "16:20",
+        "ampm": "",
+        "shot": "day",
+        "tag": "Heute Nacht",
+        "title": "Countdown bis zur Schlafenszeit.",
+        "text": "Heute Nacht auf einen Blick: wann das Runterkommen beginnt, wann deine Apps schlafen gehen und wann du aufwachst. Ändere nur heute Nacht oder lass sie aus – der Rest deiner Woche bleibt, wie er ist.",
+        "alt": "„Heute Nacht“ am Nachmittag: Schlafenszeit in 6 Stunden 10 Minuten, Runterkommen um 22:00, Zubettgehen und Schlafenszeit-Sperre um 22:30 und Aufwachen um 7:00"
+      },
+      {
+        "time": "22:00",
+        "ampm": "",
+        "shot": "winddown",
+        "tag": "Runterkommen",
+        "title": "Ein sanfter Hinweis, dann eine ruhige Checkliste.",
+        "text": "Eine halbe Stunde vor dem Schlafengehen wartet deine Abendroutine zum Abhaken: Sachen für morgen bereitlegen, Zähne putzen, Handy weglegen, ein bisschen lesen. Tippe auf „Atmen starten“ für eine geführte 4-7-8-Atmung.",
+        "alt": "Runterkommen: Schlafenszeit in 23 Minuten, die Schlafenszeit-Sperre startet automatisch um 22:30, dazu eine Abendroutine mit fünf Schritten"
+      },
+      {
+        "time": "22:30",
+        "ampm": "",
+        "shot": "locked",
+        "tag": "Schlafenszeit-Sperre",
+        "title": "Auch dein Handy geht ins Bett.",
+        "text": "Zur Schlafenszeit ruhen die Apps, die du gewählt hast, bis zum Morgen – über Apples Bildschirmzeit. Öffnest du eine, steht dort einfach „Zeit zum Ausruhen“. Apple hält deine Auswahl privat, deshalb sieht Snoozly nie, welche Apps es sind.",
+        "alt": "Schlafenszeit-Sperre: gesperrt seit 22:30 und gesperrt bis 7:00, mit Countdown, 5 Apps und 2 Kategorien, die ruhen, und einer Serie von 9 Nächten"
+      },
+      {
+        "time": "22:30",
+        "ampm": "",
+        "shot": "sounds",
+        "tag": "Schlafklänge",
+        "title": "Regen an. Handy weg.",
+        "text": "Regen oder weißes Rauschen, mit einem Timer, der sanft ausblendet, während du einschläfst. Pro bringt Ozean, Ventilator und braunes Rauschen dazu, plus einen Mixer für bis zu drei Klänge gleichzeitig. Mit Kristallen schaltest du fünf weitere frei, etwa „Fernes Gewitter“ und „Kamin“.",
+        "alt": "Schlafklänge: Regen ausgewählt, ein 45-Minuten-Timer und die Klänge Regen, Ozean, Ventilator, Braunes Rauschen und Weißes Rauschen"
+      },
+      {
+        "time": "23:52",
+        "ampm": "",
+        "shot": "unlock",
+        "tag": "Noch wach?",
+        "title": "Brauchst du dein Handy? Sag erst, warum.",
+        "text": "Zum Entsperren gibst du einen Grund an, hältst kurz gedrückt und spielst ein schnelles Spiel. Dann sind deine Apps 15 Minuten offen und sperren sich danach von selbst wieder. Im Notfall öffnen sie sich sofort.",
+        "alt": "„Warum brauchst du dein Handy?“ mit den Gründen „Notfall“, „Brauche ich für die Arbeit“ und „Nur scrollen“ sowie „15 min entsperren“, „Für heute beenden“ und „Gesperrt lassen“"
+      },
+      {
+        "time": "7:00",
+        "ampm": "",
+        "am": true,
+        "shot": "checkin",
+        "tag": "Aufwachen",
+        "title": "Guten Morgen. Wie hast du geschlafen?",
+        "text": "Dein Wecker klingelt zur gewählten Zeit, auch wenn dein iPhone stummgeschaltet ist. Danach sagst du Snoozly mit zwei kurzen Tipps, wie du geschlafen hast und wie du dich gerade fühlst.",
+        "alt": "Der Morgen-Check-in: „Wie hast du geschlafen?“ mit „Gut“ beantwortet und „Und jetzt gerade?“ mit „Frisch“"
+      },
+      {
+        "time": "7:31",
+        "ampm": "",
+        "am": true,
+        "shot": "morning",
+        "tag": "Schlafwert",
+        "title": "Deine Nacht in einer Zahl.",
+        "text": "Wie lange du geschlafen hast, wann du eingeschlafen bist, wie erholt du dich fühlst und ob du runtergekommen bist und die Sperre gehalten hat – zusammengefasst in einem Wert bis 100. Was Snoozly nicht weiß, bleibt außen vor. Geraten wird nie.",
+        "alt": "„Heute Nacht“ am Morgen: ein Schlafwert von 94, „Ausgezeichnete Nacht“, mit Dauer 100, Timing 85, Ruhe 95 und Routine 90"
+      }
+    ],
+    "stmt": "Snoozly sagt dir Bescheid, wenn es Zeit zum Runterkommen ist. <em>Sonst nichts, kein Spam.</em>",
+    "facts": [
+      "Kein Konto nötig",
+      "Nichts verlässt dein iPhone",
+      "Keine Werbung, kein Tracking",
+      "In sieben Sprachen"
+    ],
+    "wall_title": "Jeden Morgen ein bisschen klarer.",
+    "wall_lede": "Apple Health, dein Check-in und die Sperre der Nacht ergeben einen Wert, mit dem du wirklich etwas anfangen kannst.",
+    "tiles": [
+      {
+        "shot": "sleep",
+        "title": "Letzte Nacht, in Phasen",
+        "pro": false,
+        "text": "Wann du eingeschlafen und aufgewacht bist, mit Tief-, Kern- und REM-Schlaf aus Apple Health – und deine ganze Woche auf einen Blick.",
+        "alt": "Schlaf: 8 Stunden 3 Minuten letzte Nacht, von 22:45 bis 7:00, mit Schlafphasen und einem Diagramm der Woche"
+      },
+      {
+        "shot": "highlights",
+        "title": "Dein Wert, erklärt",
+        "pro": true,
+        "text": "Was dir in jeder Nacht geholfen und was geschadet hat, von Schlaf und Schlafenszeit bis zu deinem Handy – mit einem Tipp für das nächste Mal.",
+        "alt": "Schlafwert-Highlights: Schlaf, Eingeschlafen, Runterkommen, Schlafenszeit-Sperre, Handy nach Schlafenszeit und Morgenstimmung, jeweils bewertet"
+      },
+      {
+        "shot": "lockreport",
+        "title": "Morgenbericht zur Sperre",
+        "pro": true,
+        "text": "Wie lange deine Apps geruht haben, jedes Mal, wenn du nach einer gegriffen hast, und wie viel Schlaf du gewonnen hast.",
+        "alt": "Sperrbericht: Apps 8 Stunden 30 Minuten gesperrt, die ganze Nacht gehalten, 0 Entsperrungen und eine Sperr-Serie von 10 Nächten"
+      },
+      {
+        "shot": "phone",
+        "title": "Handy nachts",
+        "pro": false,
+        "text": "Deine Handyzeit nach Stunden, deine letzte Nutzung und deine erste Aktivierung, aus der Bildschirmzeit. Nie, welche Apps.",
+        "alt": "Handy nachts: 1 Stunde 8 Minuten Handyzeit letzte Nacht, letzte Nutzung zwischen 22 und 23 Uhr, erste Aktivierung um 7:06 und die Nacht Stunde für Stunde"
+      },
+      {
+        "shot": "debt",
+        "title": "Schlafdefizit – und der Weg zurück",
+        "pro": false,
+        "text": "Wie weit du diese Woche hinter deinem Ziel liegst und welche frühere Schlafenszeit die Lücke schließt.",
+        "alt": "Schlafdefizit: 1 Stunde 2 Minuten im Rückstand diese Woche. 4 Nächte lang 20 Minuten früher ins Bett holt es auf"
+      },
+      {
+        "shot": "month",
+        "title": "Dein ganzer Monat",
+        "pro": true,
+        "text": "Jede Nacht in einem Kalender, eingefärbt nach Schlafdauer oder Schlafwert.",
+        "alt": "Dein Monat: November 2026, mit 26 Nächten, durchschnittlich 7 Stunden 55 Minuten und 22 Nächten im Ziel"
+      }
+    ],
+    "week_title": "Unter der Woche früh, am Wochenende spät.",
+    "week_lede": "Zieh Schlafenszeit und Aufwachzeit am Ziffernblatt zurecht. Unter der Woche und am Wochenende gelten eigene Zeiten und ein eigener Wecker, und Snoozly sagt dir, ob sie dein Schlafziel erreichen.",
+    "week_points": [
+      {
+        "title": "Schrittweise verschieben",
+        "text": "Du willst früher ins Bett? Snoozly verschiebt deine Schlafenszeit minutenweise, damit sich dein Körper daran gewöhnen kann."
+      },
+      {
+        "title": "Nur heute Nacht",
+        "text": "Ändere Schlafenszeit, Aufwachzeit, Wecker oder Sperre für heute Nacht, ohne den Rest deiner Woche anzutasten. Nach dem Aufwachen ist alles wieder wie vorher."
+      },
+      {
+        "title": "Mehr Zeitpläne",
+        "pro": true,
+        "text": "Eine andere Schlafenszeit für jeden Tag, den du willst."
+      }
+    ],
+    "week_alt_back": "Zeitplan: ein Ziffernblatt von 22:30 bis 7:00, 8 Stunden 30 Minuten, die das Ziel von 8 Stunden erreichen, mit den Zeitplänen „Unter der Woche“ und „Wochenende“",
+    "week_alt_front": "Schrittweise verschieben: Wähle deine neue Schlafenszeit und dann ein Tempo: Sanft, Gleichmäßig oder Schnell",
+    "game_title": "Wieder rein? Erst spielen.",
+    "game_lede": "Die Schlafenszeit-Sperre macht dein Handy nicht unbenutzbar, nur weniger automatisch. Gib einen Grund an, halte kurz gedrückt und gewinne eins von acht kleinen Spielen. Jedes Entsperren wählt ein zufälliges Spiel, damit dein Daumen es nicht auswendig lernt.",
+    "game_points": [
+      {
+        "title": "Sanft, Standard oder Streng",
+        "text": "Sanft entsperrt mit einem Tipp. Standard fragt nach einem Grund, dann hältst du kurz gedrückt und spielst ein Spiel. Streng (mit Pro) bleibt bis zum Morgen zu, außer im Notfall."
+      },
+      {
+        "title": "Eine Nacht Pause?",
+        "text": "Halte „Heute auslassen“ gedrückt, und Runterkommen und Schlafenszeit-Sperre pausieren für eine Nacht. Morgen ist alles wieder da."
+      }
+    ],
+    "games_eyebrow": "Die Entsperr-Spiele",
+    "games_alt": "Das Spiel {name} in Snoozly: {text}",
+    "games": [
+      {
+        "k": "stroop",
+        "name": "Farben",
+        "text": "Tippe auf die Farbe, die du siehst"
+      },
+      {
+        "k": "math",
+        "name": "Schnell rechnen",
+        "text": "Drei schnelle Antworten"
+      },
+      {
+        "k": "memory",
+        "name": "Gedächtnis",
+        "text": "Merk dir die Felder"
+      },
+      {
+        "k": "words",
+        "name": "Wörter",
+        "text": "Finde die Schlafwörter"
+      },
+      {
+        "k": "average",
+        "name": "Durchschnitte",
+        "text": "Schätze den Durchschnitt"
+      },
+      {
+        "k": "battle",
+        "name": "Rechenduell",
+        "text": "Besiege den müden Bot"
+      },
+      {
+        "k": "pairs",
+        "name": "Paare",
+        "text": "Umdrehen und Paare finden"
+      },
+      {
+        "k": "connect",
+        "name": "Verbinden",
+        "text": "Verbinde gleiche Buchstaben"
+      }
+    ],
+    "crystals_title": "Gute Nächte zahlen sich aus.",
+    "crystals_lede": "Check-ins, regelmäßige Schlafenszeiten und Nächte, in denen die Sperre gehalten hat, bringen dir Kristalle. Jeder schaltet eine Belohnung frei, und zusammen bringen sie dich acht Level nach oben, von „Neuer Schläfer“ bis „Kristallträumer“.",
+    "crystals_points": [
+      {
+        "title": "Klänge, Designs und Symbole",
+        "text": "Belohnungen wie die Klänge „Fernes Gewitter“ und „Kamin“, die Designs „Polarlicht“ und „Sternennebel“ und das App-Symbol „Goldkristall“."
+      },
+      {
+        "title": "Zwei Serien",
+        "text": "Eine Check-in-Serie am Morgen und eine Sperr-Serie. Ausgesetzte Nächte zählen nicht gegen dich."
+      },
+      {
+        "title": "Für alle kostenlos",
+        "text": "Alle 16 Kristalle und ihre Belohnungen sind kostenlos. Auch Pro-Mitglieder verdienen sie."
+      }
+    ],
+    "crystals_alt_back": "Du: 23 Tage in Folge, Level 7 und 13 von 16 Kristallen, dazu eine Sperr-Serie von 10 Nächten und Meilensteine",
+    "crystals_alt_front": "Kristalle: 13 von 16 verdient, jeder schaltet eine Belohnung frei",
+    "pro_eyebrow": "Snoozly Pro",
+    "pro_title": "Versteh deine Nächte. Schütz sie.",
+    "pro_lede": "Alles, was du für eine bessere Nacht brauchst, ist kostenlos. Pro erklärt deinen Wert, macht die Sperre streng und gibt dir mehr zum Einschlafen.",
+    "free_title": "Kostenlos",
+    "free_sub": "Jede Nacht abgedeckt",
+    "free_items": [
+      {
+        "title": "Eine Schlafenszeit, die zu dir passt",
+        "text": "Zeitpläne für unter der Woche und das Wochenende, Runterkommen und Wecker."
+      },
+      {
+        "title": "Schlafenszeit-Sperre",
+        "text": "Die Apps, die du wählst, ruhen von der Schlafenszeit bis zum Aufwachen."
+      },
+      {
+        "title": "Dein Schlafwert",
+        "text": "Jeden Morgen, aus deinem Check-in und Apple Health."
+      },
+      {
+        "title": "Letzte Nacht und deine Woche",
+        "text": "Schlafphasen, Handy nachts und Schlafdefizit."
+      },
+      {
+        "title": "Regen und weißes Rauschen",
+        "text": "Mit einem Timer, der sanft ausblendet."
+      },
+      {
+        "title": "Kristalle und Belohnungen",
+        "text": "Verdiene Klänge, Designs und App-Symbole."
+      },
+      {
+        "title": "Heute anpassen oder auslassen",
+        "text": "Eine Nacht ändert sich, der Rest bleibt."
+      }
+    ],
+    "paid_title": "Snoozly Pro",
+    "paid_sub": "Monatlich oder jährlich",
+    "paid_items": [
+      {
+        "title": "Dein Wert, erklärt",
+        "text": "Sieh, was dir in jeder Nacht geholfen oder geschadet hat, mit einem Tipp für das nächste Mal."
+      },
+      {
+        "title": "Strikte Schlafenszeit-Sperre",
+        "text": "Kein Entsperren bis zum Morgen, außer im Notfall."
+      },
+      {
+        "title": "Morgenbericht zur Sperre",
+        "text": "Wie oft du nach deinem Handy gegriffen hast und wie viel Schlaf du gewonnen hast."
+      },
+      {
+        "title": "Mehr Klänge plus Mixer",
+        "text": "Ozean, Ventilator und braunes Rauschen, und bis zu drei Ebenen, die du zusammen mischst."
+      },
+      {
+        "title": "Dein ganzer Monat",
+        "text": "Ein Kalender mit jeder Nacht und deinen Werten."
+      },
+      {
+        "title": "Mehr Zeitpläne",
+        "text": "Leg für jeden beliebigen Tag eine andere Schlafenszeit fest."
+      },
+      {
+        "title": "Pro-Designs und alle Widgets",
+        "text": "Tiefsee und Glut, plus die Widgets „Runterkommen“ und „Diese Woche“."
+      },
+      {
+        "title": "Mehr Routinen und Atemübungen",
+        "text": "Box-Atmung und Ruhige Atmung, dazu eine Morgenroutine für jeden Tag."
+      }
+    ],
+    "pro_fine": "Snoozly Pro ist ein Monats- oder Jahresabo über deinen Apple Account. Preise und eine eventuelle kostenlose Testphase siehst du im App Store für deine Region. Das Abo verlängert sich automatisch, bis du es kündigst, und du kannst jederzeit in den Einstellungen deines Apple Accounts kündigen.",
+    "around_title": "Rund um dein iPhone.",
+    "around": [
+      {
+        "title": "Widgets",
+        "text": "Der Countdown für heute Nacht, dein nächster Wecker und der Schlafwert der letzten Nacht, auf dem Home-Bildschirm und dem Sperrbildschirm. Pro bringt die Widgets „Runterkommen“ und „Diese Woche“ dazu."
+      },
+      {
+        "title": "Live-Aktivitäten",
+        "text": "Schlafenszeit-Sperre, dein Wecker und der Schlafklang, der gerade läuft – auf dem Sperrbildschirm und in der Dynamic Island."
+      },
+      {
+        "title": "Siri und Kurzbefehle",
+        "text": "Einchecken, heute auslassen, Schlafklänge abspielen oder deinen Zeitplan öffnen – mit Siri, Kurzbefehlen oder der Aktionstaste."
+      },
+      {
+        "title": "Kontrollzentrum",
+        "text": "Einchecken, heute auslassen, deinen Zeitplan öffnen oder Schlafklänge starten und stoppen – mit einem Tipp."
+      },
+      {
+        "title": "Apple Health",
+        "text": "Snoozly liest deinen Schlaf, inklusive Tief- und REM-Schlaf von der Apple Watch. In Health schreibt die App nie."
+      },
+      {
+        "title": "Bedienungshilfen",
+        "text": "Gemacht für VoiceOver und größeren Text, und „Bewegung reduzieren“, „Kontrast erhöhen“ und „Transparenz reduzieren“ werden überall berücksichtigt."
+      },
+      {
+        "title": "Sprachen",
+        "text": "Englisch, Französisch, Deutsch, Italienisch, Spanisch, Japanisch und vereinfachtes Chinesisch."
+      }
+    ],
+    "faq_title": "Bevor du schlafen gehst.",
+    "faq_lede": "Noch Fragen? Die <a href=\"{support}\">Support-Seite</a> hilft bei Wecker, Schlafenszeit-Sperre, Apple Health und mehr.",
+    "faq": [
+      {
+        "q": "Brauche ich ein Konto?",
+        "a": "Nein. Keine Registrierung, kein Login. Öffne Snoozly, beantworte ein paar Fragen zu deinen Nächten, und los geht’s."
+      },
+      {
+        "q": "Was macht Snoozly mit meinen Daten?",
+        "a": "Dein Zeitplan, deine Check-ins und Werte bleiben auf deinem iPhone. Snoozly hat keine Server, keine Werbung und keine Analysetools – deine Daten können also nirgendwohin. Details findest du in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
+      },
+      {
+        "q": "Wie funktioniert die Schlafenszeit-Sperre?",
+        "a": "Du wählst Apps, Websites oder ganze Kategorien wie „Soziale Netze“, und Apples Bildschirmzeit lässt sie von der Schlafenszeit bis zum Aufwachen ruhen. Öffnest du eine, steht dort „Zeit zum Ausruhen“. Apple hält deine Auswahl privat, deshalb sieht Snoozly nie, welche Apps du gewählt hast oder was du darin machst."
+      },
+      {
+        "q": "Kann ich mein Handy nachts trotzdem benutzen?",
+        "a": "Ja. Tippe auf „Entsperren“, gib einen Grund an, halte kurz gedrückt und gewinne ein schnelles Spiel – dann sind deine Apps 15 Minuten offen. Im Notfall öffnen sie sich sofort. In den Einstellungen kannst du es leichter („Sanft“) oder strenger („Streng“, mit Pro) machen. Anrufe und alles andere, was iOS verfügbar hält, werden nie blockiert."
+      },
+      {
+        "q": "Klingelt der Wecker, wenn mein Handy stummgeschaltet ist?",
+        "a": "Ja. Der Wecker von Snoozly klingelt zur gewählten Zeit, auch wenn dein iPhone stummgeschaltet ist, und klingelt weiter, bis du ihn ausschaltest oder schlummern lässt. Erlaube Snoozly Wecker, wenn du danach gefragt wirst."
+      },
+      {
+        "q": "Braucht Snoozly Apple Health oder eine Apple Watch?",
+        "a": "Nein. Ohne sie nutzt Snoozly deinen Zeitplan und deinen Check-in. Mit Apple Health berücksichtigt dein Schlafwert außerdem, wann du wirklich eingeschlafen bist und wie lange du geschlafen hast, plus Tief- und REM-Schlaf von der Apple Watch. Snoozly liest deinen Schlaf nur und schreibt nie etwas."
+      },
+      {
+        "q": "Wie wird mein Schlafwert berechnet?",
+        "a": "Er geht bis 100 und setzt sich aus vier Teilen zusammen: wie lange du im Vergleich zu deinem Ziel geschlafen hast, wie nah an der Schlafenszeit du eingeschlafen bist, wie erholt du warst und deine Routine – also Runterkommen, Sperre und Handynutzung nach der Schlafenszeit. Was Snoozly nicht weiß, bleibt außen vor. Geraten wird nie."
+      },
+      {
+        "q": "Was sind Kristalle?",
+        "a": "Meilensteine, die du für gute Gewohnheiten verdienst, etwa 7 Morgen in Folge mit Check-in oder eine Woche mit regelmäßiger Schlafenszeit. Jeder schaltet einen Schlafklang, ein Design oder ein App-Symbol frei – und sie sind für alle kostenlos."
+      },
+      {
+        "q": "Kann ich eine Nacht Pause machen?",
+        "a": "Ja. Halte „Heute auslassen“ gedrückt, dann pausieren Runterkommen und Schlafenszeit-Sperre für diese Nacht. Morgen ist alles wieder da. Willst du stattdessen nur die Zeiten für heute Nacht ändern, wähle „Heute anpassen“."
+      },
+      {
+        "q": "Was ist in Snoozly Pro enthalten?",
+        "a": "Dein Wert, erklärt, die strikte Schlafenszeit-Sperre, ein Morgenbericht zur Sperre, mehr Klänge plus Mixer, dein ganzer Monat, mehr Zeitpläne, Pro-Designs und alle Widgets. Snoozly funktioniert auch ohne Pro vollständig."
+      },
+      {
+        "q": "Welche iPhones und Sprachen werden unterstützt?",
+        "a": "Snoozly benötigt iOS 26 oder neuer. Die App gibt es auf Englisch, Französisch, Deutsch, Italienisch, Spanisch, Japanisch und vereinfachtem Chinesisch."
+      },
+      {
+        "q": "Ist Snoozly eine medizinische App?",
+        "a": "Nein. Snoozly hilft dir, regelmäßigere Schlafgewohnheiten aufzubauen, stellt aber keine Diagnosen und behandelt nichts. Wenn du dir Sorgen um deinen Schlaf machst, sprich mit einer Ärztin oder einem Arzt."
+      }
+    ]
+  },
+  "support": {
+    "title": "Wie können wir helfen?",
+    "lede": "Wecker, Erinnerungen, Schlafenszeit-Sperre, Apple Health oder Snoozly Pro: Hier findest du Lösungen für die häufigsten Fragen.",
+    "topics": "Themen",
+    "fixes": [
+      {
+        "q": "Mein Wecker hat nicht geklingelt",
+        "steps": [
+          "Öffne in der App „Einstellungen“ <b>Snoozly</b> und stell sicher, dass <b>Wecker</b> erlaubt sind.",
+          "Öffne in Snoozly den Zeitplan und prüfe, ob im Zeitplan für diese Nacht der <b>Wecker</b> aktiviert ist.",
+          "Prüfe, ob die Nacht ausgelassen wurde. Wenn du eine Nacht auslässt, ist auch der Wecker am nächsten Morgen aus.",
+          "Der Wecker klingelt auch, wenn dein iPhone stummgeschaltet ist. Ein verpasster Wecker liegt also fast immer an einer Berechtigung oder einer Einstellung im Zeitplan."
+        ]
+      },
+      {
+        "q": "Erinnerungen kommen nicht an",
+        "steps": [
+          "Öffne in der App „Einstellungen“ <b>Mitteilungen → Snoozly</b> und erlaube Mitteilungen.",
+          "Öffne in Snoozly <b>Du → Einstellungen → Erinnerungen</b> und prüfe, ob die Erinnerungen zur Schlafenszeit aktiviert sind.",
+          "Ein Fokus wie „Schlafen“ kann Mitteilungen zurückhalten. Erlaube Snoozly in diesem Fokus, wenn die Hinweise zum Runterkommen durchkommen sollen."
+        ]
+      },
+      {
+        "q": "Die Schlafenszeit-Sperre sperrt meine Apps nicht",
+        "steps": [
+          "Die Schlafenszeit-Sperre braucht Zugriff auf die Bildschirmzeit. Öffne in Snoozly <b>Du → Einstellungen → Schlafenszeit-Sperre</b> und tippe auf <b>Apps</b>, um erneut gefragt zu werden.",
+          "Wähle mindestens eine App, Kategorie oder Website. Ist nichts ausgewählt, wird nichts gesperrt.",
+          "Aktiviere <b>Zur Schlafenszeit automatisch sperren</b> oder starte die Sperre selbst mit <b>Jetzt sperren</b> unter „Heute Nacht“.",
+          "Die Sperre läuft von der Schlafenszeit bis zum Aufwachen – in Nächten, die in deinem Zeitplan stehen und nicht ausgelassen wurden."
+        ]
+      },
+      {
+        "q": "Wie öffne ich nachts meine Apps?",
+        "steps": [
+          "Tippe unter „Heute Nacht“ auf <b>Entsperren</b> und wähle einen Grund. Halte kurz gedrückt und gewinne dann ein schnelles Spiel. Deine Apps sind 15 Minuten offen und sperren sich danach von selbst wieder.",
+          "Wählst du <b>Notfall</b>, öffnen sich deine Apps sofort – ohne Halten und ohne Spiel.",
+          "Um festzulegen, wie schwer das Entsperren ist, öffne <b>Du → Einstellungen → Schlafenszeit-Sperre</b> und wähle Sanft, Standard oder Streng. Streng gehört zu Snoozly Pro und öffnet nur im Notfall."
+        ]
+      },
+      {
+        "q": "Snoozly sieht meinen Schlaf in Apple Health nicht",
+        "steps": [
+          "Öffne in Snoozly <b>Du → Einstellungen</b> und aktiviere <b>Apple Health</b>.",
+          "Öffne die Health-App, tippe auf dein Profil, dann auf <b>Apps → Snoozly</b>, und aktiviere <b>Schlaf</b>.",
+          "Apple Health braucht Schlafdaten, die es teilen kann. Trag deine Apple Watch im Bett oder aktiviere einen Schlafplan in der Health-App.",
+          "Nach dem Aufwachen kann es eine Weile dauern, bis die letzte Nacht erscheint."
+        ]
+      },
+      {
+        "q": "Mein Widget aktualisiert sich nicht",
+        "steps": [
+          "Öffne Snoozly einmal, damit das Widget deinen aktuellen Zeitplan hat.",
+          "iOS entscheidet, wie oft Widgets aktualisiert werden. Änderungen können daher ein paar Minuten brauchen.",
+          "Um ein Widget hinzuzufügen, lege den Finger auf den Home-Bildschirm, tippe auf <b>Bearbeiten</b> und dann auf <b>Widget hinzufügen</b>, und suche nach Snoozly.",
+          "Die Widgets „Runterkommen“ und „Diese Woche“ gehören zu Snoozly Pro."
+        ]
+      },
+      {
+        "q": "Ich habe Snoozly Pro gekauft, aber es ist gesperrt",
+        "steps": [
+          "Öffne in Snoozly <b>Du → Einstellungen</b> und tippe auf <b>Käufe wiederherstellen</b>.",
+          "Stell sicher, dass du im App Store mit demselben Apple Account angemeldet bist, mit dem du das Abo abgeschlossen hast.",
+          "Auf einem anderen iPhone abonniert? Mit „Käufe wiederherstellen“ wird Pro auch auf diesem freigeschaltet – mit demselben Apple Account."
+        ]
+      },
+      {
+        "q": "Wie kündige ich Snoozly Pro?",
+        "steps": [
+          "Öffne die App „Einstellungen“, tippe auf deinen Namen, dann auf <b>Abonnements</b>, und wähle Snoozly.",
+          "Kündige mindestens 24 Stunden vor dem Verlängerungsdatum, damit dir der nächste Zeitraum nicht berechnet wird.",
+          "Erstattungen laufen über Apple. Du kannst eine unter reportaproblem.apple.com anfordern."
+        ]
+      },
+      {
+        "q": "Ich möchte nur heute Nacht etwas ändern",
+        "steps": [
+          "Tippe unter „Heute Nacht“ auf das Menü <b>•••</b> und wähle <b>Heute anpassen</b>, um Schlafenszeit, Aufwachzeit, Wecker, Erinnerungen oder Schlafenszeit-Sperre für heute Nacht zu ändern. Dein Wochenplan bleibt gleich, und nach dem Aufwachen ist alles wieder wie vorher.",
+          "Um die Nacht auszulassen, wähle <b>Heute auslassen</b> und halte gedrückt. Runterkommen und Schlafenszeit-Sperre sind nur heute Nacht aus."
+        ]
+      }
+    ],
+    "more_faq": "FAQ",
+    "more_privacy": "Datenschutzerklärung",
+    "more_terms": "Nutzungsbedingungen"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "lede": "Kurz gesagt: Snoozly behält, was du der App anvertraust, auf deinem iPhone. Kein Konto, kein Tracking, und nichts wird an uns gesendet.",
+    "sections": [
+      {
+        "h": "Unser Ansatz",
+        "p": [
+          "Snoozly funktioniert ohne Konto und behält, was du der App anvertraust, auf deinem iPhone. Der Entwickler von Snoozly erhebt, empfängt oder speichert keine personenbezogenen Daten von dir. Snoozly enthält keinen eigenen Netzwerkcode. Diese Erklärung beschreibt, was die App nutzt, wozu, und wie du die Kontrolle behältst."
+        ]
+      },
+      {
+        "h": "Was auf deinem iPhone bleibt",
+        "p": [
+          "Um deine Nächte zu planen und deinen Schlafwert zu berechnen, speichert Snoozly Folgendes auf deinem Gerät:"
+        ],
+        "ul": [
+          "Deine Schlafzeitpläne: Schlafenszeiten, Dauer des Runterkommens, Aufwachzeiten, Wecker- und Schlummereinstellungen, Anpassungen für heute Nacht und schrittweise Verschiebungen der Schlafenszeit.",
+          "Deine Abend- und Morgenroutinen und welche Schritte du abhakst.",
+          "Deine Morgen-Check-ins: wie du geschlafen hast, wie du dich gefühlt hast, Notizen, die du geschrieben hast, und den für jede Nacht berechneten Schlafwert.",
+          "Ein Protokoll der Schlafenszeit-Sperre jeder Nacht: wann sie begann und endete, wann du entsperrt hast, welche Gründe du gewählt hast und wann du versucht hast, eine gesperrte App zu öffnen.",
+          "Deine Kristalle, Level, Serien und Belohnungen, deinen Profilnamen, dein Alter, dein Symbol oder Foto sowie deine App-Einstellungen."
+        ],
+        "p2": [
+          "Diese Daten werden nur mit Snoozlys eigenen Widgets, Live-Aktivitäten und Erweiterungen auf demselben Gerät geteilt, über eine App-Gruppe. Sie werden nie an uns oder an andere gesendet, und Snoozly nutzt kein iCloud."
+        ]
+      },
+      {
+        "h": "Apple Health",
+        "p": [
+          "Wenn du Apple Health verbindest, bittet Snoozly darum, deine Schlafdaten zu <strong>lesen</strong> – und nichts anderes. Diese Daten nutzt die App auf deinem Gerät, um zu zeigen, wie lange und wie gut du geschlafen hast, deine Schlafphasen, wann du eingeschlafen und aufgewacht bist, und um deinen Schlafwert und einige Kristalle zu berechnen. Snoozly schreibt nie in Apple Health.",
+          "Gesundheitsdaten werden nicht für Werbung oder Marketing verwendet, nicht an Dritte weitergegeben und verlassen dein Gerät nie über Snoozly. Du kannst die Freigabe jederzeit in der Health-App beenden: Tippe auf dein Profil, dann auf „Apps“ und dann auf „Snoozly“."
+        ]
+      },
+      {
+        "h": "Bildschirmzeit und Schlafenszeit-Sperre",
+        "p": [
+          "Die Schlafenszeit-Sperre nutzt Apples Bildschirmzeit, um die Apps, Kategorien und Websites, die du wählst, von der Schlafenszeit bis zum Aufwachen ruhen zu lassen. Apple hält deine Auswahl privat: Snoozly erhält für jede nur ein anonymes Token und kann daher nicht sehen, um welche Apps es sich handelt oder was du darin machst.",
+          "Um die Handynutzung nach der Schlafenszeit in deinen Schlafwert einzurechnen, bittet Snoozly die Bildschirmzeit, Bescheid zu geben, wenn deine gesamte Handyzeit bestimmte Schwellen überschreitet, etwa 5 oder 15 Minuten. Welche Apps du genutzt hast, erfährt die App nie. Die Karte „Handy nachts“ wird von Apples Bildschirmzeit in einer separaten, privaten Erweiterung dargestellt: Sie zeigt deine Handyzeit nach Stunden und deine erste Aktivierung, und diese Informationen sind für Snoozly selbst nie zugänglich.",
+          "Du kannst Snoozly den Zugriff auf die Bildschirmzeit jederzeit in der App „Einstellungen“ entziehen."
+        ]
+      },
+      {
+        "h": "Mitteilungen, Wecker und Schlafklänge",
+        "p": [
+          "Erinnerungen zum Runterkommen und zur Schlafenszeit, die Check-in-Erinnerung und dein Wecker werden auf deinem Gerät über Apples Mitteilungs- und Weckerdienste geplant. Schlafklänge werden auf deinem Gerät abgespielt. Nichts davon braucht eine Internetverbindung oder sendet Informationen an uns."
+        ]
+      },
+      {
+        "h": "Kamera und Fotos",
+        "p": [
+          "Wenn du ein Profilfoto hinzufügst, nutzt Snoozly die Kamera oder das ausgewählte Foto nur, um dieses Bild zu erstellen. Das Foto wird auf deinem Gerät gespeichert und nirgendwohin hochgeladen."
+        ]
+      },
+      {
+        "h": "Käufe",
+        "p": [
+          "Snoozly Pro wird über Apples App Store verkauft. Apple wickelt deine Zahlung ab und verwaltet dein Abo; deine Zahlungsdaten erhalten wir nie. Die App prüft deinen Abostatus auf deinem Gerät bei Apple, um Pro-Funktionen freizuschalten."
+        ]
+      },
+      {
+        "h": "Siri, Kurzbefehle und Widgets",
+        "p": [
+          "Wenn du Snoozly mit Siri, Kurzbefehlen, dem Kontrollzentrum, Widgets oder Live-Aktivitäten nutzt, werden diese Funktionen von Apple bereitgestellt und laufen auf deinem Gerät. Apple verarbeitet dabei anfallende Daten gemäß seiner eigenen Datenschutzrichtlinie."
+        ]
+      },
+      {
+        "h": "Was wir nicht tun",
+        "p": [
+          "Snoozly hat keine Konten, keine Werbung und keine Analyse-, Tracking- oder Absturzberichtstools von Drittanbietern. Wir verkaufen, vermieten oder teilen deine personenbezogenen Daten nicht und verfolgen dich nicht über Apps oder Websites anderer Unternehmen hinweg."
+        ]
+      },
+      {
+        "h": "Deine Kontrolle",
+        "p": [
+          "Check-ins, Routinen, Zeitpläne und Profil kannst du in der App ändern, und Apple Health, Bildschirmzeit, Mitteilungen, Wecker und Kamerazugriff kannst du in der App „Einstellungen“ deaktivieren. Wenn du Snoozly löschst, werden die Daten der App von deinem Gerät entfernt. Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, kann Apple die Daten von Snoozly in dieses Backup aufnehmen – unter deiner Kontrolle."
+        ]
+      },
+      {
+        "h": "Kinder",
+        "p": [
+          "Snoozly richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich von niemandem personenbezogene Daten."
+        ]
+      },
+      {
+        "h": "Änderungen dieser Erklärung",
+        "p": [
+          "Wenn Snoozly den Umgang mit Informationen ändert, wird diese Erklärung aktualisiert und das Datum oben auf dieser Seite angepasst. Wesentliche Änderungen werden außerdem in den Versionshinweisen der App vermerkt."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "lede": "Die Vereinbarung zwischen dir und Snoozly – geschrieben, um gelesen zu werden.",
+    "sections": [
+      {
+        "h": "Snoozly nutzen",
+        "p": [
+          "Diese Bedingungen gelten für deine Nutzung der Snoozly-App und dieser Website. Indem du Snoozly herunterlädst oder nutzt, stimmst du ihnen zu. Wenn du nicht zustimmst, nutze die App bitte nicht. Für deine Nutzung der App gilt außerdem Apples Endbenutzer-Lizenzvertrag für lizenzierte Apps (Licensed Application End User License Agreement). Widerspricht etwas hier diesem Vertrag, gelten diese Bedingungen, soweit das Gesetz es zulässt."
+        ]
+      },
+      {
+        "h": "Keine medizinische Beratung",
+        "p": [
+          "Snoozly ist ein Wellness-Tool, das dir hilft, gesündere Schlafgewohnheiten aufzubauen. Es ist kein Medizinprodukt und dient nicht der Diagnose, Behandlung oder Vorbeugung von Erkrankungen. Schlafwerte, Schlafdefizit, Schlafphasen und Tipps sind Schätzungen auf Grundlage dessen, was du einträgst, und – wenn du es verbindest – von Daten aus Apple Health. Sie sind keine medizinische Beratung. Wenn du Schlafprobleme hast, laut schnarchst, tagsüber sehr müde bist oder vermutest, dass du eine Schlafstörung hast, sprich mit einer Ärztin, einem Arzt oder einer anderen qualifizierten medizinischen Fachkraft."
+        ]
+      },
+      {
+        "h": "Wecker und Erinnerungen",
+        "p": [
+          "Die Wecker und Erinnerungen von Snoozly hängen von den Einstellungen, Berechtigungen, dem Akku und der Softwareversion deines iPhone sowie von anderen Umständen ab, auf die wir keinen Einfluss haben. Verlass dich nicht allein auf Snoozly, um für etwas Wichtiges aufzuwachen, etwa einen Flug, eine Schicht oder eine Medikamenteneinnahme. Snoozly ist nicht verantwortlich für einen verpassten Wecker oder eine verpasste Erinnerung."
+        ]
+      },
+      {
+        "h": "Schlafenszeit-Sperre",
+        "p": [
+          "Die Schlafenszeit-Sperre lässt die Apps, die du wählst, mithilfe von Apples Bildschirmzeit ruhen. Du entscheidest, welche Apps ruhen und wie schwer sie zu entsperren sind, und du kannst das jederzeit ändern oder die Sperre ausschalten. Nimm keine Apps auf, die du im Notfall brauchen könntest. Notrufe und andere Funktionen, die iOS verfügbar hält, werden nicht blockiert."
+        ]
+      },
+      {
+        "h": "Abos für Snoozly Pro",
+        "p": [
+          "Snoozly Pro ist ein optionales, sich automatisch verlängerndes Abo, das monatlich oder jährlich über deinen Apple Account abgerechnet wird, zu dem Preis, der dir vor der Bestätigung im App Store angezeigt wird. Es verlängert sich automatisch, sofern du nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst, und dein Account wird innerhalb von 24 Stunden vor Ende des Zeitraums für die Verlängerung belastet. Du kannst dein Abo in den Einstellungen deines Apple Accounts verwalten oder kündigen. Wird eine kostenlose Testphase angeboten, verfällt ein ungenutzter Teil davon, sobald du ein Abo kaufst. Zahlungen und Erstattungen wickelt Apple gemäß seinen Bedingungen ab."
+        ]
+      },
+      {
+        "h": "Zulässige Nutzung",
+        "p": [
+          "Nutze Snoozly nicht für rechtswidrige Zwecke und versuche nicht, die App zu kopieren, zu verändern, zurückzuentwickeln (Reverse Engineering) oder zu stören, außer soweit das Gesetz es erlaubt. Wir können Snoozly jederzeit ganz oder teilweise ändern, aussetzen oder einstellen."
+        ]
+      },
+      {
+        "h": "Eigentum",
+        "p": [
+          "Snoozly, sein Name, seine verschlafene Figur, Grafiken, Klänge und Software gehören Dante D’Abramo und sind durch Urheberrecht und andere Gesetze geschützt. Durch die Nutzung der App erwirbst du keinerlei Eigentum daran. Apple, iPhone, Apple Health, Bildschirmzeit und Siri sind Marken der Apple Inc."
+        ]
+      },
+      {
+        "h": "Dienste Dritter",
+        "p": [
+          "Einige Funktionen nutzen Dienste von Apple, darunter Apple Health, Bildschirmzeit, Mitteilungen, Wecker, Siri, Widgets und den App Store. Verfügbarkeit und Bedingungen dieser Dienste legt Apple fest. Sie können sich ändern, was beeinflussen kann, wie diese Funktionen arbeiten."
+        ]
+      },
+      {
+        "h": "Haftungsausschluss und Haftung",
+        "p": [
+          "Snoozly wird „wie besehen“ bereitgestellt, ohne Gewähr dafür, dass die App unterbrechungsfrei, fehlerfrei oder für einen bestimmten Zweck geeignet ist. Soweit gesetzlich zulässig, haftet Dante D’Abramo nicht für indirekte, beiläufige oder Folgeschäden, die aus deiner Nutzung von Snoozly entstehen. Nichts in diesen Bedingungen schränkt Rechte ein, die dir nach zwingendem Verbraucherschutzrecht zustehen."
+        ]
+      },
+      {
+        "h": "Änderungen und Kontakt",
+        "p": [
+          "Diese Bedingungen können von Zeit zu Zeit aktualisiert werden. Wenn sie sich ändern, ändert sich auch das Datum oben auf dieser Seite, und wenn du Snoozly weiter nutzt, akzeptierst du die aktualisierten Bedingungen. Hilfe zur App findest du auf der <a href=\"{support}\">Support-Seite</a>."
+        ]
+      }
+    ]
+  }
+}
