@@ -9,7 +9,9 @@
     "privacy_description": "Come Snoozly gestisce le tue informazioni: tutto resta sul tuo iPhone, senza account e senza tracciamento.",
     "terms_title": "Condizioni d’uso — Snoozly",
     "terms_description": "Le condizioni per usare Snoozly e Snoozly Pro.",
-    "ld_description": "Un’app per la routine del sonno su iPhone: un relax serale tranquillo, il Blocco notturno, una sveglia, suoni per dormire e un Punteggio sonno ogni mattina."
+    "ld_description": "Un’app per la routine del sonno su iPhone: un relax serale tranquillo, il Blocco notturno, una sveglia, suoni per dormire e un Punteggio sonno ogni mattina.",
+    "invite_title": "Un invito per te su Snoozly",
+    "invite_description": "Un amico ti ha invitato su Snoozly, l’app del sonno per iPhone. Scarica l’app, inserisci il suo codice e ricevi un cristallo Regalo di benvenuto."
   },
   "common": {
     "skip_link": "Vai al contenuto",
@@ -654,6 +656,36 @@
         "p": [
           "Queste condizioni possono essere aggiornate di tanto in tanto. Quando cambiano, cambia anche la data in cima a questa pagina, e continuare a usare Snoozly significa accettare le condizioni aggiornate. Per assistenza con l’app, visita la <a href=\"{support}\">pagina di supporto</a>."
         ]
+      }
+    ]
+  },
+  "invite": {
+    "eyebrow": "Un invito da un amico",
+    "title_code": "Un amico ti ha invitato su Snoozly",
+    "title_none": "Un invito per te su Snoozly",
+    "lede_code": "Scarica Snoozly e inserisci questo codice per ricevere un cristallo Regalo di benvenuto. Anche il tuo amico guadagna cristalli.",
+    "lede_none": "Chiedi al tuo amico il suo codice invito. Inseriscilo in Snoozly per ricevere un cristallo Regalo di benvenuto.",
+    "card_tag": "Invito",
+    "card_label": "Codice invito",
+    "code_sr": "Codice invito: {code}",
+    "copy": "Copia codice",
+    "copied": "Copiato",
+    "copy_failed": "Impossibile copiare. Tieni premuto sul codice per copiarlo.",
+    "open": "Apri in Snoozly",
+    "ask": "Non hai ancora un codice? Chiedi al tuo amico di condividere il suo da Tu → Invita amici.",
+    "steps_title": "Come funziona",
+    "steps": [
+      {
+        "title": "Scarica Snoozly",
+        "text": "È gratis sull’App Store per iPhone."
+      },
+      {
+        "title": "Apri Tu",
+        "text": "Tocca la scheda Tu, poi Invita amici."
+      },
+      {
+        "title": "Inserisci il codice",
+        "text": "Tocca Hai un codice? e digitalo. Il tuo Regalo di benvenuto ti aspetta."
       }
     ]
   }

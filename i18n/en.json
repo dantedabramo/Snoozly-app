@@ -9,7 +9,9 @@
     "privacy_description": "How Snoozly handles your information: everything stays on your iPhone, with no account and no tracking.",
     "terms_title": "Terms of use — Snoozly",
     "terms_description": "The terms for using Snoozly and Snoozly Pro.",
-    "ld_description": "A sleep routine app for iPhone: a calm wind-down, Bedtime Lock, a wake-up alarm, sleep sounds and a Sleep Score every morning."
+    "ld_description": "A sleep routine app for iPhone: a calm wind-down, Bedtime Lock, a wake-up alarm, sleep sounds and a Sleep Score every morning.",
+    "invite_title": "You’re invited to Snoozly",
+    "invite_description": "A friend invited you to Snoozly, the sleep app for iPhone. Get the app, enter their code and get a Welcome Gift crystal."
   },
   "common": {
     "skip_link": "Skip to content",
@@ -654,6 +656,36 @@
         "p": [
           "These terms may be updated from time to time. When they change, the date at the top of this page will change too, and continuing to use Snoozly means you accept the updated terms. For help with the app, visit the <a href=\"{support}\">support page</a>."
         ]
+      }
+    ]
+  },
+  "invite": {
+    "eyebrow": "An invite from a friend",
+    "title_code": "A friend invited you to Snoozly",
+    "title_none": "You’re invited to Snoozly",
+    "lede_code": "Get Snoozly and enter this code to get a Welcome Gift crystal. Your friend earns crystals too.",
+    "lede_none": "Ask your friend for their invite code. Enter it in Snoozly to get a Welcome Gift crystal.",
+    "card_tag": "Invite",
+    "card_label": "Invite code",
+    "code_sr": "Invite code: {code}",
+    "copy": "Copy code",
+    "copied": "Copied",
+    "copy_failed": "Couldn’t copy. Press and hold the code to copy it.",
+    "open": "Open in Snoozly",
+    "ask": "No code yet? Ask your friend to share theirs from You → Invite friends.",
+    "steps_title": "How it works",
+    "steps": [
+      {
+        "title": "Get Snoozly",
+        "text": "It’s free on the App Store for iPhone."
+      },
+      {
+        "title": "Open You",
+        "text": "Tap the You tab, then Invite friends."
+      },
+      {
+        "title": "Enter the code",
+        "text": "Tap Have a code? and type it in. Your Welcome Gift is waiting."
       }
     ]
   }

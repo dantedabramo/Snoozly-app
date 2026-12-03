@@ -9,7 +9,9 @@
     "privacy_description": "Wie Snoozly mit deinen Daten umgeht: Alles bleibt auf deinem iPhone, ohne Konto und ohne Tracking.",
     "terms_title": "Nutzungsbedingungen – Snoozly",
     "terms_description": "Die Bedingungen für die Nutzung von Snoozly und Snoozly Pro.",
-    "ld_description": "Eine App für deine Schlafroutine auf dem iPhone: ruhiges Runterkommen, Schlafenszeit-Sperre, Wecker, Schlafklänge und jeden Morgen ein Schlafwert."
+    "ld_description": "Eine App für deine Schlafroutine auf dem iPhone: ruhiges Runterkommen, Schlafenszeit-Sperre, Wecker, Schlafklänge und jeden Morgen ein Schlafwert.",
+    "invite_title": "Du bist zu Snoozly eingeladen",
+    "invite_description": "Ein Freund hat dich zu Snoozly eingeladen, der Schlaf-App fürs iPhone. Lade die App, gib seinen Code ein und hol dir einen Kristall als Willkommensgeschenk."
   },
   "common": {
     "skip_link": "Zum Inhalt springen",
@@ -654,6 +656,36 @@
         "p": [
           "Diese Bedingungen können von Zeit zu Zeit aktualisiert werden. Wenn sie sich ändern, ändert sich auch das Datum oben auf dieser Seite, und wenn du Snoozly weiter nutzt, akzeptierst du die aktualisierten Bedingungen. Hilfe zur App findest du auf der <a href=\"{support}\">Support-Seite</a>."
         ]
+      }
+    ]
+  },
+  "invite": {
+    "eyebrow": "Eine Einladung von einem Freund",
+    "title_code": "Ein Freund lädt dich zu Snoozly ein",
+    "title_none": "Du bist zu Snoozly eingeladen",
+    "lede_code": "Lade Snoozly und gib diesen Code ein, um einen Kristall als Willkommensgeschenk zu bekommen. Dein Freund bekommt auch Kristalle.",
+    "lede_none": "Frag deinen Freund nach seinem Einladungscode. Gib ihn in Snoozly ein und hol dir einen Kristall als Willkommensgeschenk.",
+    "card_tag": "Einladung",
+    "card_label": "Einladungscode",
+    "code_sr": "Einladungscode: {code}",
+    "copy": "Code kopieren",
+    "copied": "Kopiert",
+    "copy_failed": "Kopieren nicht möglich. Halte den Code gedrückt, um ihn zu kopieren.",
+    "open": "In Snoozly öffnen",
+    "ask": "Noch keinen Code? Bitte deinen Freund, seinen unter Du → Freunde einladen zu teilen.",
+    "steps_title": "So geht’s",
+    "steps": [
+      {
+        "title": "Snoozly laden",
+        "text": "Kostenlos im App Store fürs iPhone."
+      },
+      {
+        "title": "Du öffnen",
+        "text": "Tippe auf den Tab „Du“ und dann auf „Freunde einladen“."
+      },
+      {
+        "title": "Code eingeben",
+        "text": "Tippe auf „Hast du einen Code?“ und gib ihn ein. Dein Willkommensgeschenk wartet schon."
       }
     ]
   }

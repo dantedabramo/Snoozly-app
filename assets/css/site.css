@@ -362,7 +362,59 @@ h1 .l2{color:var(--lav)}
 .fix li b{color:var(--ink);font-weight:800}
 .more{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px}
 
+/* ---------- Invite: a friend's code on a glossy card, like the one in the app ---------- */
+/* The code is read before the first paint (html.has-code), so only one version ever shows. */
+html:not(.has-code) .if-code,html.has-code .if-none{display:none!important}
+.inv [hidden]{display:none!important}
+.inv-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px clamp(40px,6vw,90px);align-items:center;min-height:min(100svh,920px);padding-top:clamp(110px,14vh,150px);padding-bottom:clamp(60px,8vw,100px)}
+.inv h1{font-size:clamp(42px,5.6vw,80px)}
+.inv h1 span.if-code,.inv h1 span.if-none{display:block}
+.inv-copy .lede{margin-top:22px;max-width:500px;font-size:clamp(17px,1.5vw,19.5px)}
+.inv-acts{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.inv-stage{display:flex;flex-direction:column;align-items:center;gap:22px;perspective:1100px}
+.rc-float{animation:rc-float 6s ease-in-out infinite alternate}
+@keyframes rc-float{from{transform:translateY(-6px)}to{transform:translateY(8px)}}
+.rcard{--rx:0deg;--ry:0deg;--mx:50%;--my:35%;position:relative;width:min(320px,74vw);aspect-ratio:54/86;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;will-change:transform}
+/* Before the first move, the card leans a little, so it reads as a card and not a flat panel. */
+html:not(.tilting) .rcard{--rx:6deg;--ry:-10deg;--mx:30%;--my:20%}
+.rcard::before{content:"";position:absolute;inset:8% -12% -10%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(167,139,250,.45),rgba(139,213,246,.1) 65%,transparent);filter:blur(30px);transform:translateZ(-60px)}
+.rc-face{position:absolute;inset:0;display:flex;flex-direction:column;padding:22px 22px 24px;border-radius:30px;overflow:hidden;isolation:isolate;
+  background:radial-gradient(120% 70% at 15% 0%,rgba(196,181,253,.5),transparent 60%),radial-gradient(90% 55% at 100% 100%,rgba(139,213,246,.26),transparent 62%),linear-gradient(160deg,#2B2266,#16133A 46%,#0B0B1D);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 0 0 1px rgba(255,255,255,.12),0 40px 80px -30px rgba(0,0,0,.9),0 30px 90px -36px rgba(124,108,220,.7)}
+.rc-dust{position:absolute;inset:0;z-index:-1;opacity:.55;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 78% 12%,#fff,transparent),radial-gradient(1.4px 1.4px at 62% 34%,#F5D78E,transparent),radial-gradient(1px 1px at 24% 52%,#C4B5FD,transparent),radial-gradient(1.2px 1.2px at 88% 58%,#fff,transparent),radial-gradient(1px 1px at 40% 8%,#8BD5F6,transparent),radial-gradient(1px 1px at 8% 76%,#fff,transparent)}
+.rc-top{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:800;letter-spacing:-.015em}
+.rc-top img{width:30px;height:30px;border-radius:8px}
+.rc-tag{margin-left:auto;padding:4px 10px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);box-shadow:inset 0 0 0 1px rgba(245,215,142,.45)}
+.rc-cr{width:58%;height:auto;margin:auto;filter:drop-shadow(0 18px 28px rgba(124,108,220,.55))}
+.rc-foot{display:grid;gap:4px}
+.rc-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.rc-code{font-size:clamp(34px,10.5vw,46px);line-height:1.1;font-weight:800;letter-spacing:.16em;font-variant-numeric:tabular-nums;white-space:nowrap;user-select:all;-webkit-user-select:all;
+  background:linear-gradient(180deg,#fff 20%,#D3C7FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+html:not(.has-code) .rc-code{opacity:.4}
+/* The holographic sheen and the glare follow the tilt. */
+.rc-holo{position:absolute;inset:0;pointer-events:none;opacity:.42;mix-blend-mode:color-dodge;background:linear-gradient(115deg,transparent 22%,rgba(139,213,246,.55) 36%,rgba(196,181,253,.6) 44%,rgba(245,215,142,.55) 52%,rgba(126,224,184,.5) 60%,transparent 76%);background-size:260% 260%;background-position:var(--mx) var(--my)}
+.rc-glare{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.34),transparent 48%)}
+#inv-copy svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#inv-copy.done{background:linear-gradient(135deg,#B6F2DA,var(--mint))}
+.inv-ask{max-width:320px;text-align:center;font-size:15px;line-height:1.5;color:var(--ink-2)}
+.inv-msg{min-height:1.5em;margin-top:-10px;max-width:320px;text-align:center;font-size:14px;font-weight:600;color:var(--ink-3)}
+.inv-steps{padding-bottom:clamp(100px,12vw,160px)}
+.inv-steps h2{text-align:center;margin-bottom:clamp(32px,4vw,48px)}
+.inv-steps ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.inv-steps li{border-radius:26px;padding:26px 26px 28px}
+.inv-n{display:grid;place-items:center;width:32px;height:32px;margin-bottom:18px;border-radius:50%;font-size:15px;font-weight:800;color:var(--bg);background:var(--lav-grad)}
+.inv-steps h3{font-size:20px;letter-spacing:-.015em}
+.inv-steps p{margin-top:6px;font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+@media (max-width:900px){
+  .inv-hero{grid-template-columns:1fr;min-height:0;text-align:center;padding-top:104px}
+  .inv-copy .lede{margin-left:auto;margin-right:auto}
+  .inv-acts{justify-content:center}
+  .inv-steps ol{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+}
+
 @media (prefers-reduced-motion:reduce){
+  .rc-float{animation:none}
+  .rcard,html:not(.tilting) .rcard{--rx:0deg;--ry:0deg;transform:none}
   .cr-body,.cr-pom,.cr-stars,.zz i{animation:none}
   .zz{display:none}
   .qa summary svg,.menu-btn i{transition:none}

@@ -30,6 +30,8 @@ LANGS = [
 ]
 NATIVE = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'it': 'Italiano', 'ja': '日本語', 'zh-Hans': '简体中文'}
 PAGES = ['index.html', 'support.html', 'privacy.html', 'terms.html']
+# Pages a shared link leads to. They get noindex and stay out of the sitemap.
+UNLISTED = ['invite/index.html']
 
 CRITTER = open(os.path.join(ROOT, 'tools/partials/critter.svg'), encoding='utf-8').read().strip()
 CHECK = '<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10"/></svg></i>'
@@ -55,7 +57,8 @@ class Page:
     def __init__(self, code, folder, lang, locale, page):
         self.code, self.folder, self.lang, self.locale, self.page = code, folder, lang, locale, page
         self.t = load(code)
-        self.up = '../' if folder else ''          # from this page to the site root
+        self.lr = '../' * page.count('/')          # from this page to its language's root
+        self.up = ('../' if folder else '') + self.lr   # from this page to the site root
         self.links = {
             'support': 'support.html', 'privacy': 'privacy.html', 'terms': 'terms.html',
             'en_page': self.up + page,
@@ -77,8 +80,7 @@ class Page:
                 % (cls, src, attr(alt), load))
 
     def url(self, code_folder, page):
-        p = '' if page == 'index.html' else page
-        return SITE + code_folder + p
+        return SITE + code_folder + pretty(page)
 
     def pro(self):
         return ' <span class="pro">PRO</span>'
@@ -95,13 +97,14 @@ class Page:
                 'inLanguage': self.lang, 'description': self.t['meta']['ld_description'],
                 'author': {'@type': 'Person', 'name': 'Dante D’Abramo'}, 'downloadUrl': APP_URL,
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}, ensure_ascii=False)
+        robots = '\n<meta name="robots" content="noindex">' if self.page in UNLISTED else ''
         return f'''<!doctype html>
 <html lang="{self.lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#07080C">
+<meta name="theme-color" content="#07080C">{robots}
 <title>{html.escape(title)}</title>
 <meta name="description" content="{attr(desc)}">
 <link rel="canonical" href="{self.url(self.folder, self.page)}">
@@ -117,15 +120,24 @@ class Page:
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
-<link rel="icon" type="image/svg+xml" href="{self.asset('img/icon.svg')}">
-<link rel="icon" type="image/png" sizes="64x64" href="{self.asset('img/favicon.png')}">
+<link rel="icon" type="image/png" sizes="180x180" href="{self.asset('img/touch-icon.png')}?v=2">
+<link rel="icon" type="image/png" sizes="64x64" href="{self.asset('img/favicon.png')}?v=2">
+<link rel="icon" type="image/svg+xml" href="{self.asset('img/icon.svg')}?v=2">
 <link rel="apple-touch-icon" href="{self.asset('img/touch-icon.png')}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{self.asset('css/site.css')}">
-<script>document.documentElement.classList.add('js')</script>{ld}
+<script>document.documentElement.classList.add('js')</script>{ld}{self.early()}
 </head>'''
+
+    def early(self):
+        """Invite pages read the friend's code before the first paint, so the page never flashes the
+        no-code version first. A code is 6 capital letters or digits; anything else counts as none."""
+        if self.page != 'invite/index.html':
+            return ''
+        return ('\n<script>(function(){try{var c=(new URLSearchParams(location.search).get(\'code\')||\'\').replace(/[\\s-]/g,\'\').toUpperCase();'
+                'if(/^[A-Z0-9]{6}$/.test(c)){var r=document.documentElement;r.dataset.code=c;r.classList.add(\'has-code\')}}catch(e){}})()</script>')
 
     def lang_menu(self, where):
         c = self.t['common']
@@ -144,10 +156,10 @@ class Page:
         c, home = self.t['common'], self.page == 'index.html'
         def nav(key, label):
             go = ' data-go="%s"' % key if home else ''
-            href = '#' + key if home else 'index.html#' + key
+            href = '#' + key if home else self.lr + 'index.html#' + key
             return '<a href="%s" data-nav="%s"%s>%s</a>' % (href, key, go, html.escape(label))
         links = nav('night', c['nav_night']) + nav('mornings', c['nav_mornings']) + nav('pro', c['nav_pro']) + nav('faq', c['nav_faq'])
-        brand_href = '#top" data-go="top' if home else 'index.html'
+        brand_href = '#top" data-go="top' if home else self.lr + 'index.html'
         return f'''<a class="skip" href="#main">{html.escape(c['skip_link'])}</a>
 <div class="sky" aria-hidden="true"><canvas class="stars"></canvas><div class="dawn"></div></div>
 
@@ -160,7 +172,7 @@ class Page:
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{attr(c['menu'])}"><i></i><i></i></button>
   </div>
   <div class="menu glass" id="menu" hidden>
-    <nav aria-label="{attr(c['menu'])}">{links}<a href="support.html">{html.escape(c['nav_support'])}</a></nav>
+    <nav aria-label="{attr(c['menu'])}">{links}<a href="{self.lr}support.html">{html.escape(c['nav_support'])}</a></nav>
     {self.lang_menu('menu')}
     <a class="btn btn-lav" data-app href="{APP_URL}">{html.escape(c['get_long'])}</a>
   </div>
@@ -173,8 +185,8 @@ class Page:
     def foot(self, scripts):
         c, home = self.t['common'], self.page == 'index.html'
         go = (lambda k: ' data-go="%s"' % k) if home else (lambda k: '')
-        pre = '' if home else 'index.html'
-        brand_href = '#top" data-go="top' if home else 'index.html'
+        pre = '' if home else self.lr + 'index.html'
+        brand_href = '#top" data-go="top' if home else self.lr + 'index.html'
         js = ''.join('<script src="%s" defer></script>\n' % s for s in [
             'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js',
             'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js',
@@ -190,7 +202,7 @@ class Page:
   </div>
   <div class="foot-row wrap">
     <a class="brand" href="{brand_href}"><img src="{self.asset('img/icon.svg')}" alt="" width="24" height="24"><span>Snoozly</span></a>
-    <nav aria-label="{attr(c['foot_nav'])}"><a href="{pre}#night"{go('night')}>{c['nav_night']}</a><a href="{pre}#pro"{go('pro')}>{c['foot_pro']}</a><a href="{pre}#faq"{go('faq')}>{c['nav_faq']}</a><a href="support.html">{c['nav_support']}</a><a href="privacy.html">{c['foot_privacy']}</a><a href="terms.html">{c['foot_terms']}</a></nav>
+    <nav aria-label="{attr(c['foot_nav'])}"><a href="{pre}#night"{go('night')}>{c['nav_night']}</a><a href="{pre}#pro"{go('pro')}>{c['foot_pro']}</a><a href="{pre}#faq"{go('faq')}>{c['nav_faq']}</a><a href="{self.lr}support.html">{c['nav_support']}</a><a href="{self.lr}privacy.html">{c['foot_privacy']}</a><a href="{self.lr}terms.html">{c['foot_terms']}</a></nav>
     <p>© <span data-year>2026</span> {c['rights']}</p>
   </div>
   <div class="foot-langs wrap">{self.lang_menu('foot')}</div>
@@ -418,9 +430,64 @@ class Page:
 {self.foot(['core.js', 'doc.js'])}'''
         return self.head(m['support_title'], m['support_description']) + '\n' + body
 
+    # ---------- invite (a friend's shared link) ----------
+    def invite(self):
+        d, m = self.t['invite'], self.t['meta']
+        def both(key):
+            return '<span class="if-code">%s</span><span class="if-none">%s</span>' % (d[key + '_code'], d[key + '_none'])
+        steps = ''.join('<li class="glass"><span class="inv-n" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, s['title'], s['text'])
+                        for i, s in enumerate(d['steps']))
+        copy_icon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
+        body = f'''<body data-page="invite" data-lang="{self.code}" data-sub="invite/">
+{self.bar()}
+
+<main id="main" class="inv">
+  <section class="inv-hero wrap">
+    <div class="inv-copy">
+      <span class="eyebrow">{STAR}{d['eyebrow']}</span>
+      <h1>{both('title')}</h1>
+      <p class="lede">{both('lede')}</p>
+      <div class="inv-acts">
+        {self.badge()}
+        <a class="btn btn-glass glass" id="inv-open" href="snoozly://invite" hidden>{d['open']}</a>
+      </div>
+    </div>
+    <div class="inv-stage">
+      <div class="rc-float">
+        <div class="rcard" id="rcard">
+          <div class="rc-face">
+            <i class="rc-dust" aria-hidden="true"></i>
+            <div class="rc-top" aria-hidden="true"><img src="{self.asset('img/icon.svg')}" alt="" width="30" height="30"><span>Snoozly</span><span class="rc-tag">{d['card_tag']}</span></div>
+            <img class="rc-cr" src="{self.asset('img/creature.svg')}" alt="" width="160" height="160">
+            <div class="rc-foot">
+              <span class="rc-label" aria-hidden="true">{d['card_label']}</span>
+              <span class="rc-code" id="inv-code" translate="no" aria-hidden="true">······</span>
+              <span class="sr" id="inv-code-sr" data-label="{attr(d['code_sr'])}"></span>
+            </div>
+            <i class="rc-holo" aria-hidden="true"></i><i class="rc-glare" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+      <button class="btn btn-lav if-code" id="inv-copy" type="button" data-done="{attr(d['copied'])}" data-fail="{attr(d['copy_failed'])}">{copy_icon}<span>{d['copy']}</span></button>
+      <p class="inv-ask if-none">{d['ask']}</p>
+      <p class="inv-msg" id="inv-live" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="inv-steps wrap">
+    <h2>{d['steps_title']}</h2>
+    <ol>{steps}</ol>
+  </section>
+</main>
+
+{self.foot(['core.js', 'invite.js'])}'''
+        return self.head(m['invite_title'], m['invite_description']) + '\n' + body
+
     def render(self):
         if self.page == 'index.html':
             out = self.home()
+        elif self.page == 'invite/index.html':
+            out = self.invite()
         elif self.page == 'support.html':
             out = self.support()
         else:
@@ -430,6 +497,11 @@ class Page:
         elif self.page == 'index.html':
             out = sentence_breaks(out)
         return out
+
+
+def pretty(page):
+    """The public path of a page: folders end in a slash instead of index.html."""
+    return page[:-len('index.html')] if page.endswith('index.html') else page
 
 
 def sentence_breaks(doc):
@@ -462,14 +534,17 @@ def main():
             print('skip', code, '(no i18n file)')
             continue
         os.makedirs(os.path.join(ROOT, folder or '.'), exist_ok=True)
-        for page in PAGES:
+        for page in PAGES + UNLISTED:
             out = os.path.join(ROOT, folder, page)
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             with open(out, 'w', encoding='utf-8') as f:
                 f.write(Page(code, folder, lang, locale, page).render())
             built.append((folder, page))
     urls = []
     for folder, page in built:
-        p = '' if page == 'index.html' else page
+        if page in UNLISTED:
+            continue
+        p = pretty(page)
         alts = ''.join('<xhtml:link rel="alternate" hreflang="%s" href="%s%s%s"/>' % (l[2], SITE, l[1], p) for l in LANGS)
         urls.append('<url><loc>%s%s%s</loc>%s</url>' % (SITE, folder, p, alts))
     with open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8') as f:

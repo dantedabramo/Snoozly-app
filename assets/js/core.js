@@ -52,7 +52,10 @@
       var tag=String(prefs[i]).toLowerCase(),base=tag.split('-')[0];
       if(base==='en')return;
       var folder=FOLDERS[tag]||(base!=='zh'?FOLDERS[base]:null);
-      if(folder){var file=location.pathname.split('/').pop()||'index.html';location.replace(new URL(folder+file+location.hash,location.href).href);return}
+      /* Pages in a subfolder (invite/) name it in data-sub. The query (an invite code) comes along. */
+      if(folder){var sub=document.body.dataset.sub||'',file=location.pathname.split('/').pop()||'index.html';
+        var to=sub?'../'.repeat(sub.split('/').length-1)+folder+sub:folder+file;
+        location.replace(new URL(to+location.search+location.hash,location.href).href);return}
     }
   })();
   var langMenu=$('.lang');

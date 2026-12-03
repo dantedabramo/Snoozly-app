@@ -9,7 +9,9 @@
     "privacy_description": "Snoozly 如何处理你的信息：一切都留在你的 iPhone 上，无需账户，没有追踪。",
     "terms_title": "使用条款 — Snoozly",
     "terms_description": "使用 Snoozly 和 Snoozly Pro 的条款。",
-    "ld_description": "一款 iPhone 睡眠作息 App：舒缓的睡前放松、就寝锁定、起床闹钟、助眠声音，以及每天早上的睡眠评分。"
+    "ld_description": "一款 iPhone 睡眠作息 App：舒缓的睡前放松、就寝锁定、起床闹钟、助眠声音，以及每天早上的睡眠评分。",
+    "invite_title": "你受邀加入 Snoozly",
+    "invite_description": "朋友邀请你加入 Snoozly，一款 iPhone 睡眠 App。下载 App，输入朋友的邀请码，即可获得一颗欢迎礼物水晶。"
   },
   "common": {
     "skip_link": "跳到正文",
@@ -654,6 +656,36 @@
         "p": [
           "本条款可能会不时更新。条款变更时，本页顶部的日期也会随之更改；继续使用 Snoozly 即表示你接受更新后的条款。如需 App 使用帮助，请访问<a href=\"{support}\">支持页面</a>。"
         ]
+      }
+    ]
+  },
+  "invite": {
+    "eyebrow": "来自朋友的邀请",
+    "title_code": "朋友邀请你加入 Snoozly",
+    "title_none": "你受邀加入 Snoozly",
+    "lede_code": "下载 Snoozly 并输入这个邀请码，即可获得一颗欢迎礼物水晶。你的朋友也会获得水晶。",
+    "lede_none": "向朋友要一下邀请码。在 Snoozly 中输入，即可获得一颗欢迎礼物水晶。",
+    "card_tag": "邀请",
+    "card_label": "邀请码",
+    "code_sr": "邀请码：{code}",
+    "copy": "复制邀请码",
+    "copied": "已复制",
+    "copy_failed": "无法复制。请长按邀请码进行复制。",
+    "open": "在 Snoozly 中打开",
+    "ask": "还没有邀请码？请朋友在“你”→“邀请朋友”中分享。",
+    "steps_title": "如何使用",
+    "steps": [
+      {
+        "title": "获取 Snoozly",
+        "text": "在 App Store 免费下载，适用于 iPhone。"
+      },
+      {
+        "title": "打开“你”",
+        "text": "轻点“你”标签，然后轻点“邀请朋友”。"
+      },
+      {
+        "title": "输入邀请码",
+        "text": "轻点“有邀请码？”并输入。你的欢迎礼物正在等你。"
       }
     ]
   }
