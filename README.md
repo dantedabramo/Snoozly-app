@@ -1,6 +1,6 @@
 # snoozly
 
-The Snoozly website, laid out as one night, in seven languages. A centered hero has the sleepy creature and a fan of three real screens. Below it, a timeline runs from the afternoon plan at 4:20 PM to the Sleep Score at 7:31 AM, and the sky warms as you scroll. After the night come the mornings (a wall of Sleep screens), your week, the unlock games (all eight ride past on a pinned rail), crystals, Snoozly Pro, the FAQ and a sunrise footer.
+The Snoozly website, laid out as one night, in seven languages. A centered hero has the sleepy creature and a fan of three real screens. Below it, a timeline runs from the afternoon plan at 4:20 PM to the Sleep Score at 7:31 AM, and the sky warms as you scroll. After the night come the mornings (a wall of Sleep screens), your week, the unlock games (all eight ride past as you scroll), crystals, Snoozly Pro, inviting friends, the FAQ, the beta sign-up and a sunrise footer.
 
 ## Languages and the build
 
@@ -10,7 +10,7 @@ Every page is generated. Don't edit the `.html` files by hand. Change the text o
 python3 tools/build.py
 ```
 
-No dependencies, only Python 3. It writes 4 pages × 7 languages and `sitemap.xml`.
+No dependencies, only Python 3. It writes 5 pages × 7 languages and `sitemap.xml`.
 
 To preview while you work:
 
@@ -49,7 +49,9 @@ It serves the site at http://localhost:8000 and prints an address for your phone
 | `index.html`, `support.html`, `privacy.html`, `terms.html` (and the same in each language folder) | Generated pages |
 | `assets/css/site.css` | All styles |
 | `assets/js/core.js` | Every page: smooth scroll, the bar and its phone menu, languages, the starry sky, the dawn, App Store links |
-| `assets/js/home.js` | The hero fan, the night timeline, the parallax wall, the games rail and the FAQ animation |
+| `invite/index.html` (and the same in each language folder) | Where a friend's invite link leads: their code and 30 days of Pro. Not in the sitemap |
+| `assets/js/home.js` | The hero fan, the night timeline, the mornings and games rails, the beta form and the FAQ animation |
+| `assets/js/invite.js` | The invite page: the code, copy, "Open in Snoozly" and the tilting card |
 | `assets/js/doc.js` | Support and legal pages: smooth jumps to a section, and reveals |
 | `assets/img/shots/<lang>/` | Real app screenshots in each language (780 × 1696 JPEG) |
 | `assets/img/icon.svg`, `creature.svg` | App icon and the sleepy creature |
@@ -57,7 +59,7 @@ It serves the site at http://localhost:8000 and prints an address for your phone
 
 ## Screenshots
 
-The screenshots come from Snoozly 1.8 (the redesign) in the iOS Simulator (iPhone 18 Pro). They were taken in each of the seven languages, from a scratch copy of the app with demo data. Your app repo wasn't changed.
+The screenshots come from Snoozly 1.8 in the iOS Simulator (iPhone 18 Pro), retaken on December 3, 2026 (the unlock games are from November 27 and still look the same). They were taken in each of the seven languages, from a scratch copy of the app with demo data. Your app repo wasn't changed.
 
 - **Demo data:**
   - 23 nights of history, with Apple Health sleep stages and Bedtime Lock nights
@@ -92,13 +94,15 @@ Simulator screenshots don't include the Dynamic Island, so the site draws it on 
 
 - **Motion.**
   - GSAP, ScrollTrigger, SplitText and Lenis, pinned versions from cdnjs and unpkg.
+  - A moon rides the tip of the night's timeline (CSS sticky) and turns into the sun at wake-up. The sleeping creature wakes up in the footer.
+  - Reveals are short (under a second). The FAQ rows, the feature list and the legal and support text don't move at all.
   - Headlines use SplitText `autoSplit`, so they re-split cleanly when a phone rotates, a window resizes or the web font arrives.
   - The hero is hidden from the first paint until its intro starts, so it never flashes. If the scripts can't load, a CSS failsafe shows it after 2.5 seconds.
-  - On desktop the unlock games section pins, and scrolling carries the row of games sideways, header first. Each phone swings upright as it arrives, and a counter follows along.
+  - The unlock games section sticks, and scrolling carries the row of games sideways, header first. On phones the mornings do the same. Each phone swings upright as it arrives, and a counter follows along.
   - With Reduce Motion on, or without the scripts, it's a plain scrolling page, and the FAQ still works as native disclosures.
 - **Phones.**
-  - On phones the timeline runs down the left edge.
-  - The mornings wall and the unlock games become rows you swipe, and the phone pairs stack under their text.
+  - On phones the timeline runs down the left edge, with each time on one line.
+  - The mornings and the unlock games ride past as you scroll, and a sideways swipe moves them too. Held sideways, or with Reduce Motion on, they're plain rows you swipe. The phone pairs stack under their text.
   - The bar is a near-solid capsule, and the menu includes the language list.
 - **Colors.** The canvas matches the redesign: near-black `#050608` with the app's lavender glow `#7C6CDC`. The accents come from the asset catalog: Lavender `#C4B5FD`, Dream Purple `#A78BFA`, Starlight Gold `#F5D78E`, Restful Mint `#7EE0B8`, Moonlight Blue `#8BD5F6` and Dream Coral `#F28C9B`.
 - **Type.** SF Pro Rounded on Apple devices (`ui-rounded`), and Nunito from Google Fonts everywhere else. Japanese and Chinese pages use the system's CJK fonts, with no negative letter spacing and with breaks at phrases.
@@ -106,12 +110,14 @@ Simulator screenshots don't include the Dynamic Island, so the site draws it on 
 ## Before launch
 
 - **Domain.** `CNAME` points GitHub Pages at `www.snoozly.tech`. Canonical links, `og:url`, absolute `og:image`, `hreflang` and `sitemap.xml` are in place.
+- **Beta sign-up.** The form at the bottom of the home page sends a name and email to Formspree. The address is `BETA_FORM` in `tools/build.py`.
 - **Support contact.** App Review expects the support page to offer a way to reach you. Add a contact email or form to `support` in the `i18n` files.
 - **App Store link.** `https://apps.apple.com/app/id6822070712`, set in `tools/build.py` (`APP_ID`) and `APP_STORE_URL` in `assets/js/core.js`.
-- **Legal.** The privacy policy and terms were updated on November 27, 2026 from Snoozly 1.8. The app has no network code and no third-party SDKs. It uses Screen Time for Bedtime Lock, read-only Apple Health and AlarmKit, and keeps everything on the device. Have them reviewed if you need legal certainty.
+- **Legal.** The privacy policy and terms were updated on December 3, 2026 from the app's code: iCloud sync, optional Sign in with Apple, invite codes in a shared CloudKit database, and the Formspree beta form. Have them reviewed if you need legal certainty.
 
 ## Keeping the site in step with the app
 
 - The Pro list matches `ProFeatureList.swift` and the gates in the code. The FAQ, support steps and captions match `Localizable.xcstrings`. Retake the screenshots when a screen changes.
 - Pricing isn't on the site. The App Store shows each region's price and any free trial.
-- If the app starts sending data anywhere (analytics, a sync service, a server), update the privacy policy in every `i18n` file before that version ships.
+- Invite rewards (30 days for the friend, a month per friend, a year at 5) come from `ReferralPro` and `ReferralMilestone` in `ReferralCard.swift`. If they change, update `gift_*` and `invite` in every `i18n` file.
+- If the app starts sending data anywhere new (analytics, a sync service, a server), update the privacy policy in every `i18n` file before that version ships.

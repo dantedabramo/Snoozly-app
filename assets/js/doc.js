@@ -1,4 +1,4 @@
-/* Support, privacy and terms: smooth jumps to a section, and gentle reveals. */
+/* Support, privacy and terms: smooth jumps to a section. The title moves; the text you came to read doesn't. */
 (function(){
   'use strict';
   var S=window.SNZ;if(!S)return;
@@ -19,15 +19,11 @@
     SplitText.create('.doc-hero h1',{type:'words',mask:'words',autoSplit:true,onSplit:function(self){
       /* clip-path reaches past the box for accents and descenders without touching layout. */
       self.masks.forEach(function(m){var c='inset(-.2em -.1em -.26em -.1em)';m.style.overflow='visible';m.style.webkitClipPath=c;m.style.clipPath=c});
-      return gsap.from(self.words,{yPercent:140,duration:1.2,ease:EXPO,stagger:.07,delay:.1,onComplete:function(){self.revert()}});
+      return gsap.from(self.words,{yPercent:140,duration:.9,ease:EXPO,stagger:.05,onComplete:function(){self.revert()}});
     }});
-    gsap.from('.back,.doc-hero .lede,.doc-hero .up,.doc-hero .legal-note',{y:14,opacity:0,duration:1,ease:EXPO,stagger:.08,delay:.3});
-    gsap.from('.toc,.jump',{y:20,opacity:0,duration:1,ease:EXPO,delay:.45});
-    $$('.prose section,.fix,.more').forEach(function(el){
-      gsap.from(el,{y:32,opacity:0,duration:1,ease:EXPO,scrollTrigger:{trigger:el,start:'top 94%',once:true}});
-    });
+    gsap.from('.back,.doc-hero .lede,.doc-hero .up,.doc-hero .legal-note',{y:10,opacity:0,duration:.6,ease:EXPO,stagger:.05,delay:.1});
     gsap.fromTo('.sun',{yPercent:16},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.dawn-foot',start:'top bottom',end:'bottom bottom',scrub:true}});
-    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:30,opacity:0,duration:1.1,ease:EXPO,stagger:.07,scrollTrigger:{trigger:'.dawn-foot',start:'top 86%',once:true}});
+    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:20,opacity:0,duration:.7,ease:EXPO,stagger:.05,scrollTrigger:{trigger:'.dawn-foot',start:'top 86%',once:true}});
   }
   function settle(){if(S.hasGsap)ScrollTrigger.refresh();S.dawn()}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(settle);

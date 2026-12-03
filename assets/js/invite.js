@@ -8,7 +8,7 @@
   var card=$('#rcard'),live=$('#inv-live');
 
   if(code){
-    $('#inv-code').textContent=code;
+    $('#inv-code').innerHTML=code.split('').map(function(c){return '<b>'+c+'</b>'}).join('');
     var sr=$('#inv-code-sr');sr.textContent=sr.dataset.label.replace('{code}',code.split('').join(' '));
 
     /* Copy, with a fallback for browsers without the async clipboard (or plain http on a phone). */
@@ -76,14 +76,14 @@
 
   /* ---------- Entrance and the sunrise footer ---------- */
   if(S.MOTION){
-    gsap.from('.inv-copy > *',{y:18,opacity:0,duration:1,ease:EXPO,stagger:.08,delay:.1,clearProps:'transform,opacity'});
-    gsap.from('.rcard',{y:40,rotationX:24,opacity:0,duration:1.4,ease:EXPO,delay:.2,clearProps:'transform,opacity'});
-    gsap.from('.inv-stage > :not(.rc-float)',{y:14,opacity:0,duration:1,ease:EXPO,delay:.55,clearProps:'transform,opacity'});
+    gsap.from('.inv-copy > *',{y:14,opacity:0,duration:.7,ease:EXPO,stagger:.05,clearProps:'transform,opacity'});
+    gsap.from('.rcard',{y:40,opacity:0,duration:1,ease:EXPO,delay:.1,clearProps:'transform,opacity'});
+    gsap.from('.inv-stage > :not(.rc-float):not(.inv-msg)',{y:12,opacity:0,duration:.7,ease:EXPO,delay:.3,clearProps:'transform,opacity'});
     $$('.inv-steps li').forEach(function(el,i){
-      gsap.from(el,{y:28,opacity:0,duration:1,ease:EXPO,delay:i*.08,scrollTrigger:{trigger:el,start:'top 94%',once:true}});
+      gsap.from(el,{y:18,opacity:0,duration:.7,ease:EXPO,delay:i*.05,scrollTrigger:{trigger:el,start:'top 94%',once:true}});
     });
     gsap.fromTo('.sun',{yPercent:16},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.dawn-foot',start:'top bottom',end:'bottom bottom',scrub:true}});
-    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:30,opacity:0,duration:1.1,ease:EXPO,stagger:.07,scrollTrigger:{trigger:'.dawn-foot',start:'top 86%',once:true}});
+    gsap.from(['.foot-cr','.foot-cta h2','.foot-cta p','.foot-cta .badge'],{y:20,opacity:0,duration:.7,ease:EXPO,stagger:.05,scrollTrigger:{trigger:'.dawn-foot',start:'top 86%',once:true}});
   }
   function settle(){if(S.hasGsap)ScrollTrigger.refresh();S.dawn()}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(settle);

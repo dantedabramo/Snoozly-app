@@ -6,12 +6,12 @@
     "support_title": "Support – Snoozly",
     "support_description": "Hilfe zu Snoozly: Wecker, Erinnerungen, Schlafenszeit-Sperre, Apple Health, Widgets und Snoozly Pro.",
     "privacy_title": "Datenschutzerklärung – Snoozly",
-    "privacy_description": "Wie Snoozly mit deinen Daten umgeht: Alles bleibt auf deinem iPhone, ohne Konto und ohne Tracking.",
+    "privacy_description": "So geht Snoozly mit deinen Daten um: Sie bleiben auf deinem iPhone und in deiner eigenen iCloud, ohne Tracking.",
     "terms_title": "Nutzungsbedingungen – Snoozly",
     "terms_description": "Die Bedingungen für die Nutzung von Snoozly und Snoozly Pro.",
     "ld_description": "Eine App für deine Schlafroutine auf dem iPhone: ruhiges Runterkommen, Schlafenszeit-Sperre, Wecker, Schlafklänge und jeden Morgen ein Schlafwert.",
     "invite_title": "Du bist zu Snoozly eingeladen",
-    "invite_description": "Ein Freund hat dich zu Snoozly eingeladen, der Schlaf-App fürs iPhone. Lade die App, gib seinen Code ein und hol dir einen Kristall als Willkommensgeschenk."
+    "invite_description": "Ein Freund lädt dich zu Snoozly ein, der Schlaf-App fürs iPhone. Lade die App, gib den Code ein und bekomme 30 Tage Snoozly Pro gratis."
   },
   "common": {
     "skip_link": "Zum Inhalt springen",
@@ -29,7 +29,7 @@
     "language": "Sprache",
     "back": "Zurück zu Snoozly",
     "on_this_page": "Auf dieser Seite",
-    "updated": "Zuletzt aktualisiert am 27. November 2026",
+    "updated": "Zuletzt aktualisiert am 3. Dezember 2026",
     "foot_title": "Bereit für eine bessere Nacht?",
     "foot_text": "Snoozly gibt es kostenlos für das iPhone.",
     "foot_nav": "Fußzeile",
@@ -38,7 +38,8 @@
     "foot_terms": "Nutzungsbedingungen",
     "rights": "Dante D’Abramo. Alle Rechte vorbehalten.",
     "trademarks": "Apple, iPhone, Apple Watch, Apple Health und Bildschirmzeit sind Marken der Apple Inc.",
-    "legal_note": "Diese Übersetzung dient nur zur Orientierung. Weicht sie von der <a href=\"{en_page}\">englischen Fassung</a> ab, gilt die englische Fassung."
+    "legal_note": "Diese Übersetzung dient nur zur Orientierung. Weicht sie von der <a href=\"{en_page}\">englischen Fassung</a> ab, gilt die englische Fassung.",
+    "foot_beta": "Beta"
   },
   "home": {
     "hero_l1": "Handy weg.",
@@ -64,7 +65,7 @@
         "shot": "winddown",
         "tag": "Runterkommen",
         "title": "Ein sanfter Hinweis, dann eine ruhige Checkliste.",
-        "text": "Eine halbe Stunde vor dem Schlafengehen wartet deine Abendroutine zum Abhaken: Sachen für morgen bereitlegen, Zähne putzen, Handy weglegen, ein bisschen lesen. Tippe auf „Atmen starten“ für eine geführte 4-7-8-Atmung.",
+        "text": "Eine halbe Stunde vor dem Schlafengehen wartet deine Abendroutine zum Abhaken: Sachen für morgen bereitlegen, Zähne putzen, Handy weglegen, ein bisschen lesen. Tippe auf „Atmen“ für eine geführte 4-7-8-Atmung.",
         "alt": "Runterkommen: Schlafenszeit in 23 Minuten, die Schlafenszeit-Sperre startet automatisch um 22:30, dazu eine Abendroutine mit fünf Schritten"
       },
       {
@@ -82,7 +83,7 @@
         "shot": "sounds",
         "tag": "Schlafklänge",
         "title": "Regen an. Handy weg.",
-        "text": "Regen oder weißes Rauschen, mit einem Timer, der sanft ausblendet, während du einschläfst. Pro bringt Ozean, Ventilator und braunes Rauschen dazu, plus einen Mixer für bis zu drei Klänge gleichzeitig. Mit Kristallen schaltest du fünf weitere frei, etwa „Fernes Gewitter“ und „Kamin“.",
+        "text": "Regen oder weißes Rauschen, mit einem Timer, der sanft ausblendet, während du einschläfst. Pro bringt Ozean, Ventilator und braunes Rauschen dazu, plus einen Mixer, der bis zu drei Klänge kombiniert und deine Mixe sichert. Mit Kristallen schaltest du fünf weitere frei, etwa „Fernes Gewitter“ und „Kamin“.",
         "alt": "Schlafklänge: Regen ausgewählt, ein 45-Minuten-Timer und die Klänge Regen, Ozean, Ventilator, Braunes Rauschen und Weißes Rauschen"
       },
       {
@@ -118,7 +119,7 @@
     "stmt": "Snoozly sagt dir Bescheid, wenn es Zeit zum Runterkommen ist. <em>Sonst nichts, kein Spam.</em>",
     "facts": [
       "Kein Konto nötig",
-      "Nichts verlässt dein iPhone",
+      "Synchronisiert über deine eigene iCloud",
       "Keine Werbung, kein Tracking",
       "In sieben Sprachen"
     ],
@@ -150,8 +151,8 @@
         "shot": "phone",
         "title": "Handy nachts",
         "pro": false,
-        "text": "Deine Handyzeit nach Stunden, deine letzte Nutzung und deine erste Aktivierung, aus der Bildschirmzeit. Nie, welche Apps.",
-        "alt": "Handy nachts: 1 Stunde 8 Minuten Handyzeit letzte Nacht, letzte Nutzung zwischen 22 und 23 Uhr, erste Aktivierung um 7:06 und die Nacht Stunde für Stunde"
+        "text": "Deine Handyzeit im Bett, deine letzte Nutzung und deine erste Aktivierung, aus der Bildschirmzeit. Nie, welche Apps.",
+        "alt": "Handy nachts: 11 Minuten Handyzeit im Bett, letzte Nutzung um 23:08, erste Aktivierung um 7:06 und die Nacht Stunde für Stunde"
       },
       {
         "shot": "debt",
@@ -165,7 +166,7 @@
         "title": "Dein ganzer Monat",
         "pro": true,
         "text": "Jede Nacht in einem Kalender, eingefärbt nach Schlafdauer oder Schlafwert.",
-        "alt": "Dein Monat: November 2026, mit 26 Nächten, durchschnittlich 7 Stunden 55 Minuten und 22 Nächten im Ziel"
+        "alt": "Dein Monat: November 2026, mit 26 Nächten, durchschnittlich 7 Stunden 53 Minuten und 22 Nächten im Ziel"
       }
     ],
     "week_title": "Unter der Woche früh, am Wochenende spät.",
@@ -256,11 +257,11 @@
       },
       {
         "title": "Für alle kostenlos",
-        "text": "Alle 16 Kristalle und ihre Belohnungen sind kostenlos. Auch Pro-Mitglieder verdienen sie."
+        "text": "Kristalle und ihre Belohnungen verdienst du kostenlos. Nur einer, Sternenlicht, ist ein Dankeschön an Pro-Mitglieder."
       }
     ],
-    "crystals_alt_back": "Du: 23 Tage in Folge, Level 7 und 13 von 16 Kristallen, dazu eine Sperr-Serie von 10 Nächten und Meilensteine",
-    "crystals_alt_front": "Kristalle: 13 von 16 verdient, jeder schaltet eine Belohnung frei",
+    "crystals_alt_back": "Du: 23 Tage in Folge, Level 7 und 15 von 20 Kristallen, dazu eine Sperr-Serie von 10 Nächten und Meilensteine",
+    "crystals_alt_front": "Kristalle: 15 von 20 verdient, jeder schaltet eine Belohnung frei",
     "pro_eyebrow": "Snoozly Pro",
     "pro_title": "Versteh deine Nächte. Schütz sie.",
     "pro_lede": "Alles, was du für eine bessere Nacht brauchst, ist kostenlos. Pro erklärt deinen Wert, macht die Sperre streng und gibt dir mehr zum Einschlafen.",
@@ -356,6 +357,10 @@
         "text": "Snoozly liest deinen Schlaf, inklusive Tief- und REM-Schlaf von der Apple Watch. In Health schreibt die App nie."
       },
       {
+        "title": "iCloud",
+        "text": "Zeitplan, Check-ins, Routinen und Belohnungen werden über deine eigene iCloud synchronisiert. Die gesperrten Apps bleiben auf dem jeweiligen Gerät."
+      },
+      {
         "title": "Bedienungshilfen",
         "text": "Gemacht für VoiceOver und größeren Text, und „Bewegung reduzieren“, „Kontrast erhöhen“ und „Transparenz reduzieren“ werden überall berücksichtigt."
       },
@@ -369,11 +374,11 @@
     "faq": [
       {
         "q": "Brauche ich ein Konto?",
-        "a": "Nein. Keine Registrierung, kein Login. Öffne Snoozly, beantworte ein paar Fragen zu deinen Nächten, und los geht’s."
+        "a": "Nein. Öffne Snoozly, beantworte ein paar Fragen zu deinen Nächten, und los geht’s. Du kannst dich mit Apple anmelden, um deinen Namen zu übernehmen, musst es aber nicht."
       },
       {
         "q": "Was macht Snoozly mit meinen Daten?",
-        "a": "Dein Zeitplan, deine Check-ins und Werte bleiben auf deinem iPhone. Snoozly hat keine Server, keine Werbung und keine Analysetools – deine Daten können also nirgendwohin. Details findest du in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
+        "a": "Dein Zeitplan, deine Check-ins und Werte bleiben auf deinem iPhone und werden über deine private iCloud synchronisiert, die wir nicht einsehen können. Es gibt keine Werbung und keine Analysetools. Details findest du in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
       },
       {
         "q": "Wie funktioniert die Schlafenszeit-Sperre?",
@@ -408,6 +413,10 @@
         "a": "Dein Wert, erklärt, die strikte Schlafenszeit-Sperre, ein Morgenbericht zur Sperre, mehr Klänge plus Mixer, dein ganzer Monat, mehr Zeitpläne, Pro-Designs und alle Widgets. Snoozly funktioniert auch ohne Pro vollständig."
       },
       {
+        "q": "Wie bekomme ich 30 Tage Pro gratis?",
+        "a": "Frag einen Freund, der Snoozly nutzt, nach seinem Einladungscode. Öffne in der App „Du“, tippe auf „Einladen“ und gib ihn unter „Hast du einen Code?“ ein. Du bekommst sofort 30 Tage Pro, ohne Abo und ohne Zahlungsdaten. Du kannst den Code eines Freundes verwenden."
+      },
+      {
         "q": "Welche iPhones und Sprachen werden unterstützt?",
         "a": "Snoozly benötigt iOS 26 oder neuer. Die App gibt es auf Englisch, Französisch, Deutsch, Italienisch, Spanisch, Japanisch und vereinfachtem Chinesisch."
       },
@@ -415,7 +424,38 @@
         "q": "Ist Snoozly eine medizinische App?",
         "a": "Nein. Snoozly hilft dir, regelmäßigere Schlafgewohnheiten aufzubauen, stellt aber keine Diagnosen und behandelt nichts. Wenn du dir Sorgen um deinen Schlaf machst, sprich mit einer Ärztin oder einem Arzt."
       }
-    ]
+    ],
+    "gift_eyebrow": "Freunde einladen",
+    "gift_title": "Verschenke 30 Tage Pro. Bekomme einen Monat.",
+    "gift_lede": "Teile deinen Code im Tab „Du“. Dein Freund bekommt 30 Tage Snoozly Pro gratis, und du bekommst einen Monat Pro, sobald er beitritt.",
+    "gift_fine": "Das Gratis-Pro für Freunde ist kein Abo. Es endet von selbst und kostet niemanden etwas.",
+    "gift_tiers": [
+      {
+        "n": "1",
+        "title": "1 Monat Pro",
+        "text": "Und für jeden weiteren Freund noch einen."
+      },
+      {
+        "n": "3",
+        "title": "Schlafkreis-Kristall",
+        "text": "Plus die Karte Roségold."
+      },
+      {
+        "n": "5",
+        "title": "1 Jahr Pro",
+        "text": "Insgesamt ein ganzes Jahr, plus die Karte Gold."
+      }
+    ],
+    "beta_title": "Teste das nächste Snoozly zuerst.",
+    "beta_lede": "Mach bei der Beta mit, probiere neue Funktionen vor allen anderen aus und sag uns, was klappt und was nicht.",
+    "beta_name": "Name",
+    "beta_email": "E-Mail",
+    "beta_button": "Bei der Beta mitmachen",
+    "beta_sending": "Wird gesendet …",
+    "beta_fail": "Das hat nicht geklappt. Prüfe deine Verbindung und E-Mail-Adresse und versuche es noch einmal.",
+    "beta_fine": "Wir verwenden Name und E-Mail nur für die Beta. Siehe <a href=\"{privacy}\">Datenschutzerklärung</a>.",
+    "beta_done_title": "Du stehst auf der Liste.",
+    "beta_done_text": "Wir schreiben dir, sobald in der Beta ein Platz frei ist."
   },
   "support": {
     "title": "Wie können wir helfen?",
@@ -483,6 +523,14 @@
         ]
       },
       {
+        "q": "Mein Einladungscode funktioniert nicht",
+        "steps": [
+          "Codes bestehen aus 6 Buchstaben und Ziffern. Öffne in Snoozly <b>Du</b>, tippe auf <b>Einladen</b> und gib ihn unter <b>Hast du einen Code?</b> ein.",
+          "Einladungen nutzen iCloud. Prüfe in der App „Einstellungen“, ob du bei iCloud angemeldet bist, und prüfe deine Verbindung.",
+          "Du kannst den Code eines Freundes verwenden, aber nicht deinen eigenen. Wenn du schon einen verwendet hast, lassen sich die 30 Tage Pro nicht noch einmal hinzufügen."
+        ]
+      },
+      {
         "q": "Wie kündige ich Snoozly Pro?",
         "steps": [
           "Öffne die App „Einstellungen“, tippe auf deinen Namen, dann auf <b>Abonnements</b>, und wähle Snoozly.",
@@ -496,6 +544,14 @@
           "Tippe unter „Heute Nacht“ auf das Menü <b>•••</b> und wähle <b>Heute anpassen</b>, um Schlafenszeit, Aufwachzeit, Wecker, Erinnerungen oder Schlafenszeit-Sperre für heute Nacht zu ändern. Dein Wochenplan bleibt gleich, und nach dem Aufwachen ist alles wieder wie vorher.",
           "Um die Nacht auszulassen, wähle <b>Heute auslassen</b> und halte gedrückt. Runterkommen und Schlafenszeit-Sperre sind nur heute Nacht aus."
         ]
+      },
+      {
+        "q": "Meine Daten sind nicht auf meinem anderen Gerät",
+        "steps": [
+          "Öffne in Snoozly <b>Du → Einstellungen → Konto</b> und prüfe, ob die <b>iCloud-Synchronisierung</b> aktiv ist.",
+          "Verwende auf beiden Geräten denselben Apple Account und öffne Snoozly auf jedem davon.",
+          "Die Apps für die Schlafenszeit-Sperre werden nicht synchronisiert. Wähle sie auf jedem Gerät neu aus."
+        ]
       }
     ],
     "more_faq": "FAQ",
@@ -504,18 +560,18 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "lede": "Kurz gesagt: Snoozly behält, was du der App anvertraust, auf deinem iPhone. Kein Konto, kein Tracking, und nichts wird an uns gesendet.",
+    "lede": "Kurz gesagt: Was du Snoozly anvertraust, bleibt auf deinem iPhone und in deiner eigenen iCloud. Keine Werbung, kein Tracking.",
     "sections": [
       {
         "h": "Unser Ansatz",
         "p": [
-          "Snoozly funktioniert ohne Konto und behält, was du der App anvertraust, auf deinem iPhone. Der Entwickler von Snoozly erhebt, empfängt oder speichert keine personenbezogenen Daten von dir. Snoozly enthält keinen eigenen Netzwerkcode. Diese Erklärung beschreibt, was die App nutzt, wozu, und wie du die Kontrolle behältst."
+          "Snoozly funktioniert ohne Konto. Was du der App anvertraust, wird auf deinem iPhone gespeichert und, wenn du iCloud nutzt, in deinem privaten iCloud-Speicher, den der Entwickler von Snoozly nicht lesen kann. Zwei Dinge erreichen uns: Einladungscodes sowie Name und E-Mail-Adresse, wenn du dich für die Beta anmeldest. Diese Erklärung beschreibt, was genutzt wird, wozu, und wie du die Kontrolle behältst."
         ]
       },
       {
-        "h": "Was auf deinem iPhone bleibt",
+        "h": "Was Snoozly speichert",
         "p": [
-          "Um deine Nächte zu planen und deinen Schlafwert zu berechnen, speichert Snoozly Folgendes auf deinem Gerät:"
+          "Um deine Nächte zu planen und deinen Schlafwert zu berechnen, speichert Snoozly Folgendes:"
         ],
         "ul": [
           "Deine Schlafzeitpläne: Schlafenszeiten, Dauer des Runterkommens, Aufwachzeiten, Wecker- und Schlummereinstellungen, Anpassungen für heute Nacht und schrittweise Verschiebungen der Schlafenszeit.",
@@ -525,14 +581,22 @@
           "Deine Kristalle, Level, Serien und Belohnungen, deinen Profilnamen, dein Alter, dein Symbol oder Foto sowie deine App-Einstellungen."
         ],
         "p2": [
-          "Diese Daten werden nur mit Snoozlys eigenen Widgets, Live-Aktivitäten und Erweiterungen auf demselben Gerät geteilt, über eine App-Gruppe. Sie werden nie an uns oder an andere gesendet, und Snoozly nutzt kein iCloud."
+          "Auf deinem Gerät werden diese Daten nur mit Snoozlys eigenen Widgets, Live-Aktivitäten und Erweiterungen geteilt."
+        ]
+      },
+      {
+        "h": "iCloud-Synchronisierung",
+        "p": [
+          "Wenn du bei iCloud angemeldet bist, synchronisiert Snoozly Zeitpläne, Routinen, Check-ins, Schlafwerte, Kristalle, Profilangaben und Einstellungen über Apples iCloud, damit du sie auf deinen anderen Geräten und nach einer Neuinstallation wiederfindest. Sie liegen in deinem privaten iCloud-Speicher. Wir können sie nicht sehen.",
+          "Zu jeder Nacht wird unter anderem gespeichert, wie lange du geschlafen hast, wann du im Vergleich zur Schlafenszeit eingeschlafen bist und wie viele Minuten du danach am Handy warst. Wenn du Apple Health verbindest, stammen die Schlafzeiten von dort. Die Apps für die Schlafenszeit-Sperre und dein Profilfoto werden nie synchronisiert.",
+          "Um die Synchronisierung zu beenden, deaktiviere Snoozly in der App „Einstellungen“ unter deinem Namen und „iCloud“. Gespeicherte Daten kannst du dort unter „Speicher verwalten“ löschen."
         ]
       },
       {
         "h": "Apple Health",
         "p": [
           "Wenn du Apple Health verbindest, bittet Snoozly darum, deine Schlafdaten zu <strong>lesen</strong> – und nichts anderes. Diese Daten nutzt die App auf deinem Gerät, um zu zeigen, wie lange und wie gut du geschlafen hast, deine Schlafphasen, wann du eingeschlafen und aufgewacht bist, und um deinen Schlafwert und einige Kristalle zu berechnen. Snoozly schreibt nie in Apple Health.",
-          "Gesundheitsdaten werden nicht für Werbung oder Marketing verwendet, nicht an Dritte weitergegeben und verlassen dein Gerät nie über Snoozly. Du kannst die Freigabe jederzeit in der Health-App beenden: Tippe auf dein Profil, dann auf „Apps“ und dann auf „Snoozly“."
+          "Gesundheitsdaten werden nicht für Werbung oder Marketing verwendet und nicht an Dritte weitergegeben. Deine Schlafphasen bleiben auf deinem Gerät. Die Schlafzeiten, die mit deinen Check-ins und Schlafwerten gespeichert werden, werden wie oben beschrieben über deine private iCloud synchronisiert. Du kannst die Freigabe jederzeit in der Health-App beenden: Tippe auf dein Profil, dann auf „Apps“ und dann auf „Snoozly“."
         ]
       },
       {
@@ -562,6 +626,24 @@
         ]
       },
       {
+        "h": "Mit Apple anmelden",
+        "p": [
+          "Die Anmeldung mit Apple ist freiwillig. Wenn du sie nutzt, gibt Apple der App deinen Namen und deine E-Mail-Adresse oder eine private Relay-Adresse. Snoozly speichert sie auf deinem Gerät, um deinen Namen anzuzeigen, und sendet sie nicht an uns."
+        ]
+      },
+      {
+        "h": "Einladungscodes",
+        "p": [
+          "Einladungen laufen über eine gemeinsame iCloud-Datenbank, die Snoozly betreibt. Wenn du einen Einladungscode erstellst oder den eines Freundes verwendest, speichert sie den Code und eine anonyme ID, die iCloud deinem Account zuweist, damit jede Person nur einmal zählt. Name, E-Mail-Adresse und Schlafdaten werden dort nie gespeichert."
+        ]
+      },
+      {
+        "h": "Beta-Anmeldung auf dieser Website",
+        "p": [
+          "Wenn du dich für die Beta anmeldest, erhalten wir den eingegebenen Namen und die E-Mail-Adresse und verwenden sie nur, um dich einzuladen und dir zur Beta zu schreiben. Das Formular läuft über Formspree, das die Daten für uns nach seiner eigenen Datenschutzerklärung verarbeitet. Um von der Liste gestrichen zu werden, antworte auf eine unserer E-Mails."
+        ]
+      },
+      {
         "h": "Siri, Kurzbefehle und Widgets",
         "p": [
           "Wenn du Snoozly mit Siri, Kurzbefehlen, dem Kontrollzentrum, Widgets oder Live-Aktivitäten nutzt, werden diese Funktionen von Apple bereitgestellt und laufen auf deinem Gerät. Apple verarbeitet dabei anfallende Daten gemäß seiner eigenen Datenschutzrichtlinie."
@@ -570,19 +652,19 @@
       {
         "h": "Was wir nicht tun",
         "p": [
-          "Snoozly hat keine Konten, keine Werbung und keine Analyse-, Tracking- oder Absturzberichtstools von Drittanbietern. Wir verkaufen, vermieten oder teilen deine personenbezogenen Daten nicht und verfolgen dich nicht über Apps oder Websites anderer Unternehmen hinweg."
+          "Snoozly hat keine Werbung und keine Analyse-, Tracking- oder Absturzberichtstools von Drittanbietern. Wir verkaufen oder vermieten deine personenbezogenen Daten nicht und verfolgen dich nicht über Apps oder Websites anderer Unternehmen hinweg."
         ]
       },
       {
         "h": "Deine Kontrolle",
         "p": [
-          "Check-ins, Routinen, Zeitpläne und Profil kannst du in der App ändern, und Apple Health, Bildschirmzeit, Mitteilungen, Wecker und Kamerazugriff kannst du in der App „Einstellungen“ deaktivieren. Wenn du Snoozly löschst, werden die Daten der App von deinem Gerät entfernt. Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, kann Apple die Daten von Snoozly in dieses Backup aufnehmen – unter deiner Kontrolle."
+          "Check-ins, Routinen, Zeitpläne und Profil kannst du in der App ändern, und Apple Health, Bildschirmzeit, Mitteilungen, Wecker und Kamerazugriff kannst du in der App „Einstellungen“ deaktivieren. Wenn du Snoozly löschst, werden die Daten der App von deinem Gerät entfernt. Synchronisierte Daten bleiben in deiner iCloud, bis du sie dort löschst. Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, kann Apple die Daten von Snoozly in dieses Backup aufnehmen – unter deiner Kontrolle."
         ]
       },
       {
         "h": "Kinder",
         "p": [
-          "Snoozly richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich von niemandem personenbezogene Daten."
+          "Snoozly richtet sich nicht an Kinder unter 13 Jahren und erhebt nicht wissentlich personenbezogene Daten von ihnen."
         ]
       },
       {
@@ -628,6 +710,18 @@
         ]
       },
       {
+        "h": "Einladungen und Gratis-Pro",
+        "p": [
+          "Mit dem Einladungscode eines Freundes bekommst du 30 Tage Snoozly Pro, und du verdienst Pro-Zeit, wenn Freunde mit deinem Code beitreten. Dieses Gratis-Pro ist kein Abo: Es endet von selbst und wird nie berechnet. Du kannst einen Einladungscode verwenden, aber nicht deinen eigenen. Gratis-Pro hat keinen Geldwert und kann nicht übertragen oder verkauft werden. Wir können das Einladungsprogramm ändern oder beenden und Belohnungen entfernen, die mit falschen oder doppelten Accounts erlangt wurden."
+        ]
+      },
+      {
+        "h": "Beta-Versionen",
+        "p": [
+          "Beta-Versionen von Snoozly sind nicht fertig. Sie können Fehler enthalten, Daten verlieren oder sich ohne Ankündigung ändern. Verlass dich also nicht auf eine Beta als einzigen Wecker. Die Anmeldung garantiert keinen Platz, und wir können die Beta jederzeit beenden."
+        ]
+      },
+      {
         "h": "Zulässige Nutzung",
         "p": [
           "Nutze Snoozly nicht für rechtswidrige Zwecke und versuche nicht, die App zu kopieren, zu verändern, zurückzuentwickeln (Reverse Engineering) oder zu stören, außer soweit das Gesetz es erlaubt. Wir können Snoozly jederzeit ganz oder teilweise ändern, aussetzen oder einstellen."
@@ -661,12 +755,12 @@
   },
   "invite": {
     "eyebrow": "Eine Einladung von einem Freund",
-    "title_code": "Ein Freund lädt dich zu Snoozly ein",
-    "title_none": "Du bist zu Snoozly eingeladen",
-    "lede_code": "Lade Snoozly und gib diesen Code ein, um einen Kristall als Willkommensgeschenk zu bekommen. Dein Freund bekommt auch Kristalle.",
-    "lede_none": "Frag deinen Freund nach seinem Einladungscode. Gib ihn in Snoozly ein und hol dir einen Kristall als Willkommensgeschenk.",
-    "card_tag": "Einladung",
-    "card_label": "Einladungscode",
+    "title_code": "30 Tage Pro, von einem Freund",
+    "title_none": "Hol dir 30 Tage Pro gratis",
+    "lede_code": "Lade Snoozly und gib diesen Code ein. Du bekommst 30 Tage Snoozly Pro gratis, und dein Freund bekommt auch einen Monat.",
+    "lede_none": "Frag deinen Freund nach seinem Einladungscode und gib ihn in Snoozly ein. Du bekommst 30 Tage Snoozly Pro gratis.",
+    "card_tag": "30-Tage-Pro-Pass",
+    "card_label": "Einladung von einem Freund",
     "code_sr": "Einladungscode: {code}",
     "copy": "Code kopieren",
     "copied": "Kopiert",
@@ -680,13 +774,17 @@
         "text": "Kostenlos im App Store fürs iPhone."
       },
       {
-        "title": "Du öffnen",
-        "text": "Tippe auf den Tab „Du“ und dann auf „Freunde einladen“."
+        "title": "„Du“ öffnen",
+        "text": "Öffne den Tab „Du“ und tippe auf „Einladen“."
       },
       {
         "title": "Code eingeben",
-        "text": "Tippe auf „Hast du einen Code?“ und gib ihn ein. Dein Willkommensgeschenk wartet schon."
+        "text": "Er gehört unter „Hast du einen Code?“. Tippe auf „Einlösen“, und deine 30 Tage beginnen."
       }
-    ]
+    ],
+    "card_finish": "Mondstein",
+    "code_label": "Dein Einladungscode",
+    "pro_title": "Das bekommst du 30 Tage lang.",
+    "pro_fine": "Kein Abo und keine Zahlungsdaten. Nach 30 Tagen schaltet sich Pro von selbst ab, und alles Kostenlose bleibt kostenlos. Ein Einladungscode pro Person. Du musst bei iCloud angemeldet sein."
   }
 }

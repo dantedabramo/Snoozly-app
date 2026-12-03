@@ -71,8 +71,11 @@
   function setMenu(open){
     if(!menu)return;
     btn.setAttribute('aria-expanded',String(open));bar.classList.toggle('open',open);
-    if(open){menu.hidden=false;if(MOTION)gsap.fromTo(menu,{opacity:0,y:-10,scale:.98},{opacity:1,y:0,scale:1,duration:.4,ease:'expo.out'});var f=$('a',menu);if(f)f.focus()}
-    else if(MOTION&&!menu.hidden)gsap.to(menu,{opacity:0,y:-8,duration:.2,ease:'power1.in',onComplete:function(){menu.hidden=true}});
+    if(open){
+      /* Picks up from wherever a half-finished close left it. */
+      if(MOTION){if(menu.hidden)gsap.set(menu,{opacity:0,y:-8,scale:.98,transformOrigin:'50% 0'});gsap.to(menu,{opacity:1,y:0,scale:1,duration:.24,ease:'power3.out',overwrite:true})}
+      menu.hidden=false;var f=$('a',menu);if(f)f.focus()}
+    else if(MOTION&&!menu.hidden)gsap.to(menu,{opacity:0,y:-8,scale:.98,duration:.16,ease:'power3.out',overwrite:true,onComplete:function(){menu.hidden=true}});
     else menu.hidden=true;
   }
   if(btn)btn.addEventListener('click',function(){setMenu(btn.getAttribute('aria-expanded')!=='true')});
@@ -136,6 +139,13 @@
   window.addEventListener('load',dawn);
   S.dawn=dawn;dawn();
 
-  if(MOTION)gsap.from('.bar-in',{y:-16,opacity:0,duration:.9,ease:'expo.out',delay:.05,clearProps:'transform,opacity'});
+  if(MOTION)gsap.from('.bar-in',{y:-12,opacity:0,duration:.6,ease:'expo.out',clearProps:'transform,opacity'});
+
+  /* Morning: the creature in the footer wakes up once the sunrise is on screen. */
+  var cr=$('.foot-cr');
+  if(cr&&window.IntersectionObserver){
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();setTimeout(function(){cr.classList.add('awake')},650)}},{rootMargin:'0px 0px -25% 0px'});
+    io.observe(cr);
+  }else if(cr)cr.classList.add('awake');
   window.addEventListener('load',function(){if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(hasGsap)ScrollTrigger.refresh();dawn()})});
 })();

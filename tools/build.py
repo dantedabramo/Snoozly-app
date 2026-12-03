@@ -17,6 +17,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.snoozly.tech/'
 APP_ID = '6822070712'
 APP_URL = 'https://apps.apple.com/app/id' + APP_ID
+# Where the beta sign-up form on the home page sends names and emails.
+BETA_FORM = 'https://formspree.io/f/xvkrpqpb'
 
 # code, folder, html lang, og locale
 LANGS = [
@@ -34,6 +36,13 @@ PAGES = ['index.html', 'support.html', 'privacy.html', 'terms.html']
 UNLISTED = ['invite/index.html']
 
 CRITTER = open(os.path.join(ROOT, 'tools/partials/critter.svg'), encoding='utf-8').read().strip()
+# The footer's creature wakes up at sunrise: the sleeping face and an awake one, swapped by a class.
+_face = re.search(r'<path fill="#171A30".*?/>\s*<path fill="#F28C9B".*?/>', CRITTER, re.S).group(0)
+AWAKE = CRITTER.replace(_face, '<g class="cr-shut">' + _face + '</g><g class="cr-open"><g class="cr-eyes" fill="#171A30"><ellipse cx="370" cy="636" rx="31" ry="41"/><ellipse cx="590" cy="636" rx="31" ry="41"/>'
+                        '<g fill="#fff"><circle cx="381" cy="620" r="11"/><circle cx="601" cy="620" r="11"/></g></g>'
+                        '<path d="M441 716Q480 760 519 716" fill="none" stroke="#171A30" stroke-width="20" stroke-linecap="round"/></g>')
+MOON = '<svg class="r-moon" viewBox="0 0 24 24"><path d="M20 14.6A8.4 8.4 0 1 1 9.4 4a6.8 6.8 0 0 0 10.6 10.6Z"/></svg>'
+SUN = '<svg class="r-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 2.4v2.4M12 19.2v2.4M2.4 12h2.4M19.2 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M5.2 18.8l1.7-1.7M17.1 6.9l1.7-1.7"/></svg>'
 CHECK = '<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10"/></svg></i>'
 SPARK = '<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2L10 10Z"/></svg></i>'
 CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
@@ -172,7 +181,7 @@ class Page:
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{attr(c['menu'])}"><i></i><i></i></button>
   </div>
   <div class="menu glass" id="menu" hidden>
-    <nav aria-label="{attr(c['menu'])}">{links}<a href="{self.lr}support.html">{html.escape(c['nav_support'])}</a></nav>
+    <nav aria-label="{attr(c['menu'])}">{links}{nav('beta', c['foot_beta'])}<a href="{self.lr}support.html">{html.escape(c['nav_support'])}</a></nav>
     {self.lang_menu('menu')}
     <a class="btn btn-lav" data-app href="{APP_URL}">{html.escape(c['get_long'])}</a>
   </div>
@@ -195,14 +204,14 @@ class Page:
         return f'''<footer class="dawn-foot" id="foot">
   <div class="sun" aria-hidden="true"></div>
   <div class="foot-cta wrap">
-    <img class="foot-cr" src="{self.asset('img/creature.svg')}" alt="" width="132" height="132">
+    <div class="foot-cr" aria-hidden="true">{AWAKE}</div>
     <h2>{c['foot_title']}</h2>
     <p>{c['foot_text']}</p>
     {self.badge()}
   </div>
   <div class="foot-row wrap">
     <a class="brand" href="{brand_href}"><img src="{self.asset('img/icon.svg')}" alt="" width="24" height="24"><span>Snoozly</span></a>
-    <nav aria-label="{attr(c['foot_nav'])}"><a href="{pre}#night"{go('night')}>{c['nav_night']}</a><a href="{pre}#pro"{go('pro')}>{c['foot_pro']}</a><a href="{pre}#faq"{go('faq')}>{c['nav_faq']}</a><a href="{self.lr}support.html">{c['nav_support']}</a><a href="{self.lr}privacy.html">{c['foot_privacy']}</a><a href="{self.lr}terms.html">{c['foot_terms']}</a></nav>
+    <nav aria-label="{attr(c['foot_nav'])}"><a href="{pre}#night"{go('night')}>{c['nav_night']}</a><a href="{pre}#pro"{go('pro')}>{c['foot_pro']}</a><a href="{pre}#faq"{go('faq')}>{c['nav_faq']}</a><a href="{pre}#beta"{go('beta')}>{c['foot_beta']}</a><a href="{self.lr}support.html">{c['nav_support']}</a><a href="{self.lr}privacy.html">{c['foot_privacy']}</a><a href="{self.lr}terms.html">{c['foot_terms']}</a></nav>
     <p>© <span data-year>2026</span> {c['rights']}</p>
   </div>
   <div class="foot-langs wrap">{self.lang_menu('foot')}</div>
@@ -243,6 +252,7 @@ class Page:
                g['name'], g['text'])
             for i, g in enumerate(games))
         faq = ''.join('<details class="qa"><summary><span>%s</span>%s</summary><div class="ans"><p>%s</p></div></details>' % (q['q'], CHEVRON, self.fill(q['a'])) for q in h['faq'])
+        tiers = ''.join('<li><b>%s</b><div><h3>%s</h3><p>%s</p></div></li>' % (t['n'], t['title'], t['text']) for t in h['gift_tiers'])
         around = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (r['title'], r['text']) for r in h['around'])
 
         body = f'''<body data-page="home" data-lang="{self.code}">
@@ -277,6 +287,7 @@ class Page:
     </header>
     <div class="timeline">
     <div class="line" aria-hidden="true"><i id="line-fill"></i></div>
+    <div class="rider" aria-hidden="true"><span>{MOON}{SUN}</span></div>
     <ol class="stops">
 {chr(10).join(stops)}
     </ol>
@@ -289,11 +300,13 @@ class Page:
   </section>
 
   <section class="wall" id="mornings">
-    <header class="sec-head wrap">
-      <h2>{h['wall_title']}</h2>
-      <p class="lede">{h['wall_lede']}</p>
-    </header>
-    <div class="cols wrap">{cols}</div>
+    <div class="wall-pin"><div class="wall-track">
+      <header class="sec-head wrap">
+        <h2>{h['wall_title']}</h2>
+        <p class="lede">{h['wall_lede']}</p>
+      </header>
+      <div class="cols wrap">{cols}</div>
+    </div></div>
   </section>
 
   <section class="week split wrap" id="week">
@@ -354,6 +367,17 @@ class Page:
     </div>
   </section>
 
+  <section class="gift wrap" id="gift">
+    <div class="gift-card">{self.pass_card()}</div>
+    <div class="gift-copy">
+      <span class="eyebrow">{STAR}{h['gift_eyebrow']}</span>
+      <h2>{h['gift_title']}</h2>
+      <p class="lede">{h['gift_lede']}</p>
+      <ul class="tiers">{tiers}</ul>
+      <p class="fine">{h['gift_fine']}</p>
+    </div>
+  </section>
+
   <section class="around wrap" id="around">
     <h2>{h['around_title']}</h2>
     <dl class="rows">{around}</dl>
@@ -365,6 +389,27 @@ class Page:
       <p class="lede">{self.fill(h['faq_lede'])}</p>
     </header>
     <div class="faq-list">{faq}</div>
+  </section>
+
+  <section class="beta wrap" id="beta">
+    <div class="beta-card glass">
+      <div class="beta-copy">
+        <h2>{h['beta_title']}</h2>
+        <p class="lede">{h['beta_lede']}</p>
+      </div>
+      <form class="beta-form" id="beta-form" action="{BETA_FORM}" method="post" data-sending="{attr(h['beta_sending'])}" data-fail="{attr(h['beta_fail'])}">
+        <input type="hidden" name="_subject" value="Snoozly beta sign-up">
+        <p class="hp" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></p>
+        <label for="beta-name">{h['beta_name']}</label>
+        <input id="beta-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+        <label for="beta-email">{h['beta_email']}</label>
+        <input id="beta-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required>
+        <button class="btn btn-lav" type="submit"><span>{h['beta_button']}</span></button>
+        <p class="beta-msg" role="alert"></p>
+        <p class="fine">{self.fill(h['beta_fine'])}</p>
+      </form>
+      <div class="beta-done" id="beta-done" tabindex="-1" hidden><img src="{self.asset('img/creature.svg')}" alt="" width="96" height="96"><h3>{h['beta_done_title']}</h3><p>{h['beta_done_text']}</p></div>
+    </div>
   </section>
 </main>
 
@@ -430,6 +475,15 @@ class Page:
 {self.foot(['core.js', 'doc.js'])}'''
         return self.head(m['support_title'], m['support_description']) + '\n' + body
 
+    def pass_card(self):
+        """The invite card from the app: the Moonstone finish, good for 30 days of Pro."""
+        d = self.t['invite']
+        return f'''<div class="rc-float"><div class="rcard" id="rcard"><div class="rc-face">
+            <div class="rc-mid"><p class="rc-brand"><i><img src="{self.asset('img/creature.svg')}" alt="" width="44" height="44"></i>Snoozly</p><p class="rc-pill">{d['card_label']}</p></div>
+            <p class="rc-foot"><span>{d['card_finish']}</span><span>{d['card_tag']}</span></p>
+            <i class="rc-holo" aria-hidden="true"></i><i class="rc-glare" aria-hidden="true"></i>
+          </div></div></div>'''
+
     # ---------- invite (a friend's shared link) ----------
     def invite(self):
         d, m = self.t['invite'], self.t['meta']
@@ -437,6 +491,7 @@ class Page:
             return '<span class="if-code">%s</span><span class="if-none">%s</span>' % (d[key + '_code'], d[key + '_none'])
         steps = ''.join('<li class="glass"><span class="inv-n" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, s['title'], s['text'])
                         for i, s in enumerate(d['steps']))
+        perks = ''.join('<li>%s<div><b>%s</b><span>%s</span></div></li>' % (SPARK, i['title'], i['text']) for i in self.t['home']['paid_items'])
         copy_icon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
         body = f'''<body data-page="invite" data-lang="{self.code}" data-sub="invite/">
 {self.bar()}
@@ -453,21 +508,8 @@ class Page:
       </div>
     </div>
     <div class="inv-stage">
-      <div class="rc-float">
-        <div class="rcard" id="rcard">
-          <div class="rc-face">
-            <i class="rc-dust" aria-hidden="true"></i>
-            <div class="rc-top" aria-hidden="true"><img src="{self.asset('img/icon.svg')}" alt="" width="30" height="30"><span>Snoozly</span><span class="rc-tag">{d['card_tag']}</span></div>
-            <img class="rc-cr" src="{self.asset('img/creature.svg')}" alt="" width="160" height="160">
-            <div class="rc-foot">
-              <span class="rc-label" aria-hidden="true">{d['card_label']}</span>
-              <span class="rc-code" id="inv-code" translate="no" aria-hidden="true">······</span>
-              <span class="sr" id="inv-code-sr" data-label="{attr(d['code_sr'])}"></span>
-            </div>
-            <i class="rc-holo" aria-hidden="true"></i><i class="rc-glare" aria-hidden="true"></i>
-          </div>
-        </div>
-      </div>
+      {self.pass_card()}
+      <div class="inv-code if-code"><p>{d['code_label']}</p><p class="tiles" id="inv-code" translate="no" aria-hidden="true"></p><span class="sr" id="inv-code-sr" data-label="{attr(d['code_sr'])}"></span></div>
       <button class="btn btn-lav if-code" id="inv-copy" type="button" data-done="{attr(d['copied'])}" data-fail="{attr(d['copy_failed'])}">{copy_icon}<span>{d['copy']}</span></button>
       <p class="inv-ask if-none">{d['ask']}</p>
       <p class="inv-msg" id="inv-live" role="status" aria-live="polite"></p>
@@ -477,6 +519,11 @@ class Page:
   <section class="inv-steps wrap">
     <h2>{d['steps_title']}</h2>
     <ol>{steps}</ol>
+  </section>
+
+  <section class="inv-pro wrap">
+    <h2>{d['pro_title']}</h2>
+    <div class="plan paid"><ul>{perks}</ul><p class="fine">{d['pro_fine']}</p></div>
   </section>
 </main>
 
